@@ -12,6 +12,10 @@
 /runs/
 /logs/
 
+# Local takeover and personal research records (never commit)
+/CSE291A_Project_Handoff/
+/research_journal/
+
 # Python-generated files
 __pycache__/
 *.py[cod]
