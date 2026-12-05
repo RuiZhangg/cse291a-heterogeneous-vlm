@@ -724,6 +724,10 @@ def main() -> None:
     config = {
         "model_dir": str(model_dir),
         "frames_dir": args.frames_dir,
+        "frame_count": len(frames),
+        "question": question,
+        "prompt_length": prompt_length,
+        "trace_in": args.trace_in,
         "spatial_tiles": args.spatial_tiles,
         "thumbnail": args.thumbnail,
         "tiles_total": total_tiles,
