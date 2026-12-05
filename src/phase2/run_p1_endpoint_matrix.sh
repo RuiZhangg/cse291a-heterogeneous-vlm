@@ -35,7 +35,7 @@ echo "$ROOT" > runs/phase2_p1_endpoint_latest.txt
 PLAN="$ROOT/matrix_plan.tsv"
 if [[ ! -f "$PLAN" ]]; then
     env PYTHONPATH=src python -m phase2.p1_endpoint_matrix plan \
-        --trace-root configs/phase2/p1_traces \
+        --trace-root "$PROJECT_ROOT/configs/phase2/p1_traces" \
         --out "$PLAN"
 fi
 

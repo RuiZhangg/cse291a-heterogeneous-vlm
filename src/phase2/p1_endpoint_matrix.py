@@ -15,7 +15,8 @@ import numpy as np
 from phase2.arrival_traces import read_trace_csv
 
 
-TRACE_ROOT = Path("configs/phase2/p1_traces")
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+TRACE_ROOT = PROJECT_ROOT / "configs/phase2/p1_traces"
 TRACE_ORDERS = {
     101: (0.0, 1.0, 4.0, 0.25, 2.0, 0.5),
     202: (2.0, 0.5, 0.25, 4.0, 1.0, 0.0),
