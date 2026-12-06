@@ -12,6 +12,7 @@ from phase2.p4_serial_matrix import (
     SerialSpec,
     matrix_specs,
     validate_matrix,
+    validate_smoke_pair,
     validate_single,
     write_plan,
 )
@@ -188,6 +189,32 @@ class P4SerialMatrixTests(unittest.TestCase):
             )
             self.assertTrue(result["valid"], result["errors"])
             self.assertEqual(len(result["comparisons"]), 2)
+
+    def test_smoke_pair_requires_exact_paired_requests(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            frozen = root / "frozen.csv"
+            gpu_run, _ = self.make_fixture(
+                root, npu_tiles=2, serial_order="GPU_FIRST",
+                config_id="gpu-first", sequence=1, frozen=frozen,
+            )
+            npu_run, _ = self.make_fixture(
+                root, npu_tiles=2, serial_order="NPU_FIRST",
+                config_id="npu-first", sequence=2, frozen=frozen,
+            )
+            result = validate_smoke_pair(
+                gpu_run, npu_run, requests_expected=3, max_tokens=2
+            )
+            self.assertTrue(result["valid"], result["errors"])
+            with (npu_run / "results.csv").open(newline="") as handle:
+                rows = list(csv.DictReader(handle))
+            rows[0]["frame_id"] = "different.jpg"
+            write_csv(npu_run / "results.csv", rows)
+            result = validate_smoke_pair(
+                gpu_run, npu_run, requests_expected=3, max_tokens=2
+            )
+            self.assertFalse(result["valid"])
+            self.assertTrue(any("frame_id" in error for error in result["errors"]))
 
 
 if __name__ == "__main__":

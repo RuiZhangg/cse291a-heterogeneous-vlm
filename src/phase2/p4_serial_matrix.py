@@ -9,6 +9,7 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Any
 
+from phase2.arrival_traces import read_trace_csv
 from phase2.p1_endpoint_matrix import PRIMARY_METRICS, TRACE_ORDERS
 from phase2.p2_offload_matrix import OffloadSpec, validate_single as validate_p2_single
 
@@ -294,6 +295,73 @@ def validate_matrix(
     }
 
 
+def validate_smoke_pair(
+    gpu_first_dir: str | Path,
+    npu_first_dir: str | Path,
+    *,
+    requests_expected: int = 6,
+    max_tokens: int = 2,
+) -> dict[str, Any]:
+    directories = {
+        "GPU_FIRST": Path(gpu_first_dir),
+        "NPU_FIRST": Path(npu_first_dir),
+    }
+    errors: list[str] = []
+    results: dict[str, dict[str, Any]] = {}
+    configs: dict[str, dict[str, Any]] = {}
+    reference_trace = read_trace_csv(directories["GPU_FIRST"] / "trace.csv")
+    for position, (serial_order, path) in enumerate(directories.items()):
+        try:
+            config = json.loads((path / "config.json").read_text())
+        except (OSError, ValueError, json.JSONDecodeError) as error:
+            errors.append(f"{serial_order} config read failure: {error}")
+            continue
+        configs[serial_order] = config
+        spec = SerialSpec(
+            sequence=position + 1, block=0, position=position,
+            config_id=f"smoke-{serial_order.lower()}",
+            seed=int(config["seed"]), target_scv=float(config["target_scv"]),
+            scv_slug=scv_slug(float(config["target_scv"])),
+            npu_tiles=int(config["npu_tiles"]),
+            offload_fraction=int(config["npu_tiles"]) / int(config["tiles_total"]),
+            execution_mode="serial", serial_order=serial_order,
+            trace_path=str(directories["GPU_FIRST"] / "trace.csv"),
+            trace_hash=reference_trace.trace_hash,
+            realized_scv=float(config["realized_scv"]),
+        )
+        result = validate_single(
+            path, spec, requests_expected=requests_expected,
+            max_tokens=max_tokens,
+        )
+        results[serial_order] = result
+        errors.extend(f"{serial_order}: {error}" for error in result["errors"])
+
+    if len(configs) == 2:
+        comparable = (
+            "seed", "target_scv", "realized_scv", "npu_tiles", "requests",
+            "max_tokens", "tiles_total", "trace_hash",
+        )
+        for key in comparable:
+            if configs["GPU_FIRST"].get(key) != configs["NPU_FIRST"].get(key):
+                errors.append(f"smoke config mismatch for {key}")
+        gpu_rows = _read_csv(directories["GPU_FIRST"] / "results.csv")
+        npu_rows = _read_csv(directories["NPU_FIRST"] / "results.csv")
+        for key in ("request_id", "frame_id", "planned_arrival_s", "trace_hash"):
+            if [row[key] for row in gpu_rows] != [row[key] for row in npu_rows]:
+                errors.append(f"smoke paired request mismatch for {key}")
+    return {
+        "valid": not errors and len(results) == 2,
+        "errors": errors,
+        "orders": {
+            order: {
+                "valid": result["valid"],
+                "summary": result["summary"],
+            }
+            for order, result in results.items()
+        },
+    }
+
+
 def _write_json(path: Path, value: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, indent=2, sort_keys=True) + "\n")
@@ -325,6 +393,10 @@ def main() -> None:
     matrix.add_argument("--validation-out", required=True)
     matrix.add_argument("--summary-out", required=True)
     matrix.add_argument("--comparisons-out", required=True)
+    smoke = subparsers.add_parser("validate-smoke-pair")
+    smoke.add_argument("--gpu-first-dir", required=True)
+    smoke.add_argument("--npu-first-dir", required=True)
+    smoke.add_argument("--out", required=True)
     args = parser.parse_args()
 
     if args.command == "plan":
@@ -339,6 +411,13 @@ def main() -> None:
                 f"expected one plan row for {args.config_id}, found {len(matches)}"
             )
         result = validate_single(args.run_dir, matches[0])
+        _write_json(Path(args.out), result)
+        print(json.dumps(result, indent=2, sort_keys=True))
+        if not result["valid"]:
+            raise SystemExit(1)
+        return
+    if args.command == "validate-smoke-pair":
+        result = validate_smoke_pair(args.gpu_first_dir, args.npu_first_dir)
         _write_json(Path(args.out), result)
         print(json.dumps(result, indent=2, sort_keys=True))
         if not result["valid"]:
