@@ -1,0 +1,20 @@
+{
+  "npu_first_beats_gpu_first_e2e_ms_p50": 9,
+  "npu_first_beats_gpu_first_e2e_ms_p95": 10,
+  "npu_first_beats_gpu_first_external_ttft_ms_p50": 14,
+  "npu_first_beats_gpu_first_external_ttft_ms_p95": 10,
+  "npu_minus_gpu_first_e2e_ms_p50_mean": 38.16933555173732,
+  "npu_minus_gpu_first_e2e_ms_p95_mean": 79.6047645066643,
+  "npu_minus_gpu_first_external_ttft_ms_p50_mean": 28.874539060606843,
+  "npu_minus_gpu_first_external_ttft_ms_p95_mean": 74.9607559382206,
+  "p4_runs": 42,
+  "paired_conditions": 42,
+  "serial_beats_parallel_e2e_ms_p50": 1,
+  "serial_beats_parallel_e2e_ms_p95": 4,
+  "serial_beats_parallel_external_ttft_ms_p50": 0,
+  "serial_beats_parallel_external_ttft_ms_p95": 3,
+  "serial_minus_parallel_e2e_ms_p50_mean": 127.60177056216413,
+  "serial_minus_parallel_e2e_ms_p95_mean": 129.34634061641106,
+  "serial_minus_parallel_external_ttft_ms_p50_mean": 131.17941566521213,
+  "serial_minus_parallel_external_ttft_ms_p95_mean": 133.2108188354011
+}
