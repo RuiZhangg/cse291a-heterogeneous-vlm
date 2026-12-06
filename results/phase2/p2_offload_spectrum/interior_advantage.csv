@@ -1,0 +1,5 @@
+metric,interior_wins,trace_count,best_k0_count,best_k1_count,best_k2_count,best_k3_count,best_k4_count,best_k5_count,interior_advantage_ms_mean,interior_advantage_ms_min,interior_advantage_ms_max
+e2e_ms_p50,18,18,0,0,9,2,7,0,115.155493038603,23.95995007827878,260.73453947901726
+e2e_ms_p95,17,18,0,0,3,3,11,1,195.5883568974542,48.02186214365065,489.66760821640537
+external_ttft_ms_p50,18,18,0,0,12,1,5,0,123.58882192832728,62.596415635198355,285.12820275500417
+external_ttft_ms_p95,18,18,0,0,5,2,11,0,197.35876998812384,60.26081498712301,472.1392861567442
