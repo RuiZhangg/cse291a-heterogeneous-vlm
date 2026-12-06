@@ -71,8 +71,10 @@ class RequestState:
     routing_start_s: float
     routing_end_s: float
     plan: tuple[str, ...]
+    pixels_by_tile: tuple[np.ndarray, ...]
     tile_results: dict[int, TileResult] = field(default_factory=dict)
     join_ready_s: float | None = None
+    second_group_enqueued: bool = False
 
 
 def parse_args() -> argparse.Namespace:
@@ -85,6 +87,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--spatial-tiles", type=int, choices=(1, 2, 4), required=True)
     parser.add_argument("--thumbnail", action="store_true")
     parser.add_argument("--npu-tiles", type=int, required=True)
+    parser.add_argument(
+        "--execution-mode", choices=("parallel", "serial"), default="parallel"
+    )
+    parser.add_argument(
+        "--serial-order", choices=("GPU_FIRST", "NPU_FIRST")
+    )
     parser.add_argument("--rate", type=float, required=True)
     parser.add_argument("--target-scv", type=float, required=True)
     parser.add_argument("--requests", type=int, required=True)
@@ -106,6 +114,10 @@ def parse_args() -> argparse.Namespace:
         parser.error("--target-scv must be nonnegative")
     if args.warmups < 0 or args.max_tokens <= 0:
         parser.error("--warmups must be nonnegative and --max-tokens positive")
+    if args.execution_mode == "serial" and args.serial_order is None:
+        parser.error("--serial-order is required in serial execution mode")
+    if args.execution_mode == "parallel" and args.serial_order is not None:
+        parser.error("--serial-order is valid only in serial execution mode")
     return args
 
 
@@ -361,6 +373,7 @@ def main() -> None:
     device_queues = {device: queue.Queue() for device in ("GPU", "NPU")}
     completion_queue: queue.Queue[TileResult | WorkerDone] = queue.Queue()
     decoder_queue: queue.Queue[tuple[RequestState, np.ndarray] | None] = queue.Queue()
+    all_groups_enqueued = threading.Event()
     states: dict[int, RequestState] = {}
     request_rows: list[dict[str, Any]] = []
     tile_rows: list[dict[str, Any]] = []
@@ -405,6 +418,24 @@ def main() -> None:
         finally:
             completion_queue.put(WorkerDone(device))
 
+    def enqueue_device_group(state: RequestState, device: str) -> int:
+        enqueued_count = 0
+        for tile_index, planned_device in enumerate(state.plan):
+            if planned_device != device:
+                continue
+            enqueued = time.perf_counter()
+            device_queues[device].put(
+                TileTask(
+                    request_id=state.request_id,
+                    tile_index=tile_index,
+                    planned_device=device,
+                    enqueue_s=enqueued,
+                    pixels=state.pixels_by_tile[tile_index],
+                )
+            )
+            enqueued_count += 1
+        return enqueued_count
+
     def join_worker() -> None:
         finished_workers = 0
         try:
@@ -419,6 +450,21 @@ def main() -> None:
                         f"duplicate tile {item.tile_index} for request {item.request_id}"
                     )
                 state.tile_results[item.tile_index] = item
+                if args.execution_mode == "serial" and not state.second_group_enqueued:
+                    first_device = args.serial_order.split("_", 1)[0]
+                    second_device = "NPU" if first_device == "GPU" else "GPU"
+                    first_indices = {
+                        index for index, device in enumerate(state.plan)
+                        if device == first_device
+                    }
+                    if first_indices.issubset(state.tile_results):
+                        enqueue_device_group(state, second_device)
+                        state.second_group_enqueued = True
+                        if (
+                            len(states) == args.requests
+                            and all(item.second_group_enqueued for item in states.values())
+                        ):
+                            all_groups_enqueued.set()
                 if len(state.tile_results) == total_tiles:
                     visual = reassemble_tile_features(
                         (
@@ -480,6 +526,8 @@ def main() -> None:
                         device == "NPU" for device in state.plan
                     ) / total_tiles,
                     "tile_assignment": plan_signature(state.plan),
+                    "execution_mode": args.execution_mode,
+                    "serial_order": args.serial_order or "",
                     "routing_overhead_ms": (
                         state.routing_end_s - state.routing_start_s
                     ) * 1000,
@@ -566,20 +614,26 @@ def main() -> None:
             routing_start_s=routing_start,
             routing_end_s=0.0,
             plan=plan,
+            pixels_by_tile=tuple(frames[frame_index]),
         )
         states[request_id] = state
-        for tile_index, device in enumerate(plan):
-            enqueued = time.perf_counter()
-            device_queues[device].put(
-                TileTask(
-                    request_id=request_id,
-                    tile_index=tile_index,
-                    planned_device=device,
-                    enqueue_s=enqueued,
-                    pixels=frames[frame_index][tile_index],
-                )
-            )
+        if args.execution_mode == "parallel":
+            enqueue_device_group(state, "GPU")
+            enqueue_device_group(state, "NPU")
+            state.second_group_enqueued = True
+        else:
+            first_device = args.serial_order.split("_", 1)[0]
+            second_device = "NPU" if first_device == "GPU" else "GPU"
+            if enqueue_device_group(state, first_device) == 0:
+                enqueue_device_group(state, second_device)
+                state.second_group_enqueued = True
         state.routing_end_s = time.perf_counter()
+
+    if args.execution_mode == "serial":
+        if all(state.second_group_enqueued for state in states.values()):
+            all_groups_enqueued.set()
+        if not all_groups_enqueued.wait(timeout=600):
+            raise RuntimeError("timed out waiting for serial second groups to enqueue")
 
     for device in ("GPU", "NPU"):
         device_queues[device].put(None)
@@ -696,7 +750,8 @@ def main() -> None:
         "request_id", "frame_id", "trace_hash", "target_rate", "realized_rate",
         "target_scv", "realized_scv", "planned_arrival_s", "actual_arrival_s",
         "arrival_lag_ms", "tiles_total", "tiles_gpu", "tiles_npu",
-        "offload_fraction", "tile_assignment", "routing_overhead_ms",
+        "offload_fraction", "tile_assignment", "execution_mode", "serial_order",
+        "routing_overhead_ms",
         "vision_start_s", "vision_end_s", "join_ready_s", "vision_wait_ms", "vision_total_ms",
         "vision_makespan_ms", "join_wait_ms", "gpu_tile_wait_sum_ms",
         "gpu_tile_wait_max_ms", "gpu_tile_service_sum_ms",
@@ -732,6 +787,8 @@ def main() -> None:
         "thumbnail": args.thumbnail,
         "tiles_total": total_tiles,
         "npu_tiles": args.npu_tiles,
+        "execution_mode": args.execution_mode,
+        "serial_order": args.serial_order or "",
         "rate": args.rate,
         "target_scv": args.target_scv,
         "realized_scv": diagnostics["realized_scv"],
