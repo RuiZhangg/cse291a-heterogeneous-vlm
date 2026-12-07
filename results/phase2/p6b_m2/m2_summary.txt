@@ -1,0 +1,7 @@
+P6B-M2 bounded descriptor conclusion
+e2e_ms_p50: IDC10 direction concordant 38/48; median absolute relative difference 0.463386; best action changed 4/12
+e2e_ms_p95: IDC10 direction concordant 34/48; median absolute relative difference 0.161172; best action changed 8/12
+external_ttft_ms_p50: IDC10 direction concordant 38/48; median absolute relative difference 0.475131; best action changed 3/12
+external_ttft_ms_p95: IDC10 direction concordant 34/48; median absolute relative difference 0.161586; best action changed 7/12
+e2e_ms_p50: median signed relative difference -0.440731
+e2e_ms_p95: median signed relative difference 0.009049
