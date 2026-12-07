@@ -1,0 +1,79 @@
+{
+  "errors": [],
+  "separations": [
+    {
+      "lag1_delta": 0.4621369180431169,
+      "long_lag1": 0.8831558751861809,
+      "long_prior_2s_p95": 9.0,
+      "long_run_mean": 4.615384615384615,
+      "run_mean_delta": 1.615384615384615,
+      "seed": 101,
+      "short_lag1": 0.421018957143064,
+      "short_prior_2s_p95": 6.0,
+      "short_run_mean": 3.0,
+      "target_scv": 1.0
+    },
+    {
+      "lag1_delta": 0.524734912355444,
+      "long_lag1": 0.801606843252925,
+      "long_prior_2s_p95": 11.0,
+      "long_run_mean": 6.0,
+      "run_mean_delta": 3.142857142857143,
+      "seed": 202,
+      "short_lag1": 0.27687193089748097,
+      "short_prior_2s_p95": 5.0,
+      "short_run_mean": 2.857142857142857,
+      "target_scv": 1.0
+    },
+    {
+      "lag1_delta": 0.5815319278680623,
+      "long_lag1": 0.8774651778938187,
+      "long_prior_2s_p95": 14.0,
+      "long_run_mean": 7.5,
+      "run_mean_delta": 5.0,
+      "seed": 303,
+      "short_lag1": 0.29593325002575643,
+      "short_prior_2s_p95": 6.049999999999997,
+      "short_run_mean": 2.5,
+      "target_scv": 1.0
+    },
+    {
+      "lag1_delta": 0.26265068810984915,
+      "long_lag1": 0.7492738585526191,
+      "long_prior_2s_p95": 26.049999999999997,
+      "long_run_mean": 6.0,
+      "run_mean_delta": 2.6666666666666665,
+      "seed": 101,
+      "short_lag1": 0.4866231704427699,
+      "short_prior_2s_p95": 14.0,
+      "short_run_mean": 3.3333333333333335,
+      "target_scv": 4.0
+    },
+    {
+      "lag1_delta": 0.6856356036510979,
+      "long_lag1": 0.71812919198566,
+      "long_prior_2s_p95": 39.05,
+      "long_run_mean": 6.0,
+      "run_mean_delta": 3.272727272727273,
+      "seed": 202,
+      "short_lag1": 0.03249358833456216,
+      "short_prior_2s_p95": 8.0,
+      "short_run_mean": 2.727272727272727,
+      "target_scv": 4.0
+    },
+    {
+      "lag1_delta": 0.20571716889632147,
+      "long_lag1": 0.5745211229091495,
+      "long_prior_2s_p95": 26.0,
+      "long_run_mean": 5.0,
+      "run_mean_delta": 2.0,
+      "seed": 303,
+      "short_lag1": 0.368803954012828,
+      "short_prior_2s_p95": 14.049999999999997,
+      "short_run_mean": 3.0,
+      "target_scv": 4.0
+    }
+  ],
+  "trace_count": 12,
+  "valid": true
+}
