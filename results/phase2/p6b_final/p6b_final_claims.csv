@@ -1,0 +1,6 @@
+claim,evidence,scope
+Persistence is a causal workload dimension,M1 rho 0.20 to 0.85 raises E2E p50 and p95 in 24/24 paired endpoint cells,"five-tile InternVL2-1B pipeline at 1 request/s, SCV 1 and 4"
+Short-window IDC is insufficient,M2 matched IDC2 within 3.4% yet median absolute E2E differences are 46.3% p50 and 16.1% p95,AR versus block ordering with identical gap multisets
+Placement depends on temporal shape,M2 changes the best E2E action in 4/12 p50 and 8/12 p95 trace pairs,"tested k values 0, 2, 4, and 5"
+Multi-timescale information is the minimum supported descriptor,IDC10 direction agrees with E2E p95 in 34/48 M2 action pairs,does not prove joint IDC2 plus IDC10 sufficiency or insufficiency
+The bottleneck migrates with offload,larger k suppresses decoder queue area while increasing NPU subsystem occupancy and tail exposure,one serialized GPU language worker and sequential static tile calls
