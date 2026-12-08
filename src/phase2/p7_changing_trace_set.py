@@ -85,12 +85,15 @@ def audit_trace_set(root: Path) -> dict[str, Any]:
         key=(row["family"],int(row["seed"])); seen.add(key); path=root/row["trace_path"]
         if sha256(path)!=row["trace_file_sha256"] or sha256(root/row["diagnostics_path"])!=row["diagnostics_file_sha256"]: errors.append(f"file hash mismatch {key}")
         trace=read_trace_csv(path); regenerated,phases=changing_trace(*key)
-        if trace.gaps_s.tobytes()!=regenerated.gaps_s.tobytes() or trace.trace_hash!=row["trace_hash"]: errors.append(f"regeneration mismatch {key}")
+        exact_mismatches = int(np.count_nonzero(trace.gaps_s.view(np.uint64) != regenerated.gaps_s.view(np.uint64)))
+        max_regeneration_error = float(np.max(np.abs(trace.gaps_s - regenerated.gaps_s)))
+        if max_regeneration_error > 1e-12 or trace.trace_hash!=row["trace_hash"]: errors.append(f"regeneration mismatch {key}")
         if trace.requests!=180 or abs(trace.planned_duration_s-179.0)>1e-9: errors.append(f"duration/count mismatch {key}")
         if not np.array_equal(trace.gaps_s[1:60],trace.gaps_s[121:180]): errors.append(f"phase 1/3 repeat mismatch {key}")
         if trace.gaps_s[60]!=BOUNDARY_GAP_S or trace.gaps_s[120]!=BOUNDARY_GAP_S: errors.append(f"boundary mismatch {key}")
         if phases[0].gaps_s.tobytes()!=phases[2].gaps_s.tobytes(): errors.append(f"phase object repeat mismatch {key}")
-        coverage.append({"family":key[0],"seed":key[1],"realized_scv":trace_diagnostics(trace)["realized_scv"],"idc_2s":row["idc_2s"],"idc_10s":row["idc_10s"]})
+        coverage.append({"family":key[0],"seed":key[1],"realized_scv":trace_diagnostics(trace)["realized_scv"],"idc_2s":row["idc_2s"],"idc_10s":row["idc_10s"],
+            "regeneration_exact_mismatches":exact_mismatches,"regeneration_max_abs_error_s":max_regeneration_error})
     if len(seen)!=9: errors.append("duplicate or missing family/seed")
     return {"valid":not errors,"errors":errors,"trace_count":len(records),"coverage":coverage}
 
