@@ -32,6 +32,14 @@ from phase2.offload_plan import (
     validate_tile_plan,
 )
 from phase2.interval_metrics import intersection_duration, point_in_intervals
+from phase2.p7_policy import (
+    POLICY_NAMES,
+    RoutingDecision,
+    RoutingObservation,
+    choose_routing,
+    config_hash,
+    load_policy_config,
+)
 
 
 @dataclass(frozen=True)
@@ -72,6 +80,14 @@ class RequestState:
     routing_end_s: float
     plan: tuple[str, ...]
     pixels_by_tile: tuple[np.ndarray, ...]
+    routing_policy: str
+    selected_npu_tiles: int
+    previous_npu_tiles: int
+    policy_overhead_ms: float
+    gpu_tiles_observed: int
+    npu_tiles_observed: int
+    decoder_requests_observed: int
+    decision: RoutingDecision | None
     tile_results: dict[int, TileResult] = field(default_factory=dict)
     join_ready_s: float | None = None
     second_group_enqueued: bool = False
@@ -87,6 +103,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--spatial-tiles", type=int, choices=(1, 2, 4), required=True)
     parser.add_argument("--thumbnail", action="store_true")
     parser.add_argument("--npu-tiles", type=int, required=True)
+    parser.add_argument("--routing-policy", choices=POLICY_NAMES, default="fixed")
+    parser.add_argument("--policy-config")
     parser.add_argument(
         "--execution-mode", choices=("parallel", "serial"), default="parallel"
     )
@@ -118,6 +136,8 @@ def parse_args() -> argparse.Namespace:
         parser.error("--serial-order is required in serial execution mode")
     if args.execution_mode == "parallel" and args.serial_order is not None:
         parser.error("--serial-order is valid only in serial execution mode")
+    if args.routing_policy != "fixed" and not args.policy_config:
+        parser.error("--policy-config is required for dynamic routing")
     return args
 
 
@@ -239,6 +259,12 @@ def main() -> None:
         raise ValueError(
             f"--npu-tiles {args.npu_tiles} invalid for {total_tiles} total tiles"
         )
+    policy_config = (
+        load_policy_config(args.policy_config) if args.policy_config else None
+    )
+    if policy_config and total_tiles != 5:
+        raise ValueError("P7 policy config requires exactly five image tiles")
+    policy_config_digest = config_hash(policy_config) if policy_config else ""
     print("Loaded frames:", len(frames), "tiles per frame:", total_tiles, flush=True)
 
     trace = load_trace(args)
@@ -379,6 +405,9 @@ def main() -> None:
     tile_rows: list[dict[str, Any]] = []
     errors: list[dict[str, str]] = []
     run_start = time.perf_counter()
+    outstanding_lock = threading.Lock()
+    device_outstanding = {"GPU": 0, "NPU": 0}
+    decoder_outstanding = [0]
 
     def tile_worker(device: str) -> None:
         previous_end = warmup_device_last_end.get(device, run_start)
@@ -390,7 +419,11 @@ def main() -> None:
                 if not isinstance(task, TileTask):
                     raise TypeError(f"unexpected tile task {type(task)}")
                 started = time.perf_counter()
-                feature = infer_tile(task.pixels, device)
+                try:
+                    feature = infer_tile(task.pixels, device)
+                finally:
+                    with outstanding_lock:
+                        device_outstanding[device] -= 1
                 ended = time.perf_counter()
                 completion_queue.put(
                     TileResult(
@@ -424,6 +457,8 @@ def main() -> None:
             if planned_device != device:
                 continue
             enqueued = time.perf_counter()
+            with outstanding_lock:
+                device_outstanding[device] += 1
             device_queues[device].put(
                 TileTask(
                     request_id=state.request_id,
@@ -474,6 +509,8 @@ def main() -> None:
                         total_tiles=total_tiles,
                     )
                     state.join_ready_s = time.perf_counter()
+                    with outstanding_lock:
+                        decoder_outstanding[0] += 1
                     decoder_queue.put((state, visual))
             incomplete = [
                 (state.request_id, len(state.tile_results))
@@ -501,7 +538,11 @@ def main() -> None:
                     return
                 state, visual = item
                 decode_started = time.perf_counter()
-                decoded = decode(visual)
+                try:
+                    decoded = decode(visual)
+                finally:
+                    with outstanding_lock:
+                        decoder_outstanding[0] -= 1
                 completed = time.perf_counter()
                 tile_results = list(state.tile_results.values())
                 vision_start = min(result.start_s for result in tile_results)
@@ -528,6 +569,32 @@ def main() -> None:
                     "tile_assignment": plan_signature(state.plan),
                     "execution_mode": args.execution_mode,
                     "serial_order": args.serial_order or "",
+                    "routing_policy": state.routing_policy,
+                    "selected_npu_tiles": state.selected_npu_tiles,
+                    "previous_npu_tiles": state.previous_npu_tiles,
+                    "policy_config_hash": policy_config_digest,
+                    "policy_overhead_ms": state.policy_overhead_ms,
+                    "policy_gpu_tiles_outstanding": state.gpu_tiles_observed,
+                    "policy_npu_tiles_outstanding": state.npu_tiles_observed,
+                    "policy_decoder_requests_outstanding": state.decoder_requests_observed,
+                    "previous_arrivals_2s": (
+                        state.decision.previous_arrivals_2s if state.decision else ""
+                    ),
+                    "previous_arrivals_10s": (
+                        state.decision.previous_arrivals_10s if state.decision else ""
+                    ),
+                    "arrival_bin_2s": (
+                        state.decision.arrival_bin_2s if state.decision else ""
+                    ),
+                    "arrival_bin_10s": (
+                        state.decision.arrival_bin_10s if state.decision else ""
+                    ),
+                    "arrival_lookup_k": (
+                        state.decision.arrival_lookup_k if state.decision else ""
+                    ),
+                    "policy_candidate_scores_s": (
+                        state.decision.score_signature if state.decision else ""
+                    ),
                     "routing_overhead_ms": (
                         state.routing_end_s - state.routing_start_s
                     ) * 1000,
@@ -590,6 +657,7 @@ def main() -> None:
     language_thread.start()
 
     planned_arrivals = trace.arrivals_s
+    previous_k = args.npu_tiles
     for request_id in range(args.requests):
         due = run_start + planned_arrivals[request_id]
         delay = due - time.perf_counter()
@@ -597,13 +665,40 @@ def main() -> None:
             time.sleep(delay)
         arrival = time.perf_counter()
         routing_start = time.perf_counter()
+        with outstanding_lock:
+            gpu_observed = device_outstanding["GPU"]
+            npu_observed = device_outstanding["NPU"]
+            decoder_observed = decoder_outstanding[0]
+        policy_started = time.perf_counter()
+        decision = None
+        selected_k = args.npu_tiles
+        if policy_config is not None:
+            observation = RoutingObservation(
+                request_id=request_id,
+                planned_arrival_s=float(planned_arrivals[request_id]),
+                previous_arrivals_s=tuple(
+                    float(value) for value in planned_arrivals[:request_id]
+                ),
+                gpu_tiles_outstanding=gpu_observed,
+                npu_tiles_outstanding=npu_observed,
+                decoder_requests_outstanding=decoder_observed,
+                previous_k=previous_k,
+            )
+            decision = choose_routing(
+                args.routing_policy,
+                policy_config,
+                observation,
+                fixed_k=args.npu_tiles,
+            )
+            selected_k = decision.selected_k
+        policy_ended = time.perf_counter()
         plan = make_tile_plan(
             total_tiles=total_tiles,
-            npu_tiles=args.npu_tiles,
+            npu_tiles=selected_k,
             request_id=request_id,
         )
         validate_tile_plan(
-            plan, total_tiles=total_tiles, npu_tiles=args.npu_tiles
+            plan, total_tiles=total_tiles, npu_tiles=selected_k
         )
         frame_index = request_id % len(frames)
         state = RequestState(
@@ -615,8 +710,17 @@ def main() -> None:
             routing_end_s=0.0,
             plan=plan,
             pixels_by_tile=tuple(frames[frame_index]),
+            routing_policy=args.routing_policy,
+            selected_npu_tiles=selected_k,
+            previous_npu_tiles=previous_k,
+            policy_overhead_ms=(policy_ended - policy_started) * 1000,
+            gpu_tiles_observed=gpu_observed,
+            npu_tiles_observed=npu_observed,
+            decoder_requests_observed=decoder_observed,
+            decision=decision,
         )
         states[request_id] = state
+        previous_k = selected_k
         if args.execution_mode == "parallel":
             enqueue_device_group(state, "GPU")
             enqueue_device_group(state, "NPU")
@@ -751,7 +855,12 @@ def main() -> None:
         "target_scv", "realized_scv", "planned_arrival_s", "actual_arrival_s",
         "arrival_lag_ms", "tiles_total", "tiles_gpu", "tiles_npu",
         "offload_fraction", "tile_assignment", "execution_mode", "serial_order",
-        "routing_overhead_ms",
+        "routing_policy", "selected_npu_tiles", "previous_npu_tiles",
+        "policy_config_hash", "policy_overhead_ms",
+        "policy_gpu_tiles_outstanding", "policy_npu_tiles_outstanding",
+        "policy_decoder_requests_outstanding", "previous_arrivals_2s",
+        "previous_arrivals_10s", "arrival_bin_2s", "arrival_bin_10s",
+        "arrival_lookup_k", "policy_candidate_scores_s", "routing_overhead_ms",
         "vision_start_s", "vision_end_s", "join_ready_s", "vision_wait_ms", "vision_total_ms",
         "vision_makespan_ms", "join_wait_ms", "gpu_tile_wait_sum_ms",
         "gpu_tile_wait_max_ms", "gpu_tile_service_sum_ms",
@@ -787,6 +896,9 @@ def main() -> None:
         "thumbnail": args.thumbnail,
         "tiles_total": total_tiles,
         "npu_tiles": args.npu_tiles,
+        "routing_policy": args.routing_policy,
+        "policy_config": args.policy_config or "",
+        "policy_config_hash": policy_config_digest,
         "execution_mode": args.execution_mode,
         "serial_order": args.serial_order or "",
         "rate": args.rate,

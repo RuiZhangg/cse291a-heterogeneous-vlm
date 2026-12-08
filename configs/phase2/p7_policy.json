@@ -1,0 +1,144 @@
+{
+  "actions": [
+    0,
+    2,
+    4,
+    5
+  ],
+  "arrival_bins_10s": [
+    "0-8",
+    "9-12",
+    "13+"
+  ],
+  "arrival_bins_2s": [
+    "0-1",
+    "2-3",
+    "4+"
+  ],
+  "arrival_lookup": {
+    "0-1|0-8": 4,
+    "0-1|13+": 4,
+    "0-1|9-12": 4,
+    "2-3|0-8": 5,
+    "2-3|13+": 4,
+    "2-3|9-12": 4,
+    "4+|0-8": 5,
+    "4+|13+": 5,
+    "4+|9-12": 5
+  },
+  "arrival_lookup_audit": {
+    "0-1|0-8": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 11396.62655163556,
+        "2": 4025.146065652366,
+        "4": 1338.3136769756668,
+        "5": 1409.9222642369568
+      },
+      "request_observations": 727,
+      "selected_k": 4
+    },
+    "0-1|13+": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 32629.894784651697,
+        "2": 23952.27112621069,
+        "4": 15226.35071305558,
+        "5": 16087.078631389886
+      },
+      "request_observations": 151,
+      "selected_k": 4
+    },
+    "0-1|9-12": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 13325.17366162501,
+        "2": 6308.230535686013,
+        "4": 2010.820488166063,
+        "5": 3617.4011563416566
+      },
+      "request_observations": 120,
+      "selected_k": 4
+    },
+    "2-3|0-8": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 8579.86215967685,
+        "2": 5858.482979238033,
+        "4": 2697.3352916538715,
+        "5": 2226.785272359848
+      },
+      "request_observations": 321,
+      "selected_k": 5
+    },
+    "2-3|13+": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 27438.697683252387,
+        "2": 19911.88118569552,
+        "4": 13532.67053775487,
+        "5": 14252.530788816493
+      },
+      "request_observations": 243,
+      "selected_k": 4
+    },
+    "2-3|9-12": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 9812.31617899611,
+        "2": 5511.234959913415,
+        "4": 2324.635966168716,
+        "5": 2351.927334675565
+      },
+      "request_observations": 172,
+      "selected_k": 4
+    },
+    "4+|0-8": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 12303.69239160791,
+        "2": 9497.199600655586,
+        "4": 4747.276974283159,
+        "5": 4197.129931021482
+      },
+      "request_observations": 135,
+      "selected_k": 5
+    },
+    "4+|13+": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 35413.310848176465,
+        "2": 26113.377395272248,
+        "4": 17980.123391561196,
+        "5": 17799.671096354698
+      },
+      "request_observations": 789,
+      "selected_k": 5
+    },
+    "4+|9-12": {
+      "external_ttft_p95_ms_by_k": {
+        "0": 18118.062944291156,
+        "2": 11489.387734280897,
+        "4": 6293.33738060668,
+        "5": 5701.777158351615
+      },
+      "request_observations": 222,
+      "selected_k": 5
+    }
+  },
+  "arrival_prior_penalty_s": 0.12,
+  "arrival_windows_s": [
+    2,
+    10
+  ],
+  "decoder_service_s": 0.40997690334916115,
+  "development_execution_commit": "697eda7495db82d96627ee91bb2c437856464557",
+  "development_source": "runs/phase2/20261207-031053-p6b-m1-persistence",
+  "development_trace_count": 24,
+  "format_version": "phase2-p7-policy-v1",
+  "gpu_tile_service_s": 0.07574555138126016,
+  "interference_weight": 1.0,
+  "lookup_objective": "pooled development external_ttft_ms p95 within causal arrival-count bins",
+  "notes": "Queue score is mechanistic and frozen without P7 evaluation data.",
+  "npu_tile_service_s": 0.10682867979630828,
+  "policy_config_hash": "5805b440f6173695bd1dd086935d4c7ddac6911415b5f55b13ffe30edbaee585",
+  "switch_penalty_s": 0.05,
+  "tie_break_order": [
+    0,
+    2,
+    4,
+    5
+  ]
+}
