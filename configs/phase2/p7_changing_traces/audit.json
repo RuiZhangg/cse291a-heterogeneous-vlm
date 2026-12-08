@@ -1,0 +1,70 @@
+{
+  "coverage": [
+    {
+      "family": "SCV1_PERSISTENCE",
+      "idc_10s": 1.8478459726094263,
+      "idc_2s": 1.290130179454453,
+      "realized_scv": 0.9095687462974552,
+      "seed": 707
+    },
+    {
+      "family": "SCV1_PERSISTENCE",
+      "idc_10s": 3.06714887501239,
+      "idc_2s": 1.8943196004993756,
+      "realized_scv": 1.1030037806209563,
+      "seed": 808
+    },
+    {
+      "family": "SCV1_PERSISTENCE",
+      "idc_10s": 1.332253055695019,
+      "idc_2s": 1.6217852684144818,
+      "realized_scv": 1.0143783069424526,
+      "seed": 909
+    },
+    {
+      "family": "SCV4_PERSISTENCE",
+      "idc_10s": 9.175794721457557,
+      "idc_2s": 4.445536828963795,
+      "realized_scv": 4.153121294129044,
+      "seed": 707
+    },
+    {
+      "family": "SCV4_PERSISTENCE",
+      "idc_10s": 4.190913370998117,
+      "idc_2s": 4.257564167671766,
+      "realized_scv": 3.2497998215524557,
+      "seed": 808
+    },
+    {
+      "family": "SCV4_PERSISTENCE",
+      "idc_10s": 7.266636945154604,
+      "idc_2s": 4.1963375040975315,
+      "realized_scv": 2.788009728524608,
+      "seed": 909
+    },
+    {
+      "family": "JOINT_PRESSURE",
+      "idc_10s": 4.451734955365943,
+      "idc_2s": 4.0684510981385,
+      "realized_scv": 1.3624824120295944,
+      "seed": 707
+    },
+    {
+      "family": "JOINT_PRESSURE",
+      "idc_10s": 6.686022259037425,
+      "idc_2s": 4.107178526841448,
+      "realized_scv": 2.462857961565077,
+      "seed": 808
+    },
+    {
+      "family": "JOINT_PRESSURE",
+      "idc_10s": 2.620429189533884,
+      "idc_2s": 2.760299625468165,
+      "realized_scv": 1.945205802348968,
+      "seed": 909
+    }
+  ],
+  "errors": [],
+  "trace_count": 9,
+  "valid": true
+}
