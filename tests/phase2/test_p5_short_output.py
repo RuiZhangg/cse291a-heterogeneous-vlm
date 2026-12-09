@@ -5,7 +5,7 @@ from pathlib import Path
 
 from phase2.analyze_p2_offload import MECHANISM, PRIMARY
 from phase2.analyze_p5_short_output import optima, paired_effects
-from phase2.p5_short_output_matrix import TARGET_SCVS, matrix_specs, write_plan
+from phase2.p5_short_output_matrix import REDUCED_ACTIONS, TARGET_SCVS, matrix_specs, write_plan
 from phase2.p2_offload_matrix import read_plan
 
 
@@ -28,6 +28,17 @@ class P5ShortOutputTests(unittest.TestCase):
             plan = Path(temporary) / "plan.tsv"
             write_plan(plan, specs)
             self.assertEqual(read_plan(plan), specs)
+
+    def test_reduced_matrix_is_preregistered_fallback(self):
+        specs = matrix_specs(actions=REDUCED_ACTIONS)
+        self.assertEqual(len(specs), 36)
+        for block in range(9):
+            group = [spec for spec in specs if spec.block == block]
+            self.assertEqual({spec.npu_tiles for spec in group}, set(REDUCED_ACTIONS))
+        for k in REDUCED_ACTIONS:
+            counts = Counter(spec.position for spec in specs if spec.npu_tiles == k)
+            self.assertEqual(set(counts), set(range(4)))
+            self.assertLessEqual(max(counts.values()) - min(counts.values()), 1)
 
     def test_paired_analysis_finds_downward_optimum(self):
         p2 = []

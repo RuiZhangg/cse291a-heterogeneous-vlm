@@ -68,8 +68,8 @@ def paired_effects(
                 if p5_value not in ("", None) and p2_value not in ("", None) else ""
             )
         output.append(record)
-    if len(output) != 54:
-        raise ValueError(f"expected 54 paired rows, found {len(output)}")
+    if len(output) not in (36, 54):
+        raise ValueError(f"expected 36 or 54 paired rows, found {len(output)}")
     return output
 
 
@@ -81,7 +81,11 @@ def optima(
         for seed in (101, 202, 303):
             short = [row for row in p5 if row["target_scv"] == target and row["seed"] == seed]
             normal = [row for row in p2 if row["target_scv"] == target and row["seed"] == seed]
-            if len(short) != 6 or len(normal) != 6:
+            actions = {int(row["npu_tiles"]) for row in short}
+            if actions not in ({0, 2, 4, 5}, set(K_VALUES)):
+                raise ValueError(f"incomplete action surface for {(target, seed)}")
+            normal = [row for row in normal if int(row["npu_tiles"]) in actions]
+            if len(short) != len(actions) or len(normal) != len(actions):
                 raise ValueError(f"incomplete action surface for {(target, seed)}")
             record: dict[str, object] = {
                 "target_scv": target, "seed": seed,
@@ -122,7 +126,7 @@ def semantic_checks(run_root: Path, p5: list[dict[str, object]]) -> list[dict[st
                 int(row["npu_tiles"]): read_csv(run_root / str(row["attempt_path"]) / "results.csv")
                 for row in p5 if row["target_scv"] == target and row["seed"] == seed
             }
-            for k in K_VALUES:
+            for k in sorted(group):
                 rows = group[k]
                 tokens = [int(row["output_tokens"]) for row in rows]
                 output.append({
@@ -140,13 +144,14 @@ def plot_surfaces(p5: list[dict[str, object]], p2: list[dict[str, object]], outp
     fig, axes = plt.subplots(2, 2, figsize=(11.2, 7.2), constrained_layout=True)
     labels = ("E2E p50 (ms)", "E2E p95 (ms)", "TTFT p50 (ms)", "TTFT p95 (ms)")
     colors = plt.cm.viridis(np.linspace(0.08, 0.9, len(TARGETS)))
+    actions = tuple(sorted({int(row["npu_tiles"]) for row in p5}))
     for axis, field, label in zip(axes.flat, PRIMARY, labels):
         for target, color in zip(TARGETS, colors):
             for rows, style, marker, demand in ((p2, "--", "s", "32 tokens"), (p5, "-", "o", "2 tokens")):
                 means = [statistics.mean(float(row[field]) for row in rows
                                          if row["target_scv"] == target and row["npu_tiles"] == k)
-                         for k in K_VALUES]
-                axis.plot(K_VALUES, means, linestyle=style, marker=marker, color=color,
+                         for k in actions]
+                axis.plot(actions, means, linestyle=style, marker=marker, color=color,
                           alpha=0.9, linewidth=1.6, label=f"SCV {target:g}, {demand}")
         axis.set_xlabel("NPU vision tiles out of 5")
         axis.set_ylabel(label)
@@ -191,8 +196,7 @@ def main() -> None:
     parser.add_argument("--figure-dir", type=Path, required=True)
     args = parser.parse_args()
     validation = json.loads((args.run_root / "matrix_validation.json").read_text())
-    expected = {"errors": [], "valid": True, "valid_blocks": 9, "valid_configurations": 54}
-    if validation != expected:
+    if not validation.get("valid") or validation.get("errors") or validation.get("valid_blocks") != 9 or validation.get("valid_configurations") not in (36, 54):
         raise SystemExit(f"unexpected P5 validation state: {validation}")
     p5 = run_rows(read_csv(args.run_root / "summary.csv"))
     p2 = select_p2(read_csv(args.p2_runs))

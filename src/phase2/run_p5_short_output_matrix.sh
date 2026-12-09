@@ -34,9 +34,15 @@ mkdir -p "$ROOT/source_snapshot" "$ROOT/configs" "$ROOT/resume_checks"
 echo "$ROOT" > runs/phase2_p5_latest.txt
 
 PLAN="$ROOT/matrix_plan.tsv"
+P5_ACTIONS="${P5_ACTIONS:-0,1,2,3,4,5}"
+if [[ "$P5_ACTIONS" != "0,1,2,3,4,5" && "$P5_ACTIONS" != "0,2,4,5" ]]; then
+    echo "P5_ACTIONS must be 0,1,2,3,4,5 or 0,2,4,5" >&2
+    exit 2
+fi
 if [[ ! -f "$PLAN" ]]; then
     env PYTHONPATH=src python -m phase2.p5_short_output_matrix plan \
-        --trace-root "$PROJECT_ROOT/configs/phase2/p1_traces" --out "$PLAN"
+        --trace-root "$PROJECT_ROOT/configs/phase2/p1_traces" \
+        --actions "$P5_ACTIONS" --out "$PLAN"
 fi
 
 if [[ ! -f "$ROOT/manifest.txt" ]]; then
@@ -48,6 +54,7 @@ if [[ ! -f "$ROOT/manifest.txt" ]]; then
         hostname
         git rev-parse HEAD
         git status --short --untracked-files=no
+        echo "P5_ACTIONS=$P5_ACTIONS"
         python --version
         python -c 'import openvino as ov, numpy as np; print(ov.__version__); print(np.__version__); print(ov.Core().available_devices)'
         sha256sum configs/phase2/p1_traces/manifest.json

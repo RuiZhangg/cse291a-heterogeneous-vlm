@@ -13,14 +13,12 @@ from typing import Any
 from phase2.arrival_traces import read_trace_csv, trace_diagnostics
 from phase2.p1_endpoint_matrix import TRACE_ORDERS
 from phase2.p2_offload_matrix import (
-    K_BASE_ORDER,
     OffloadSpec,
     _write_json,
     _write_rows,
     offload_order,
     read_plan,
     scv_slug,
-    validate_matrix as validate_p2_matrix,
     validate_single as validate_p2_single,
 )
 
@@ -33,9 +31,16 @@ PLAN_FIELDS = (
     "realized_scv",
 )
 TARGET_SCVS = (0.0, 1.0, 4.0)
+FULL_ACTIONS = (0, 1, 2, 3, 4, 5)
+REDUCED_ACTIONS = (0, 2, 4, 5)
 
 
-def matrix_specs(trace_root: str | Path = TRACE_ROOT) -> list[OffloadSpec]:
+def matrix_specs(
+    trace_root: str | Path = TRACE_ROOT,
+    actions: tuple[int, ...] = FULL_ACTIONS,
+) -> list[OffloadSpec]:
+    if actions not in (FULL_ACTIONS, REDUCED_ACTIONS):
+        raise ValueError(f"actions must be {FULL_ACTIONS} or {REDUCED_ACTIONS}")
     root = Path(trace_root)
     manifest = json.loads((root / "manifest.json").read_text())
     records = {
@@ -48,7 +53,12 @@ def matrix_specs(trace_root: str | Path = TRACE_ROOT) -> list[OffloadSpec]:
     for seed, declared_order in TRACE_ORDERS.items():
         for target_scv in (value for value in declared_order if value in TARGET_SCVS):
             record = records[(seed, target_scv)]
-            for position, npu_tiles in enumerate(offload_order(block)):
+            if actions == FULL_ACTIONS:
+                action_order = list(offload_order(block))
+            else:
+                shift = block % len(actions)
+                action_order = list(actions[shift:] + actions[:shift])
+            for position, npu_tiles in enumerate(action_order):
                 slug = scv_slug(target_scv)
                 specs.append(
                     OffloadSpec(
@@ -114,26 +124,83 @@ def validate_smoke(run_dir: str | Path, trace_path: str | Path, npu_tiles: int) 
 def validate_matrix(root: str | Path, plan_path: str | Path) -> dict[str, Any]:
     specs = read_plan(plan_path)
     errors: list[str] = []
-    if len(specs) != 54 or len({spec.config_id for spec in specs}) != 54:
-        errors.append("plan is not 54 unique configurations")
+    actions = tuple(sorted({spec.npu_tiles for spec in specs}))
+    if actions not in (FULL_ACTIONS, REDUCED_ACTIONS):
+        errors.append(f"unsupported action set: {actions}")
+    expected = 9 * len(actions)
+    if len(specs) != expected or len({spec.config_id for spec in specs}) != expected:
+        errors.append(f"plan is not {expected} unique configurations")
     if {spec.target_scv for spec in specs} != set(TARGET_SCVS):
         errors.append("target SCV coverage mismatch")
     positions = Counter((spec.npu_tiles, spec.position) for spec in specs)
-    for npu_tiles in K_BASE_ORDER:
-        values = [positions[(npu_tiles, position)] for position in range(6)]
+    for npu_tiles in actions:
+        values = [positions[(npu_tiles, position)] for position in range(len(actions))]
         if max(values) - min(values) > 1:
             errors.append(f"position imbalance for k={npu_tiles}")
-    result = validate_p2_matrix(
-        root,
-        plan_path,
-        requests_expected=120,
-        max_tokens=2,
-        configurations_expected=54,
-        blocks_expected=9,
-    )
-    result["errors"] = errors + result["errors"]
-    result["valid"] = result["valid"] and not errors
-    return result
+    run_root = Path(root)
+    summaries: list[dict[str, Any]] = []
+    selected: dict[str, tuple[Path, dict[str, Any]]] = {}
+    for spec in specs:
+        valid_attempts: list[tuple[Path, dict[str, Any]]] = []
+        for attempt in sorted((run_root / "configs" / spec.config_id).glob("attempt-*")):
+            result = validate_single(attempt, spec)
+            if result["valid"]:
+                valid_attempts.append((attempt, result))
+        if not valid_attempts:
+            errors.append(f"{spec.config_id}: no valid attempt")
+            continue
+        attempt, result = valid_attempts[-1]
+        selected[spec.config_id] = (attempt, result)
+        summary = dict(result["summary"])
+        summary["attempt_path"] = str(attempt.relative_to(run_root))
+        summaries.append(summary)
+
+    comparisons: list[dict[str, Any]] = []
+    complete_blocks = 0
+    for block in range(9):
+        block_specs = [spec for spec in specs if spec.block == block]
+        if len(block_specs) != len(actions) or {spec.npu_tiles for spec in block_specs} != set(actions):
+            errors.append(f"block {block}: invalid action membership")
+            continue
+        if any(spec.config_id not in selected for spec in block_specs):
+            continue
+        rows_by_k: dict[int, list[dict[str, str]]] = {}
+        summary_by_k: dict[int, dict[str, Any]] = {}
+        for spec in block_specs:
+            attempt, result = selected[spec.config_id]
+            with (attempt / "results.csv").open(newline="") as handle:
+                rows_by_k[spec.npu_tiles] = list(csv.DictReader(handle))
+            summary_by_k[spec.npu_tiles] = result["summary"]
+        reference_frames = [row["frame_id"] for row in rows_by_k[0]]
+        reference_arrivals = [row["planned_arrival_s"] for row in rows_by_k[0]]
+        for k in actions:
+            if [row["frame_id"] for row in rows_by_k[k]] != reference_frames:
+                errors.append(f"block {block}: frame order differs at k={k}")
+            if [row["planned_arrival_s"] for row in rows_by_k[k]] != reference_arrivals:
+                errors.append(f"block {block}: planned arrivals differ at k={k}")
+        complete_blocks += 1
+        for k in actions:
+            spec = next(item for item in block_specs if item.npu_tiles == k)
+            row: dict[str, Any] = {
+                "block": block, "seed": spec.seed, "target_scv": spec.target_scv,
+                "realized_scv": spec.realized_scv, "trace_hash": spec.trace_hash,
+                "npu_tiles": k, "config_id": spec.config_id,
+            }
+            for metric in (
+                "e2e_ms_p50", "e2e_ms_p95",
+                "external_ttft_ms_p50", "external_ttft_ms_p95",
+            ):
+                value = summary_by_k[k][metric]
+                row[metric] = value
+                row[f"minus_k0_{metric}"] = value - summary_by_k[0][metric]
+                row[f"minus_k5_{metric}"] = value - summary_by_k[5][metric]
+            comparisons.append(row)
+    return {
+        "valid": not errors and len(summaries) == expected and complete_blocks == 9,
+        "errors": errors, "valid_configurations": len(summaries),
+        "valid_blocks": complete_blocks, "actions": list(actions),
+        "summaries": summaries, "comparisons": comparisons,
+    }
 
 
 def main() -> None:
@@ -141,6 +208,7 @@ def main() -> None:
     sub = parser.add_subparsers(dest="command", required=True)
     plan = sub.add_parser("plan")
     plan.add_argument("--trace-root", default=str(TRACE_ROOT))
+    plan.add_argument("--actions", default=",".join(map(str, FULL_ACTIONS)))
     plan.add_argument("--out", required=True)
     single = sub.add_parser("validate-single")
     single.add_argument("--run-dir", required=True)
@@ -160,7 +228,8 @@ def main() -> None:
     matrix.add_argument("--comparisons-out", required=True)
     args = parser.parse_args()
     if args.command == "plan":
-        specs = matrix_specs(args.trace_root)
+        actions = tuple(int(value) for value in args.actions.split(","))
+        specs = matrix_specs(args.trace_root, actions)
         write_plan(args.out, specs)
         print(f"wrote {len(specs)} configurations")
         return
