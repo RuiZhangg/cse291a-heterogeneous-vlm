@@ -137,6 +137,7 @@ def validate_single(
     *,
     requests_expected: int = 120,
     max_tokens: int = 32,
+    target_rate: float = 1.0,
 ) -> dict[str, Any]:
     path = Path(run_dir)
     errors: list[str] = []
@@ -239,7 +240,7 @@ def validate_single(
         expected_plan = expected_by_request[request_id]
         if row["trace_hash"] != spec.trace_hash:
             errors.append(f"request {request_id} trace hash mismatch")
-        if not _close(float(row["target_rate"]), 1.0):
+        if not _close(float(row["target_rate"]), target_rate):
             errors.append(f"request {request_id} target-rate mismatch")
         if not _close(float(row["realized_rate"]), frozen_trace.realized_rate):
             errors.append(f"request {request_id} realized-rate mismatch")

@@ -212,6 +212,7 @@ def write_trace_csv(trace: ArrivalTrace, path: str | Path) -> None:
                 "matched_duration",
                 "trace_hash",
             ),
+            lineterminator="\n",
         )
         writer.writeheader()
         for request_id, (gap, arrival) in enumerate(zip(trace.gaps_s, arrivals)):
