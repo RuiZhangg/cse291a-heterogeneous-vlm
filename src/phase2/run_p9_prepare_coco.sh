@@ -16,7 +16,7 @@ cd "$PROJECT_ROOT"
 source envs/openvino/bin/activate
 
 ANNOTATION_ZIP="$TMPDIR/annotations_trainval2017.zip"
-ANNOTATION_URL="https://images.cocodataset.org/annotations/annotations_trainval2017.zip"
+ANNOTATION_URL="http://images.cocodataset.org/annotations/annotations_trainval2017.zip"
 CAPTIONS_JSON="$PROJECT_ROOT/data/quality/coco/annotations/captions_val2017.json"
 INSTANCES_JSON="$PROJECT_ROOT/data/quality/coco/annotations/instances_val2017.json"
 SAMPLE_MANIFEST="$PROJECT_ROOT/configs/phase2/p9_quality/coco_sample.tsv"

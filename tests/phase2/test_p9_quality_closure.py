@@ -44,6 +44,7 @@ class P9QualityTests(unittest.TestCase):
             sample_coco_manifest(captions, second, sample_size=5, seed=17)
             self.assertEqual(first.read_bytes(), second.read_bytes())
             self.assertEqual(len(rows), 5); self.assertTrue(all(row["reference_count"] == 5 for row in rows))
+            self.assertTrue(all(row["coco_url"].startswith("http://") for row in rows))
             images = root / "images"; images.mkdir()
             for row in rows: Image.new("RGB", (8, 6), "red").save(images / row["file_name"])
             audit = audit_sample_images(first, images, root / "audit.json")

@@ -90,13 +90,13 @@ def sample_coco_manifest(
     for index, image_id in enumerate(chosen):
         image = images[image_id]
         file_name = str(image["file_name"])
-        url = str(image.get("coco_url") or f"https://images.cocodataset.org/val2017/{file_name}")
+        url = str(image.get("coco_url") or f"http://images.cocodataset.org/val2017/{file_name}")
         refs = references[image_id]
         rows.append({
             "selection_index": index,
             "image_id": image_id,
             "file_name": file_name,
-            "coco_url": url.replace("http://", "https://", 1),
+            "coco_url": url,
             "width": int(image["width"]),
             "height": int(image["height"]),
             "reference_count": len(refs),
