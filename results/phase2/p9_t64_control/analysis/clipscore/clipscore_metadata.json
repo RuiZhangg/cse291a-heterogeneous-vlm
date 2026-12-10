@@ -1,0 +1,11 @@
+{
+  "torch": "2.2.2",
+  "clip_model": "ViT-B/32",
+  "device": "cpu",
+  "openai_clip_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+  "prefix": "A photo depicts ",
+  "weight": 2.5,
+  "precision": "float32",
+  "existing_frame_inference": "descriptive overall and per-sequence deltas; no naive 40-frame CI",
+  "coco_inference": "paired 100-image bootstrap, seed 2919001, 10000 samples"
+}

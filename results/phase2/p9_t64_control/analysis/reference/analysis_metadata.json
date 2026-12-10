@@ -1,0 +1,18 @@
+{
+  "bootstrap_seed": 2919001,
+  "bootstrap_samples": 10000,
+  "images": 100,
+  "actions": [
+    0,
+    2,
+    3,
+    4
+  ],
+  "primary_metrics": [
+    "CIDEr",
+    "ROUGE_L"
+  ],
+  "secondary_metrics": [
+    "BLEU_4"
+  ]
+}

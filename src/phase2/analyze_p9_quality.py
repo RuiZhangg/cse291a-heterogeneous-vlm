@@ -19,7 +19,7 @@ def read_manifest(path):
     return references
 
 
-def read_candidates(path, image_ids):
+def read_candidates(path, image_ids, expected_actions=tuple(range(6))):
     by_action = {}
     with Path(path).open(newline="") as handle:
         for row in csv.DictReader(handle):
@@ -31,7 +31,7 @@ def read_candidates(path, image_ids):
             if image_id in action_rows:
                 raise ValueError(f"duplicate action/image key {action}/{image_id}")
             action_rows[image_id] = row["caption"]
-    expected = set(range(6))
+    expected = set(expected_actions)
     if set(by_action) != expected:
         raise ValueError(f"expected actions {expected}, got {set(by_action)}")
     if any(set(rows) != image_ids for rows in by_action.values()):
@@ -102,13 +102,13 @@ def write_csv(path, rows):
         writer.writerows(rows)
 
 
-def analyze(manifest, captions, output_dir):
+def analyze(manifest, captions, output_dir, actions=tuple(range(6))):
     references = read_manifest(manifest)
-    candidates = read_candidates(captions, set(references))
-    scores = {action: coco_scores(references, candidates[action]) for action in range(6)}
+    candidates = read_candidates(captions, set(references), actions)
+    scores = {action: coco_scores(references, candidates[action]) for action in actions}
     image_ids = list(references)
     per_image_rows = []
-    for action in range(6):
+    for action in actions:
         for image_id in image_ids:
             per_image_rows.append({
                 "image_id": image_id,
@@ -121,7 +121,7 @@ def analyze(manifest, captions, output_dir):
                 "caption": candidates[action][image_id],
             })
     summary_rows = []
-    for action in range(6):
+    for action in actions:
         action_rows = [row for row in per_image_rows if row["npu_tiles"] == action]
         for metric in ("BLEU_4", "ROUGE_L", "CIDEr"):
             deltas = [scores[action][metric][1][image_id] - scores[0][metric][1][image_id] for image_id in image_ids]
@@ -145,7 +145,7 @@ def analyze(manifest, captions, output_dir):
         "bootstrap_seed": BOOTSTRAP_SEED,
         "bootstrap_samples": BOOTSTRAP_SAMPLES,
         "images": len(references),
-        "actions": list(range(6)),
+        "actions": list(actions),
         "primary_metrics": ["CIDEr", "ROUGE_L"],
         "secondary_metrics": ["BLEU_4"],
     }
@@ -158,8 +158,10 @@ def main():
     parser.add_argument("--manifest", required=True)
     parser.add_argument("--captions", required=True)
     parser.add_argument("--output-dir", required=True)
+    parser.add_argument("--actions", default="0,1,2,3,4,5")
     args = parser.parse_args()
-    rows = analyze(args.manifest, args.captions, args.output_dir)
+    actions = tuple(int(value) for value in args.actions.split(","))
+    rows = analyze(args.manifest, args.captions, args.output_dir, actions)
     print(json.dumps(rows, indent=2))
 
 

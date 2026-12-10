@@ -12,7 +12,7 @@ CLIP_WEIGHT = 2.5
 OPENAI_CLIP_REVISION = "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"
 
 
-def read_branch(path, branch, image_root):
+def read_branch(path, branch, image_root, actions=tuple(range(6))):
     rows = []
     with Path(path).open(newline="") as handle:
         for row in csv.DictReader(handle):
@@ -27,10 +27,10 @@ def read_branch(path, branch, image_root):
                 "caption": row["caption"],
             })
     expected_images = 100 if branch == "coco" else 40
-    if len(rows) != expected_images * 6:
-        raise ValueError(f"{branch}: expected {expected_images * 6} rows, got {len(rows)}")
+    if len(rows) != expected_images * len(actions):
+        raise ValueError(f"{branch}: expected {expected_images * len(actions)} rows, got {len(rows)}")
     keys = {(row["image_id"], row["npu_tiles"]) for row in rows}
-    if len(keys) != len(rows) or {row["npu_tiles"] for row in rows} != set(range(6)):
+    if len(keys) != len(rows) or {row["npu_tiles"] for row in rows} != set(actions):
         raise ValueError(f"{branch}: incomplete or duplicate matrix")
     missing = sorted({row["image_path"] for row in rows if not Path(row["image_path"]).is_file()})
     if missing:
@@ -71,7 +71,7 @@ def summarize(rows):
     for branch in ("existing", "coco"):
         branch_rows = [row for row in rows if row["branch"] == branch]
         base = {row["image_id"]: row["CLIPScore"] for row in branch_rows if row["npu_tiles"] == 0}
-        for action in range(6):
+        for action in sorted({row["npu_tiles"] for row in branch_rows}):
             action_rows = [row for row in branch_rows if row["npu_tiles"] == action]
             values = [row["CLIPScore"] for row in action_rows]
             deltas = [row["CLIPScore"] - base[row["image_id"]] for row in action_rows]
@@ -98,8 +98,8 @@ def summarize(rows):
     return output
 
 
-def analyze(existing_captions, coco_captions, coco_images, download_root, output_dir):
-    rows = read_branch(existing_captions, "existing", ".") + read_branch(coco_captions, "coco", coco_images)
+def analyze(existing_captions, coco_captions, coco_images, download_root, output_dir, coco_actions=tuple(range(6))):
+    rows = read_branch(existing_captions, "existing", ".") + read_branch(coco_captions, "coco", coco_images, coco_actions)
     rows, runtime = encode_clip(rows, download_root)
     summary = summarize(rows)
     output_dir = Path(output_dir)
@@ -125,8 +125,10 @@ def main():
     parser.add_argument("--coco-images", required=True)
     parser.add_argument("--download-root", required=True)
     parser.add_argument("--output-dir", required=True)
+    parser.add_argument("--coco-actions", default="0,1,2,3,4,5")
     args = parser.parse_args()
-    print(json.dumps(analyze(args.existing_captions, args.coco_captions, args.coco_images, args.download_root, args.output_dir), indent=2))
+    actions = tuple(int(value) for value in args.coco_actions.split(","))
+    print(json.dumps(analyze(args.existing_captions, args.coco_captions, args.coco_images, args.download_root, args.output_dir, actions), indent=2))
 
 
 if __name__ == "__main__":
