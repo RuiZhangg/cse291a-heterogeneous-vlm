@@ -1,0 +1,24 @@
+{
+  "reference_environment": {
+    "python": "3.12.7",
+    "pycocoevalcap": "1.2",
+    "pycocotools": "2.0.11",
+    "numpy": "2.5.5",
+    "java": "19.0.1"
+  },
+  "clipscore_environment": {
+    "python": "3.10.8",
+    "torch": "2.2.2",
+    "torchvision": "0.17.2",
+    "numpy": "1.26.4",
+    "ftfy": "6.3.1",
+    "regex": "2025.11.3",
+    "openai_clip_revision": "d05afc436d78f1c48dc0dbf8e5980a9d471f35f6",
+    "model": "ViT-B/32",
+    "model_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+    "device": "CPU",
+    "precision": "float32",
+    "text_prefix": "A photo depicts ",
+    "weight": 2.5
+  }
+}

@@ -1,0 +1,841 @@
+branch,image_id,group,image_path,npu_tiles,caption,CLIPScore
+existing,people/frame_001.jpg,people,data/frames/people/frame_001.jpg,0,An empty room with wooden flooring.,0.7607216387987137
+existing,people/frame_002.jpg,people,data/frames/people/frame_002.jpg,0,A wooden floor and white walls.,0.6961603462696075
+existing,people/frame_003.jpg,people,data/frames/people/frame_003.jpg,0,A woman in a skirt and black top walking in a room with wooden flooring.,0.8168348670005798
+existing,people/frame_004.jpg,people,data/frames/people/frame_004.jpg,0,A woman in a skirt and blouse is dancing in a room.,0.7532677054405212
+existing,people/frame_005.jpg,people,data/frames/people/frame_005.jpg,0,A woman in a dress dancing on a wooden floor.,0.8168640732765198
+existing,people/frame_006.jpg,people,data/frames/people/frame_006.jpg,0,A woman in a black top and skirt.,0.48836786299943924
+existing,people/frame_007.jpg,people,data/frames/people/frame_007.jpg,0,An empty room with wooden flooring and white walls.,0.8333720266819
+existing,people/frame_008.jpg,people,data/frames/people/frame_008.jpg,0,An empty room with wooden flooring.,0.8162350952625275
+existing,people/frame_009.jpg,people,data/frames/people/frame_009.jpg,0,An empty room with wooden flooring.,0.7653801143169403
+existing,people/frame_010.jpg,people,data/frames/people/frame_010.jpg,0,An empty room with wooden flooring.,0.7906313240528107
+existing,people/frame_011.jpg,people,data/frames/people/frame_011.jpg,0,An empty room with wooden flooring.,0.7858604192733765
+existing,people/frame_012.jpg,people,data/frames/people/frame_012.jpg,0,An empty room with wooden flooring.,0.7902205735445023
+existing,people/frame_013.jpg,people,data/frames/people/frame_013.jpg,0,An empty room with wooden flooring.,0.7858634740114212
+existing,people/frame_014.jpg,people,data/frames/people/frame_014.jpg,0,An empty room with wooden flooring.,0.7947521656751633
+existing,people/frame_015.jpg,people,data/frames/people/frame_015.jpg,0,An empty room with wooden flooring and white walls.,0.8137129247188568
+existing,people/frame_016.jpg,people,data/frames/people/frame_016.jpg,0,A room with wooden flooring and two windows.,0.644078403711319
+existing,people/frame_017.jpg,people,data/frames/people/frame_017.jpg,0,A couple walks in a room.,0.8151132613420486
+existing,people/frame_018.jpg,people,data/frames/people/frame_018.jpg,0,Two people in black and blue.,0.589727982878685
+existing,people/frame_019.jpg,people,data/frames/people/frame_019.jpg,0,Two individuals walking in a room with wooden flooring.,0.7691214978694916
+existing,people/frame_020.jpg,people,data/frames/people/frame_020.jpg,0,An empty room with wooden flooring and two mirrors.,0.7726047933101654
+existing,traffic/frame_001.jpg,traffic,data/frames/traffic/frame_001.jpg,0,An asphalt parking lot with parking spaces marked by white lines.,0.8585311472415924
+existing,traffic/frame_002.jpg,traffic,data/frames/traffic/frame_002.jpg,0,An individual in a dark top and hat.,0.5762418732047081
+existing,traffic/frame_003.jpg,traffic,data/frames/traffic/frame_003.jpg,0,An individual is walking in a parking lot.,0.7605554908514023
+existing,traffic/frame_004.jpg,traffic,data/frames/traffic/frame_004.jpg,0,An elderly person in blue jeans and a dark top is walking in a parking lot.,0.6879972666501999
+existing,traffic/frame_005.jpg,traffic,data/frames/traffic/frame_005.jpg,0,An individual is walking in a parking lot.,0.767817348241806
+existing,traffic/frame_006.jpg,traffic,data/frames/traffic/frame_006.jpg,0,An individual is walking on a parking lot marked with white lines.,0.7924184948205948
+existing,traffic/frame_007.jpg,traffic,data/frames/traffic/frame_007.jpg,0,An individual is walking in a parking lot.,0.7592446357011795
+existing,traffic/frame_008.jpg,traffic,data/frames/traffic/frame_008.jpg,0,An empty parking lot with white parking lines.,0.8718811720609665
+existing,traffic/frame_009.jpg,traffic,data/frames/traffic/frame_009.jpg,0,A parking lot with white parking lines.,0.8637986332178116
+existing,traffic/frame_010.jpg,traffic,data/frames/traffic/frame_010.jpg,0,An asphalt parking lot with parking spaces marked with white lines.,0.8550022542476654
+existing,traffic/frame_011.jpg,traffic,data/frames/traffic/frame_011.jpg,0,An empty parking lot with white parking lines.,0.8463943004608154
+existing,traffic/frame_012.jpg,traffic,data/frames/traffic/frame_012.jpg,0,An empty parking lot with white parking lines.,0.8656182140111923
+existing,traffic/frame_013.jpg,traffic,data/frames/traffic/frame_013.jpg,0,An asphalt parking lot with white parking lines.,0.8299528807401657
+existing,traffic/frame_014.jpg,traffic,data/frames/traffic/frame_014.jpg,0,A parking lot with white parking lines.,0.8550019562244415
+existing,traffic/frame_015.jpg,traffic,data/frames/traffic/frame_015.jpg,0,A white car and a parking space.,0.8304170519113541
+existing,traffic/frame_016.jpg,traffic,data/frames/traffic/frame_016.jpg,0,A white car and a white sedan parked in a lot.,0.7350926846265793
+existing,traffic/frame_017.jpg,traffic,data/frames/traffic/frame_017.jpg,0,A white car is parked in a lot.,0.79984150826931
+existing,traffic/frame_018.jpg,traffic,data/frames/traffic/frame_018.jpg,0,A white car is parked in a lot.,0.8045830577611923
+existing,traffic/frame_019.jpg,traffic,data/frames/traffic/frame_019.jpg,0,A white car is parked in a lot.,0.7431043684482574
+existing,traffic/frame_020.jpg,traffic,data/frames/traffic/frame_020.jpg,0,An aerial view of a parking lot with parking spaces marked by white lines.,0.7575388997793198
+existing,people/frame_001.jpg,people,data/frames/people/frame_001.jpg,1,An empty room with wooden flooring.,0.7607216387987137
+existing,people/frame_002.jpg,people,data/frames/people/frame_002.jpg,1,A wooden floor and white walls.,0.6961603462696075
+existing,people/frame_003.jpg,people,data/frames/people/frame_003.jpg,1,A woman in a skirt and black top walking in a room with wooden flooring.,0.8168348670005798
+existing,people/frame_004.jpg,people,data/frames/people/frame_004.jpg,1,A woman in a skirt and blouse.,0.5915657430887222
+existing,people/frame_005.jpg,people,data/frames/people/frame_005.jpg,1,A woman in a black dress dancing on a wooden floor.,0.8314548432826996
+existing,people/frame_006.jpg,people,data/frames/people/frame_006.jpg,1,A woman in a skirt and black top is walking in a room with wooden flooring.,0.750589519739151
+existing,people/frame_007.jpg,people,data/frames/people/frame_007.jpg,1,"The main objects in this image are the wooden floor, white walls, and a doorway.",0.7828276604413986
+existing,people/frame_008.jpg,people,data/frames/people/frame_008.jpg,1,An empty room with wooden flooring.,0.8162350952625275
+existing,people/frame_009.jpg,people,data/frames/people/frame_009.jpg,1,An empty room with wooden flooring.,0.7653801143169403
+existing,people/frame_010.jpg,people,data/frames/people/frame_010.jpg,1,An empty room with wooden flooring.,0.7906313240528107
+existing,people/frame_011.jpg,people,data/frames/people/frame_011.jpg,1,An empty room with wooden flooring.,0.7858604192733765
+existing,people/frame_012.jpg,people,data/frames/people/frame_012.jpg,1,An empty room with wooden flooring and white walls.,0.8016277849674225
+existing,people/frame_013.jpg,people,data/frames/people/frame_013.jpg,1,An empty room with wooden flooring and white walls.,0.7951289415359497
+existing,people/frame_014.jpg,people,data/frames/people/frame_014.jpg,1,An empty room with wooden flooring.,0.7947521656751633
+existing,people/frame_015.jpg,people,data/frames/people/frame_015.jpg,1,An empty room with wooden flooring.,0.8020137250423431
+existing,people/frame_016.jpg,people,data/frames/people/frame_016.jpg,1,"A wooden floor, two individuals, and a doorway.",0.6812486052513123
+existing,people/frame_017.jpg,people,data/frames/people/frame_017.jpg,1,A couple walks in opposite directions in a room with wooden flooring.,0.851166844367981
+existing,people/frame_018.jpg,people,data/frames/people/frame_018.jpg,1,Two people in black and blue walking in a room with wooden flooring.,0.740610659122467
+existing,people/frame_019.jpg,people,data/frames/people/frame_019.jpg,1,Two individuals in casual clothing walking in a room with wooden flooring.,0.7585392147302628
+existing,people/frame_020.jpg,people,data/frames/people/frame_020.jpg,1,"The main objects in this image are a room with wooden flooring, two individuals, and two large mirrors.",0.7151024043560028
+existing,traffic/frame_001.jpg,traffic,data/frames/traffic/frame_001.jpg,1,Parking lot with white lines.,0.8695823699235916
+existing,traffic/frame_002.jpg,traffic,data/frames/traffic/frame_002.jpg,1,An individual is standing in a parking lot.,0.8097056299448013
+existing,traffic/frame_003.jpg,traffic,data/frames/traffic/frame_003.jpg,1,An individual walking in a parking lot.,0.771753191947937
+existing,traffic/frame_004.jpg,traffic,data/frames/traffic/frame_004.jpg,1,An elderly person in blue jeans and a dark top is walking in a parking lot.,0.6879972666501999
+existing,traffic/frame_005.jpg,traffic,data/frames/traffic/frame_005.jpg,1,An individual is walking in a parking lot.,0.767817348241806
+existing,traffic/frame_006.jpg,traffic,data/frames/traffic/frame_006.jpg,1,An individual is walking in a parking lot.,0.7687219232320786
+existing,traffic/frame_007.jpg,traffic,data/frames/traffic/frame_007.jpg,1,An individual walking in a parking lot.,0.7741250097751617
+existing,traffic/frame_008.jpg,traffic,data/frames/traffic/frame_008.jpg,1,An empty parking lot with white parking lines.,0.8718811720609665
+existing,traffic/frame_009.jpg,traffic,data/frames/traffic/frame_009.jpg,1,An asphalt parking lot with parking spaces marked on it.,0.8469408750534058
+existing,traffic/frame_010.jpg,traffic,data/frames/traffic/frame_010.jpg,1,An empty parking lot with white parking lines.,0.8753141015768051
+existing,traffic/frame_011.jpg,traffic,data/frames/traffic/frame_011.jpg,1,An empty parking lot with white parking lines.,0.8463943004608154
+existing,traffic/frame_012.jpg,traffic,data/frames/traffic/frame_012.jpg,1,An empty parking lot with white parking lines.,0.8656182140111923
+existing,traffic/frame_013.jpg,traffic,data/frames/traffic/frame_013.jpg,1,An asphalt parking lot with white parking lines.,0.8299528807401657
+existing,traffic/frame_014.jpg,traffic,data/frames/traffic/frame_014.jpg,1,An empty parking lot with white parking lines.,0.8618362247943878
+existing,traffic/frame_015.jpg,traffic,data/frames/traffic/frame_015.jpg,1,A white car and a parking space.,0.8304170519113541
+existing,traffic/frame_016.jpg,traffic,data/frames/traffic/frame_016.jpg,1,A white car parked in a lot.,0.7765239477157593
+existing,traffic/frame_017.jpg,traffic,data/frames/traffic/frame_017.jpg,1,A white car parked in a lot.,0.7967409491539001
+existing,traffic/frame_018.jpg,traffic,data/frames/traffic/frame_018.jpg,1,A white car is parked in a lot.,0.8045830577611923
+existing,traffic/frame_019.jpg,traffic,data/frames/traffic/frame_019.jpg,1,A white car parked in a lot.,0.7460704445838928
+existing,traffic/frame_020.jpg,traffic,data/frames/traffic/frame_020.jpg,1,A parking space marked with a white line and a white circular drain.,0.775073766708374
+existing,people/frame_001.jpg,people,data/frames/people/frame_001.jpg,2,An empty room with wooden flooring.,0.7607216387987137
+existing,people/frame_002.jpg,people,data/frames/people/frame_002.jpg,2,An empty room with wooden flooring and white walls.,0.6996394693851471
+existing,people/frame_003.jpg,people,data/frames/people/frame_003.jpg,2,A woman in a skirt and black top walking in a room with white walls.,0.8148518204689026
+existing,people/frame_004.jpg,people,data/frames/people/frame_004.jpg,2,A woman in a skirt and blouse is dancing on a wooden floor in a room.,0.7773429900407791
+existing,people/frame_005.jpg,people,data/frames/people/frame_005.jpg,2,A woman in a black dress is dancing in a room with wooden flooring.,0.8781338483095169
+existing,people/frame_006.jpg,people,data/frames/people/frame_006.jpg,2,A woman in a skirt and black top walking in a room with wooden flooring.,0.7342841476202011
+existing,people/frame_007.jpg,people,data/frames/people/frame_007.jpg,2,An empty room with wooden flooring.,0.8183158934116364
+existing,people/frame_008.jpg,people,data/frames/people/frame_008.jpg,2,An empty room with wooden flooring.,0.8162350952625275
+existing,people/frame_009.jpg,people,data/frames/people/frame_009.jpg,2,An empty room with wooden flooring.,0.7653801143169403
+existing,people/frame_010.jpg,people,data/frames/people/frame_010.jpg,2,An empty room with wooden flooring.,0.7906313240528107
+existing,people/frame_011.jpg,people,data/frames/people/frame_011.jpg,2,An empty room with wooden flooring.,0.7858604192733765
+existing,people/frame_012.jpg,people,data/frames/people/frame_012.jpg,2,An empty room with wooden flooring and white walls.,0.8016277849674225
+existing,people/frame_013.jpg,people,data/frames/people/frame_013.jpg,2,An empty room with wooden flooring.,0.7858634740114212
+existing,people/frame_014.jpg,people,data/frames/people/frame_014.jpg,2,An empty room with wooden flooring and white walls.,0.8038651943206787
+existing,people/frame_015.jpg,people,data/frames/people/frame_015.jpg,2,An empty room with wooden flooring and white walls.,0.8137129247188568
+existing,people/frame_016.jpg,people,data/frames/people/frame_016.jpg,2,Two people in black and blue walking in a room with wooden flooring.,0.7226963341236115
+existing,people/frame_017.jpg,people,data/frames/people/frame_017.jpg,2,A couple walks in a room.,0.8151132613420486
+existing,people/frame_018.jpg,people,data/frames/people/frame_018.jpg,2,Two people in black and blue walking in a room with wooden flooring.,0.740610659122467
+existing,people/frame_019.jpg,people,data/frames/people/frame_019.jpg,2,Two individuals in casual clothing walking in a room with wooden flooring.,0.7585392147302628
+existing,people/frame_020.jpg,people,data/frames/people/frame_020.jpg,2,"The main objects in the image are the wooden floor, white walls, and two individuals walking.",0.7413071393966675
+existing,traffic/frame_001.jpg,traffic,data/frames/traffic/frame_001.jpg,2,An asphalt parking lot with parking spaces marked by white lines.,0.8585311472415924
+existing,traffic/frame_002.jpg,traffic,data/frames/traffic/frame_002.jpg,2,An individual in a blue top and a beanie.,0.5721314996480942
+existing,traffic/frame_003.jpg,traffic,data/frames/traffic/frame_003.jpg,2,An individual is walking in a parking lot.,0.7605554908514023
+existing,traffic/frame_004.jpg,traffic,data/frames/traffic/frame_004.jpg,2,An elderly person walking in a parking lot.,0.7798650860786438
+existing,traffic/frame_005.jpg,traffic,data/frames/traffic/frame_005.jpg,2,An individual is walking in a parking lot.,0.767817348241806
+existing,traffic/frame_006.jpg,traffic,data/frames/traffic/frame_006.jpg,2,An individual is walking on a parking lot marked with white lines.,0.7924184948205948
+existing,traffic/frame_007.jpg,traffic,data/frames/traffic/frame_007.jpg,2,An individual is walking in a parking lot.,0.7592446357011795
+existing,traffic/frame_008.jpg,traffic,data/frames/traffic/frame_008.jpg,2,An empty parking lot with white parking lines.,0.8718811720609665
+existing,traffic/frame_009.jpg,traffic,data/frames/traffic/frame_009.jpg,2,Parking lot with white lines.,0.8646625280380249
+existing,traffic/frame_010.jpg,traffic,data/frames/traffic/frame_010.jpg,2,An empty parking lot with white parking lines.,0.8753141015768051
+existing,traffic/frame_011.jpg,traffic,data/frames/traffic/frame_011.jpg,2,An empty parking lot with white parking lines.,0.8463943004608154
+existing,traffic/frame_012.jpg,traffic,data/frames/traffic/frame_012.jpg,2,An empty parking lot with white parking lines.,0.8656182140111923
+existing,traffic/frame_013.jpg,traffic,data/frames/traffic/frame_013.jpg,2,An asphalt parking lot with white parking lines.,0.8299528807401657
+existing,traffic/frame_014.jpg,traffic,data/frames/traffic/frame_014.jpg,2,An asphalt parking lot with parking spaces marked with white lines.,0.8387262374162674
+existing,traffic/frame_015.jpg,traffic,data/frames/traffic/frame_015.jpg,2,A white car and a parking meter.,0.7092143595218658
+existing,traffic/frame_016.jpg,traffic,data/frames/traffic/frame_016.jpg,2,A white car parked in a lot.,0.7765239477157593
+existing,traffic/frame_017.jpg,traffic,data/frames/traffic/frame_017.jpg,2,A white car parked in a lot.,0.7967409491539001
+existing,traffic/frame_018.jpg,traffic,data/frames/traffic/frame_018.jpg,2,A white car is parked in a lot.,0.8045830577611923
+existing,traffic/frame_019.jpg,traffic,data/frames/traffic/frame_019.jpg,2,A white car is parked in a lot.,0.7431043684482574
+existing,traffic/frame_020.jpg,traffic,data/frames/traffic/frame_020.jpg,2,A parking lot with white parking spaces and a few tire marks.,0.8038558065891266
+existing,people/frame_001.jpg,people,data/frames/people/frame_001.jpg,3,An empty room with wooden flooring.,0.7607216387987137
+existing,people/frame_002.jpg,people,data/frames/people/frame_002.jpg,3,A wooden floor and white walls.,0.6961603462696075
+existing,people/frame_003.jpg,people,data/frames/people/frame_003.jpg,3,A woman in a skirt and black top walking in a room with wooden flooring.,0.8168348670005798
+existing,people/frame_004.jpg,people,data/frames/people/frame_004.jpg,3,A woman in a skirt and blouse is dancing in a room.,0.7532677054405212
+existing,people/frame_005.jpg,people,data/frames/people/frame_005.jpg,3,A woman in a dress and skirt.,0.6311163306236267
+existing,people/frame_006.jpg,people,data/frames/people/frame_006.jpg,3,A woman in a skirt and black top.,0.48107199370861053
+existing,people/frame_007.jpg,people,data/frames/people/frame_007.jpg,3,An empty room with wooden flooring and white walls.,0.8333720266819
+existing,people/frame_008.jpg,people,data/frames/people/frame_008.jpg,3,An empty room with wooden flooring.,0.8162350952625275
+existing,people/frame_009.jpg,people,data/frames/people/frame_009.jpg,3,An empty room with wooden flooring.,0.7653801143169403
+existing,people/frame_010.jpg,people,data/frames/people/frame_010.jpg,3,An empty room with wooden flooring.,0.7906313240528107
+existing,people/frame_011.jpg,people,data/frames/people/frame_011.jpg,3,An empty room with wooden flooring.,0.7858604192733765
+existing,people/frame_012.jpg,people,data/frames/people/frame_012.jpg,3,An empty room with wooden flooring.,0.7902205735445023
+existing,people/frame_013.jpg,people,data/frames/people/frame_013.jpg,3,An empty room with wooden flooring.,0.7858634740114212
+existing,people/frame_014.jpg,people,data/frames/people/frame_014.jpg,3,An empty room with wooden flooring and white walls.,0.8038651943206787
+existing,people/frame_015.jpg,people,data/frames/people/frame_015.jpg,3,An empty room with wooden flooring and white walls.,0.8137129247188568
+existing,people/frame_016.jpg,people,data/frames/people/frame_016.jpg,3,"A wooden floor, two individuals, and a doorway.",0.6812486052513123
+existing,people/frame_017.jpg,people,data/frames/people/frame_017.jpg,3,A couple walks in opposite directions through an empty room with wooden flooring.,0.8458395302295685
+existing,people/frame_018.jpg,people,data/frames/people/frame_018.jpg,3,Two people in black and blue walking in a room with wooden flooring.,0.740610659122467
+existing,people/frame_019.jpg,people,data/frames/people/frame_019.jpg,3,Two people in black and blue walking in a room with wooden flooring.,0.7461762428283691
+existing,people/frame_020.jpg,people,data/frames/people/frame_020.jpg,3,Two people walking in a room with wooden flooring.,0.7462236285209656
+existing,traffic/frame_001.jpg,traffic,data/frames/traffic/frame_001.jpg,3,An asphalt parking lot with parking spaces marked on it.,0.8527930080890656
+existing,traffic/frame_002.jpg,traffic,data/frames/traffic/frame_002.jpg,3,An individual is standing in a parking lot.,0.8097056299448013
+existing,traffic/frame_003.jpg,traffic,data/frames/traffic/frame_003.jpg,3,An individual walking in a parking lot.,0.771753191947937
+existing,traffic/frame_004.jpg,traffic,data/frames/traffic/frame_004.jpg,3,An elderly person in blue clothing is walking on a parking lot.,0.7491829991340637
+existing,traffic/frame_005.jpg,traffic,data/frames/traffic/frame_005.jpg,3,An individual is walking in a parking lot.,0.767817348241806
+existing,traffic/frame_006.jpg,traffic,data/frames/traffic/frame_006.jpg,3,An individual is walking in a parking lot.,0.7687219232320786
+existing,traffic/frame_007.jpg,traffic,data/frames/traffic/frame_007.jpg,3,An individual is standing in a parking lot.,0.802699401974678
+existing,traffic/frame_008.jpg,traffic,data/frames/traffic/frame_008.jpg,3,An aerial parking lot with marked spaces.,0.8464570343494415
+existing,traffic/frame_009.jpg,traffic,data/frames/traffic/frame_009.jpg,3,A parking lot with white parking lines.,0.8637986332178116
+existing,traffic/frame_010.jpg,traffic,data/frames/traffic/frame_010.jpg,3,An empty parking lot with white parking lines.,0.8753141015768051
+existing,traffic/frame_011.jpg,traffic,data/frames/traffic/frame_011.jpg,3,An asphalt parking lot with white parking lines.,0.8015269041061401
+existing,traffic/frame_012.jpg,traffic,data/frames/traffic/frame_012.jpg,3,An empty parking lot with white parking lines.,0.8656182140111923
+existing,traffic/frame_013.jpg,traffic,data/frames/traffic/frame_013.jpg,3,An empty parking lot with white parking lines.,0.8555290102958679
+existing,traffic/frame_014.jpg,traffic,data/frames/traffic/frame_014.jpg,3,Parking lot with white lines.,0.8577732741832733
+existing,traffic/frame_015.jpg,traffic,data/frames/traffic/frame_015.jpg,3,A white car and a parking lot.,0.8214321732521057
+existing,traffic/frame_016.jpg,traffic,data/frames/traffic/frame_016.jpg,3,A white car is parked in a lot.,0.7819275557994843
+existing,traffic/frame_017.jpg,traffic,data/frames/traffic/frame_017.jpg,3,A white car is parked in a lot.,0.79984150826931
+existing,traffic/frame_018.jpg,traffic,data/frames/traffic/frame_018.jpg,3,A white car is parked in a lot.,0.8045830577611923
+existing,traffic/frame_019.jpg,traffic,data/frames/traffic/frame_019.jpg,3,A white car is parked in a lot.,0.7431043684482574
+existing,traffic/frame_020.jpg,traffic,data/frames/traffic/frame_020.jpg,3,An empty parking lot with white parking lines.,0.8285494893789291
+existing,people/frame_001.jpg,people,data/frames/people/frame_001.jpg,4,An empty room with wooden flooring.,0.7607216387987137
+existing,people/frame_002.jpg,people,data/frames/people/frame_002.jpg,4,An empty room with wooden flooring and white walls.,0.6996394693851471
+existing,people/frame_003.jpg,people,data/frames/people/frame_003.jpg,4,A woman in a skirt and black top walking in a room with wooden flooring.,0.8168348670005798
+existing,people/frame_004.jpg,people,data/frames/people/frame_004.jpg,4,A woman in a skirt and blouse dancing on a wooden floor in a room.,0.7882755994796753
+existing,people/frame_005.jpg,people,data/frames/people/frame_005.jpg,4,A woman in a dress and skirt.,0.6311163306236267
+existing,people/frame_006.jpg,people,data/frames/people/frame_006.jpg,4,A woman in a black top and skirt.,0.48836786299943924
+existing,people/frame_007.jpg,people,data/frames/people/frame_007.jpg,4,An empty room with wooden flooring and white walls.,0.8333720266819
+existing,people/frame_008.jpg,people,data/frames/people/frame_008.jpg,4,An empty room with wooden flooring.,0.8162350952625275
+existing,people/frame_009.jpg,people,data/frames/people/frame_009.jpg,4,An empty room with wooden flooring.,0.7653801143169403
+existing,people/frame_010.jpg,people,data/frames/people/frame_010.jpg,4,An empty room with wooden flooring.,0.7906313240528107
+existing,people/frame_011.jpg,people,data/frames/people/frame_011.jpg,4,An empty room with wooden flooring.,0.7858604192733765
+existing,people/frame_012.jpg,people,data/frames/people/frame_012.jpg,4,An empty room with wooden flooring and white walls.,0.8016277849674225
+existing,people/frame_013.jpg,people,data/frames/people/frame_013.jpg,4,An empty room with wooden flooring and white walls.,0.7951289415359497
+existing,people/frame_014.jpg,people,data/frames/people/frame_014.jpg,4,An empty room with wooden flooring and white walls.,0.8038651943206787
+existing,people/frame_015.jpg,people,data/frames/people/frame_015.jpg,4,An empty room with wooden flooring.,0.8020137250423431
+existing,people/frame_016.jpg,people,data/frames/people/frame_016.jpg,4,A room with wooden flooring and two windows.,0.644078403711319
+existing,people/frame_017.jpg,people,data/frames/people/frame_017.jpg,4,A couple walks in opposite directions in a room with wooden flooring.,0.851166844367981
+existing,people/frame_018.jpg,people,data/frames/people/frame_018.jpg,4,Two people in black and blue.,0.589727982878685
+existing,people/frame_019.jpg,people,data/frames/people/frame_019.jpg,4,Two people in black and blue walking in a room with wooden flooring.,0.7461762428283691
+existing,people/frame_020.jpg,people,data/frames/people/frame_020.jpg,4,"The main objects in the image are the wooden floor, white walls, and two individuals.",0.7569914311170578
+existing,traffic/frame_001.jpg,traffic,data/frames/traffic/frame_001.jpg,4,Parking lot with white lines.,0.8695823699235916
+existing,traffic/frame_002.jpg,traffic,data/frames/traffic/frame_002.jpg,4,An individual is standing in a parking lot.,0.8097056299448013
+existing,traffic/frame_003.jpg,traffic,data/frames/traffic/frame_003.jpg,4,An individual walking in a parking lot.,0.771753191947937
+existing,traffic/frame_004.jpg,traffic,data/frames/traffic/frame_004.jpg,4,An elderly person in blue attire is walking in a parking lot.,0.7063232362270355
+existing,traffic/frame_005.jpg,traffic,data/frames/traffic/frame_005.jpg,4,An individual is walking in a parking lot.,0.767817348241806
+existing,traffic/frame_006.jpg,traffic,data/frames/traffic/frame_006.jpg,4,An individual is walking on a parking lot marked with white lines.,0.7924184948205948
+existing,traffic/frame_007.jpg,traffic,data/frames/traffic/frame_007.jpg,4,An individual is standing in a parking lot.,0.802699401974678
+existing,traffic/frame_008.jpg,traffic,data/frames/traffic/frame_008.jpg,4,An empty parking lot with white parking lines.,0.8718811720609665
+existing,traffic/frame_009.jpg,traffic,data/frames/traffic/frame_009.jpg,4,Parking lot with white lines.,0.8646625280380249
+existing,traffic/frame_010.jpg,traffic,data/frames/traffic/frame_010.jpg,4,An empty parking lot with white parking lines.,0.8753141015768051
+existing,traffic/frame_011.jpg,traffic,data/frames/traffic/frame_011.jpg,4,An empty parking lot with white parking lines.,0.8463943004608154
+existing,traffic/frame_012.jpg,traffic,data/frames/traffic/frame_012.jpg,4,An empty parking lot with white parking lines.,0.8656182140111923
+existing,traffic/frame_013.jpg,traffic,data/frames/traffic/frame_013.jpg,4,An asphalt parking lot with white parking lines.,0.8299528807401657
+existing,traffic/frame_014.jpg,traffic,data/frames/traffic/frame_014.jpg,4,An asphalt parking lot with parking spaces marked with white lines.,0.8387262374162674
+existing,traffic/frame_015.jpg,traffic,data/frames/traffic/frame_015.jpg,4,A white car and a parking lot.,0.8214321732521057
+existing,traffic/frame_016.jpg,traffic,data/frames/traffic/frame_016.jpg,4,A white car and a white parking space.,0.7905012369155884
+existing,traffic/frame_017.jpg,traffic,data/frames/traffic/frame_017.jpg,4,A white car is parked in a lot.,0.79984150826931
+existing,traffic/frame_018.jpg,traffic,data/frames/traffic/frame_018.jpg,4,A white car is parked in a lot.,0.8045830577611923
+existing,traffic/frame_019.jpg,traffic,data/frames/traffic/frame_019.jpg,4,A white car and a parking lot.,0.763382762670517
+existing,traffic/frame_020.jpg,traffic,data/frames/traffic/frame_020.jpg,4,An empty parking lot with white parking lines.,0.8285494893789291
+existing,people/frame_001.jpg,people,data/frames/people/frame_001.jpg,5,An empty room with wooden flooring and white walls.,0.765598714351654
+existing,people/frame_002.jpg,people,data/frames/people/frame_002.jpg,5,An empty room with wooden flooring and white walls.,0.6996394693851471
+existing,people/frame_003.jpg,people,data/frames/people/frame_003.jpg,5,A woman in a skirt and black top walking in a room with wooden flooring.,0.8168348670005798
+existing,people/frame_004.jpg,people,data/frames/people/frame_004.jpg,5,A woman in a skirt and blouse is dancing in a room with wooden flooring.,0.7997040450572968
+existing,people/frame_005.jpg,people,data/frames/people/frame_005.jpg,5,A woman in a dress dancing on a wooden floor.,0.8168640732765198
+existing,people/frame_006.jpg,people,data/frames/people/frame_006.jpg,5,A woman in a skirt and black top walking in a room with wooden flooring.,0.7342841476202011
+existing,people/frame_007.jpg,people,data/frames/people/frame_007.jpg,5,An empty room with wooden flooring.,0.8183158934116364
+existing,people/frame_008.jpg,people,data/frames/people/frame_008.jpg,5,An empty room with wooden flooring.,0.8162350952625275
+existing,people/frame_009.jpg,people,data/frames/people/frame_009.jpg,5,An empty room with wooden flooring.,0.7653801143169403
+existing,people/frame_010.jpg,people,data/frames/people/frame_010.jpg,5,An empty room with wooden flooring.,0.7906313240528107
+existing,people/frame_011.jpg,people,data/frames/people/frame_011.jpg,5,An empty room with wooden flooring.,0.7858604192733765
+existing,people/frame_012.jpg,people,data/frames/people/frame_012.jpg,5,An empty room with wooden flooring.,0.7902205735445023
+existing,people/frame_013.jpg,people,data/frames/people/frame_013.jpg,5,An empty room with wooden flooring.,0.7858634740114212
+existing,people/frame_014.jpg,people,data/frames/people/frame_014.jpg,5,An empty room with wooden flooring.,0.7947521656751633
+existing,people/frame_015.jpg,people,data/frames/people/frame_015.jpg,5,An empty room with wooden flooring and white walls.,0.8137129247188568
+existing,people/frame_016.jpg,people,data/frames/people/frame_016.jpg,5,A room with wooden flooring and two windows.,0.644078403711319
+existing,people/frame_017.jpg,people,data/frames/people/frame_017.jpg,5,"A room with wooden flooring, two people walking, and two large windows.",0.7435742765665054
+existing,people/frame_018.jpg,people,data/frames/people/frame_018.jpg,5,A room with wooden flooring and two individuals.,0.6608208268880844
+existing,people/frame_019.jpg,people,data/frames/people/frame_019.jpg,5,Two individuals in casual clothing walking in a room with wooden flooring.,0.7585392147302628
+existing,people/frame_020.jpg,people,data/frames/people/frame_020.jpg,5,An empty room with wooden flooring and two empty doors.,0.7667939364910126
+existing,traffic/frame_001.jpg,traffic,data/frames/traffic/frame_001.jpg,5,Parking lot with white lines.,0.8695823699235916
+existing,traffic/frame_002.jpg,traffic,data/frames/traffic/frame_002.jpg,5,An individual is standing in a parking lot.,0.8097056299448013
+existing,traffic/frame_003.jpg,traffic,data/frames/traffic/frame_003.jpg,5,An individual walking in a parking lot.,0.771753191947937
+existing,traffic/frame_004.jpg,traffic,data/frames/traffic/frame_004.jpg,5,An elderly person walking in a parking lot.,0.7798650860786438
+existing,traffic/frame_005.jpg,traffic,data/frames/traffic/frame_005.jpg,5,An individual is walking in a parking lot.,0.767817348241806
+existing,traffic/frame_006.jpg,traffic,data/frames/traffic/frame_006.jpg,5,An individual walking in a parking lot.,0.7843248546123505
+existing,traffic/frame_007.jpg,traffic,data/frames/traffic/frame_007.jpg,5,An individual is standing in a parking lot.,0.802699401974678
+existing,traffic/frame_008.jpg,traffic,data/frames/traffic/frame_008.jpg,5,An empty parking lot with white parking lines.,0.8718811720609665
+existing,traffic/frame_009.jpg,traffic,data/frames/traffic/frame_009.jpg,5,A parking lot with white parking lines.,0.8637986332178116
+existing,traffic/frame_010.jpg,traffic,data/frames/traffic/frame_010.jpg,5,An empty parking lot with white parking lines.,0.8753141015768051
+existing,traffic/frame_011.jpg,traffic,data/frames/traffic/frame_011.jpg,5,An empty parking lot with white parking lines.,0.8463943004608154
+existing,traffic/frame_012.jpg,traffic,data/frames/traffic/frame_012.jpg,5,An empty parking lot with white parking lines.,0.8656182140111923
+existing,traffic/frame_013.jpg,traffic,data/frames/traffic/frame_013.jpg,5,An asphalt parking lot with white parking lines.,0.8299528807401657
+existing,traffic/frame_014.jpg,traffic,data/frames/traffic/frame_014.jpg,5,Parking lot with white lines.,0.8577732741832733
+existing,traffic/frame_015.jpg,traffic,data/frames/traffic/frame_015.jpg,5,A white car and a parking lot.,0.8214321732521057
+existing,traffic/frame_016.jpg,traffic,data/frames/traffic/frame_016.jpg,5,A white car is parked in a lot.,0.7819275557994843
+existing,traffic/frame_017.jpg,traffic,data/frames/traffic/frame_017.jpg,5,A white car parked in a lot.,0.7967409491539001
+existing,traffic/frame_018.jpg,traffic,data/frames/traffic/frame_018.jpg,5,A white car is parked in a lot.,0.8045830577611923
+existing,traffic/frame_019.jpg,traffic,data/frames/traffic/frame_019.jpg,5,A white car is parked in a lot.,0.7431043684482574
+existing,traffic/frame_020.jpg,traffic,data/frames/traffic/frame_020.jpg,5,An empty parking lot with white parking spaces marked for parking.,0.8199410885572433
+coco,1490,coco,data/quality/coco/val2017_sample/000000001490.jpg,0,A person in a wetsuit and paddle on a calm sea.,0.7509447634220123
+coco,3553,coco,data/quality/coco/val2017_sample/000000003553.jpg,0,A skateboard with wheels is being ridden by a person.,0.811823159456253
+coco,22892,coco,data/quality/coco/val2017_sample/000000022892.jpg,0,A dog and a cat are sitting on a wooden table.,0.7219092547893524
+coco,32817,coco,data/quality/coco/val2017_sample/000000032817.jpg,0,A man is cleaning a toilet.,0.6958335638046265
+coco,33104,coco,data/quality/coco/val2017_sample/000000033104.jpg,0,A group of people skiing.,0.752626433968544
+coco,36494,coco,data/quality/coco/val2017_sample/000000036494.jpg,0,"A large, ornate clock with a large face is prominently displayed in the center of the room.",0.6001739576458931
+coco,39769,coco,data/quality/coco/val2017_sample/000000039769.jpg,0,Two cats are sleeping on a pink couch. There are remote controls on the couch.,0.837896317243576
+coco,50006,coco,data/quality/coco/val2017_sample/000000050006.jpg,0,A harbor with boats and a pier.,0.7536816596984863
+coco,55299,coco,data/quality/coco/val2017_sample/000000055299.jpg,0,A peregrine bird sits on a rocky outcrop in the ocean.,0.618629939854145
+coco,65288,coco,data/quality/coco/val2017_sample/000000065288.jpg,0,A scooter and a bird are perched on the back of a yellow chair.,0.6496785581111908
+coco,67534,coco,data/quality/coco/val2017_sample/000000067534.jpg,0,A person wearing a blue checkered shirt and a blue tie with a pixelated design.,0.7383766770362854
+coco,76417,coco,data/quality/coco/val2017_sample/000000076417.jpg,0,A white dog is peeking out from the back of a black vehicle.,0.8025958389043808
+coco,79565,coco,data/quality/coco/val2017_sample/000000079565.jpg,0,Two giraffes standing in a field.,0.8229955285787582
+coco,93154,coco,data/quality/coco/val2017_sample/000000093154.jpg,0,"A street with a sidewalk, a sidewalk with a yellow pedestrian crosswalk, a parking lot, a red building with a sign, a road with a traffic light",0.7012879848480225
+coco,98018,coco,data/quality/coco/val2017_sample/000000098018.jpg,0,"The main objects in the image include a stove, a metal container with a lid, a washing machine, a washing line, a refrigerator, a refrigerator door,",0.6979787349700928
+coco,101022,coco,data/quality/coco/val2017_sample/000000101022.jpg,0,"A snow-covered road sign with a triangular warning symbol and a rectangular rectangular sign with the number ""60"" in white on a blue background.",0.9403450787067413
+coco,105014,coco,data/quality/coco/val2017_sample/000000105014.jpg,0,"A wooden tray with a meal on it, including lettuce, tomato, carrot, and cucumber, placed on a floral-patterned tablecloth.",0.7309429347515106
+coco,107094,coco,data/quality/coco/val2017_sample/000000107094.jpg,0,"A person in a winter jacket and a beanie is standing on a snowy slope, holding ski poles, smiling at the camera.",0.7581306993961334
+coco,119641,coco,data/quality/coco/val2017_sample/000000119641.jpg,0,A group of people riding elephants in a river.,0.9311249852180481
+coco,124975,coco,data/quality/coco/val2017_sample/000000124975.jpg,0,A zebra and its calf.,0.8330503106117249
+coco,125472,coco,data/quality/coco/val2017_sample/000000125472.jpg,0,A person is performing a skateboard trick in mid-air.,0.8109083771705627
+coco,140840,coco,data/quality/coco/val2017_sample/000000140840.jpg,0,A large number of colorful kites are displayed in the field.,0.8605146408081055
+coco,142620,coco,data/quality/coco/val2017_sample/000000142620.jpg,0,A man is sitting on a wooden bench in a park eating and drinking. There is a table with various food items and a cooler.,0.7869468629360199
+coco,162858,coco,data/quality/coco/val2017_sample/000000162858.jpg,0,A green car is stopped at the intersection.,0.7785403728485107
+coco,164883,coco,data/quality/coco/val2017_sample/000000164883.jpg,0,A person is playing a video game on a television.,0.7786551117897034
+coco,166918,coco,data/quality/coco/val2017_sample/000000166918.jpg,0,"A long table with many wine glasses, plates, and a water fountain.",0.7152059674263
+coco,167128,coco,data/quality/coco/val2017_sample/000000167128.jpg,0,Two elephants with one calf in a grassy field.,0.8041809499263763
+coco,177015,coco,data/quality/coco/val2017_sample/000000177015.jpg,0,"A man with a beard is sitting on a couch, working on a laptop. He is also sitting on a cat.",0.9493786096572876
+coco,180798,coco,data/quality/coco/val2017_sample/000000180798.jpg,0,A silver Nokia smartphone rests on a blue surgical mesh fabric.,1.0139907151460648
+coco,186282,coco,data/quality/coco/val2017_sample/000000186282.jpg,0,"An apple computer, keyboard, mouse, and fish tank are in this image.",0.8159889280796051
+coco,199551,coco,data/quality/coco/val2017_sample/000000199551.jpg,0,A child is sleeping on a bed with a floral pattern.,0.7897859066724777
+coco,206135,coco,data/quality/coco/val2017_sample/000000206135.jpg,0,A church with a clock tower. Four cows are standing in front of it.,0.9665169566869736
+coco,208208,coco,data/quality/coco/val2017_sample/000000208208.jpg,0,Aircraft wing,0.7785296440124512
+coco,210230,coco,data/quality/coco/val2017_sample/000000210230.jpg,0,A woman in a black uniform is serving hot dogs at a food stand.,0.880868136882782
+coco,217753,coco,data/quality/coco/val2017_sample/000000217753.jpg,0,A variety of fresh fruits and vegetables are displayed in green plastic bins.,0.8081202954053879
+coco,218997,coco,data/quality/coco/val2017_sample/000000218997.jpg,0,A child is sitting on a tarp on a baseball field.,0.6607194989919662
+coco,222863,coco,data/quality/coco/val2017_sample/000000222863.jpg,0,A black cow with horns is standing in a field with green plants.,0.826457291841507
+coco,224807,coco,data/quality/coco/val2017_sample/000000224807.jpg,0,"A round table is set with plates of food and drinks, surrounded by people.",0.8229312300682068
+coco,233727,coco,data/quality/coco/val2017_sample/000000233727.jpg,0,A city bus is driving on the road.,0.7546099275350571
+coco,235252,coco,data/quality/coco/val2017_sample/000000235252.jpg,0,Three giraffes standing in a field.,0.8456927537918091
+coco,236599,coco,data/quality/coco/val2017_sample/000000236599.jpg,0,Aerial kites in the sky.,0.7265647500753403
+coco,241326,coco,data/quality/coco/val2017_sample/000000241326.jpg,0,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it.",0.9393481910228729
+coco,246454,coco,data/quality/coco/val2017_sample/000000246454.jpg,0,A young girl is petting two dogs on a sidewalk.,0.8775356411933899
+coco,248284,coco,data/quality/coco/val2017_sample/000000248284.jpg,0,Two people walking in the snow.,0.798737108707428
+coco,256941,coco,data/quality/coco/val2017_sample/000000256941.jpg,0,A blue umbrella with a floral pattern is hanging from a hook on a bike.,0.6598596274852753
+coco,277020,coco,data/quality/coco/val2017_sample/000000277020.jpg,0,A woman in a white hat is handing a tray of food to a man in a suit.,0.6640394032001495
+coco,282912,coco,data/quality/coco/val2017_sample/000000282912.jpg,0,A giraffe is standing in a zoo.,0.788942277431488
+coco,284623,coco,data/quality/coco/val2017_sample/000000284623.jpg,0,A black cat is sitting on a counter in front of a sink. There are some pink and white bottles in the background.,0.8533826470375061
+coco,285788,coco,data/quality/coco/val2017_sample/000000285788.jpg,0,Three giraffes and a wildebeest are in the image.,0.7965674996376038
+coco,290768,coco,data/quality/coco/val2017_sample/000000290768.jpg,0,"A kitchen with a checkered floor, a stove with utensils, a coffee maker, and a window.",0.8304546773433685
+coco,291490,coco,data/quality/coco/val2017_sample/000000291490.jpg,0,A cat is lying on a bed with blue and pink pillows.,0.7925230264663696
+coco,296969,coco,data/quality/coco/val2017_sample/000000296969.jpg,0,A group of giraffes standing in a natural setting.,0.7887622714042664
+coco,302107,coco,data/quality/coco/val2017_sample/000000302107.jpg,0,"A baseball player in a black and yellow uniform is swinging a baseball bat at a home plate, while a catcher in a red uniform is crouched behind home",0.7464481145143509
+coco,313783,coco,data/quality/coco/val2017_sample/000000313783.jpg,0,A plate with a grilled pork cutlet and a side of mashed potatoes and carrots.,0.8104072511196136
+coco,323151,coco,data/quality/coco/val2017_sample/000000323151.jpg,0,A pizza with meat and mushrooms on a white plate.,0.7950364798307419
+coco,328030,coco,data/quality/coco/val2017_sample/000000328030.jpg,0,"A teddy bear dressed as a knight is holding a hockey stick, and there are other teddy bears in the background.",0.8905886113643646
+coco,334530,coco,data/quality/coco/val2017_sample/000000334530.jpg,0,A surfer riding a large wave in a blue ocean.,0.735059380531311
+coco,343149,coco,data/quality/coco/val2017_sample/000000343149.jpg,0,A clock is visible on the building.,0.6547748297452927
+coco,349860,coco,data/quality/coco/val2017_sample/000000349860.jpg,0,A man is performing a skateboard trick in the air.,0.7631489634513855
+coco,350122,coco,data/quality/coco/val2017_sample/000000350122.jpg,0,A group of people are waiting to board a train at a train station.,0.745738297700882
+coco,355325,coco,data/quality/coco/val2017_sample/000000355325.jpg,0,A pizza with ham and figs on a wooden board.,0.798945426940918
+coco,355817,coco,data/quality/coco/val2017_sample/000000355817.jpg,0,A bus with red and yellow colors is parked on the side of the road.,0.8082516491413116
+coco,356094,coco,data/quality/coco/val2017_sample/000000356094.jpg,0,A young baseball player in a maroon jersey with the number 16 is in the middle of swinging a baseball bat.,0.8752607554197311
+coco,356125,coco,data/quality/coco/val2017_sample/000000356125.jpg,0,An elephant and a person.,0.7599420100450516
+coco,356169,coco,data/quality/coco/val2017_sample/000000356169.jpg,0,"A street with houses, a fire hydrant, a road, and a few cars.",0.7524283230304718
+coco,359135,coco,data/quality/coco/val2017_sample/000000359135.jpg,0,Two elephants,0.7746519148349762
+coco,368038,coco,data/quality/coco/val2017_sample/000000368038.jpg,0,A train with multiple cars.,0.782196968793869
+coco,369541,coco,data/quality/coco/val2017_sample/000000369541.jpg,0,A dog in a blue outfit is catching a Frisbee in the grass.,0.9097914397716522
+coco,386134,coco,data/quality/coco/val2017_sample/000000386134.jpg,0,A white plastic container filled with white rice and a portion of a dish with meat and vegetables.,0.7249878346920013
+coco,399462,coco,data/quality/coco/val2017_sample/000000399462.jpg,0,"A little girl is holding a colorful kite in her hand, running through a grassy field.",0.8668466657400131
+coco,409268,coco,data/quality/coco/val2017_sample/000000409268.jpg,0,A teddy bear is lying on the sand.,0.9638717770576477
+coco,412240,coco,data/quality/coco/val2017_sample/000000412240.jpg,0,A puppy is lying on its back on a gray floor next to a pair of black shoes.,0.8305691182613373
+coco,413689,coco,data/quality/coco/val2017_sample/000000413689.jpg,0,Two people are standing at a crosswalk. One person is wearing a blue shirt and the other person is wearing a striped shirt. They are holding umbrellas.,0.8510850369930267
+coco,415238,coco,data/quality/coco/val2017_sample/000000415238.jpg,0,A round table with a green cloth and a vase with a sunflower and other flowers.,0.8080453425645828
+coco,415741,coco,data/quality/coco/val2017_sample/000000415741.jpg,0,A wooden bed with a blue bedspread and a green blanket.,0.6219343468546867
+coco,426329,coco,data/quality/coco/val2017_sample/000000426329.jpg,0,A variety of cakes with buttons and nuts on top.,0.6769639253616333
+coco,448256,coco,data/quality/coco/val2017_sample/000000448256.jpg,0,Three men are fixing a car.,0.7040046900510788
+coco,450303,coco,data/quality/coco/val2017_sample/000000450303.jpg,0,A group of people are sitting at tables in a classroom. They are using laptops and working on a whiteboard in the background.,0.7807936519384384
+coco,458255,coco,data/quality/coco/val2017_sample/000000458255.jpg,0,A girl is reading a book to a black cat on a bed.,0.9474961459636688
+coco,460160,coco,data/quality/coco/val2017_sample/000000460160.jpg,0,A white swan is perched on a rope on a beach.,0.8517973124980927
+coco,463037,coco,data/quality/coco/val2017_sample/000000463037.jpg,0,"A small, silver, propeller-driven aircraft with a registration number is parked on a grassy area.",0.840381383895874
+coco,463199,coco,data/quality/coco/val2017_sample/000000463199.jpg,0,Three men in a bus.,0.7098358869552612
+coco,466339,coco,data/quality/coco/val2017_sample/000000466339.jpg,0,A black cat is sitting on the carpet next to a wooden door.,0.619615912437439
+coco,468577,coco,data/quality/coco/val2017_sample/000000468577.jpg,0,A baby lying in a white crib.,0.7825243473052979
+coco,472030,coco,data/quality/coco/val2017_sample/000000472030.jpg,0,A bench with a backpack sits on the forest floor.,0.7316327095031738
+coco,494427,coco,data/quality/coco/val2017_sample/000000494427.jpg,0,An Inspiron laptop computer is open on a table.,0.883423388004303
+coco,499109,coco,data/quality/coco/val2017_sample/000000499109.jpg,0,"A sandwich with lettuce, tomato, pickles, and chips.",0.7032580673694611
+coco,536343,coco,data/quality/coco/val2017_sample/000000536343.jpg,0,An open-air heating unit.,0.6682048738002777
+coco,539962,coco,data/quality/coco/val2017_sample/000000539962.jpg,0,A swimming pool with a blue frisbee in the foreground.,0.7640507072210312
+coco,545958,coco,data/quality/coco/val2017_sample/000000545958.jpg,0,A blue door with a blue door and a cow,0.9346280992031097
+coco,549738,coco,data/quality/coco/val2017_sample/000000549738.jpg,0,A kite is flying in the sky.,0.7754881680011749
+coco,551820,coco,data/quality/coco/val2017_sample/000000551820.jpg,0,A group of people playing tennis in an indoor gym.,0.7017020136117935
+coco,554002,coco,data/quality/coco/val2017_sample/000000554002.jpg,0,A group of people and a dog on a cobblestone street.,0.818377211689949
+coco,555012,coco,data/quality/coco/val2017_sample/000000555012.jpg,0,A bathtub and toilet.,0.7106833904981613
+coco,555050,coco,data/quality/coco/val2017_sample/000000555050.jpg,0,"A silver car is driving on the road, a cow is standing in front of a shop, and a traffic light is visible.",0.8825439214706421
+coco,556498,coco,data/quality/coco/val2017_sample/000000556498.jpg,0,A street sign for Botetourt is visible.,0.670134574174881
+coco,560279,coco,data/quality/coco/val2017_sample/000000560279.jpg,0,"Toilet, toilet paper, bidet, toilet paper holder, toilet paper roll, toilet brush, and trash can.",0.6458525359630585
+coco,562581,coco,data/quality/coco/val2017_sample/000000562581.jpg,0,A tennis player is hitting a tennis ball on a court.,0.8370289206504822
+coco,569700,coco,data/quality/coco/val2017_sample/000000569700.jpg,0,A green glass vase holds a bouquet of pink flowers.,0.7136707752943039
+coco,580410,coco,data/quality/coco/val2017_sample/000000580410.jpg,0,"A white couch with a red throw pillow, a wooden side table, a small wooden table, a wooden chair, a small wooden table, a small wooden table",0.7413399964570999
+coco,1490,coco,data/quality/coco/val2017_sample/000000001490.jpg,1,A person in a wetsuit and paddle on a large body of water.,0.774797648191452
+coco,3553,coco,data/quality/coco/val2017_sample/000000003553.jpg,1,A skateboard with a checkered deck is being ridden by a person on a wooden platform.,0.8713991940021515
+coco,22892,coco,data/quality/coco/val2017_sample/000000022892.jpg,1,A dog and a cat are sitting on a wooden table.,0.7219092547893524
+coco,32817,coco,data/quality/coco/val2017_sample/000000032817.jpg,1,A man is cleaning a toilet in a bathroom.,0.689137801527977
+coco,33104,coco,data/quality/coco/val2017_sample/000000033104.jpg,1,"A group of people in ski attire, including skiers, snowboarders, and snowboarders, are standing in a snowy area, possibly a ski resort",0.7839501649141312
+coco,36494,coco,data/quality/coco/val2017_sample/000000036494.jpg,1,"A large, ornate clock with a black face is prominently displayed in the center of the room.",0.5901490151882172
+coco,39769,coco,data/quality/coco/val2017_sample/000000039769.jpg,1,Two cats are sleeping on a pink couch. There are remote controls on the couch.,0.837896317243576
+coco,50006,coco,data/quality/coco/val2017_sample/000000050006.jpg,1,A harbor with boats and a pier.,0.7536816596984863
+coco,55299,coco,data/quality/coco/val2017_sample/000000055299.jpg,1,A penguin is sitting on a rocky outcrop in the ocean.,0.6358075141906738
+coco,65288,coco,data/quality/coco/val2017_sample/000000065288.jpg,1,A scooter and a bird are perched on the back of a yellow chair.,0.6496785581111908
+coco,67534,coco,data/quality/coco/val2017_sample/000000067534.jpg,1,A person wearing a blue and white checkered shirt and a blue tie with a pixelated design.,0.7171914726495743
+coco,76417,coco,data/quality/coco/val2017_sample/000000076417.jpg,1,A white dog is peeking out from the back of a black vehicle.,0.8025958389043808
+coco,79565,coco,data/quality/coco/val2017_sample/000000079565.jpg,1,A giraffe and a gazelle.,0.76739601790905
+coco,93154,coco,data/quality/coco/val2017_sample/000000093154.jpg,1,"A street sign, a red building, a parking meter, a yellow caution line, a red and white sign, a red and white building, a road,",0.6399162113666534
+coco,98018,coco,data/quality/coco/val2017_sample/000000098018.jpg,1,"The main objects in the image are a stove, a metal container with a lid, a washing machine, a washing line, a refrigerator, a refrigerator door,",0.7075300067663193
+coco,101022,coco,data/quality/coco/val2017_sample/000000101022.jpg,1,A snow-covered road sign with a triangular warning symbol and a rectangular sign displaying the number 60.,0.9684790670871735
+coco,105014,coco,data/quality/coco/val2017_sample/000000105014.jpg,1,"A wooden tray with a vegetable and fruit salad, a carrot and tomato, and a green label with text, and an orange plastic fork.",0.7327331602573395
+coco,107094,coco,data/quality/coco/val2017_sample/000000107094.jpg,1,A man in a winter jacket and a beanie is standing on a snowy slope.,0.7278269529342651
+coco,119641,coco,data/quality/coco/val2017_sample/000000119641.jpg,1,A group of people riding elephants in a river.,0.9311249852180481
+coco,124975,coco,data/quality/coco/val2017_sample/000000124975.jpg,1,A zebra and its calf.,0.8330503106117249
+coco,125472,coco,data/quality/coco/val2017_sample/000000125472.jpg,1,A young man performing a skateboard trick in mid-air.,0.8271647244691849
+coco,140840,coco,data/quality/coco/val2017_sample/000000140840.jpg,1,A large number of colorful kites are displayed in the field.,0.8605146408081055
+coco,142620,coco,data/quality/coco/val2017_sample/000000142620.jpg,1,A man is sitting on a bench in a park eating and drinking. There is a table with various food items and a cooler.,0.7794611901044846
+coco,162858,coco,data/quality/coco/val2017_sample/000000162858.jpg,1,A green car is stopped at the intersection.,0.7785403728485107
+coco,164883,coco,data/quality/coco/val2017_sample/000000164883.jpg,1,A person is playing a video game on a television.,0.7786551117897034
+coco,166918,coco,data/quality/coco/val2017_sample/000000166918.jpg,1,"A long table is set for a meal with many wine glasses, plates, and cutlery.",0.7142340391874313
+coco,167128,coco,data/quality/coco/val2017_sample/000000167128.jpg,1,Two elephants.,0.746956542134285
+coco,177015,coco,data/quality/coco/val2017_sample/000000177015.jpg,1,"A man with a beard is sitting on a couch, working on a laptop. He is also sitting on a cat.",0.9493786096572876
+coco,180798,coco,data/quality/coco/val2017_sample/000000180798.jpg,1,A silver Nokia smartphone rests on a blue surgical mesh fabric.,1.0139907151460648
+coco,186282,coco,data/quality/coco/val2017_sample/000000186282.jpg,1,"A desk computer, keyboard, mouse, and aquarium.",0.7828864455223083
+coco,199551,coco,data/quality/coco/val2017_sample/000000199551.jpg,1,A child is sleeping on a bed with a floral pattern.,0.7897859066724777
+coco,206135,coco,data/quality/coco/val2017_sample/000000206135.jpg,1,A group of cows standing in front of a church.,0.9991710633039474
+coco,208208,coco,data/quality/coco/val2017_sample/000000208208.jpg,1,Aircraft wing,0.7785296440124512
+coco,210230,coco,data/quality/coco/val2017_sample/000000210230.jpg,1,A woman wearing a hat is serving hot dogs at a food stand.,0.8133237063884735
+coco,217753,coco,data/quality/coco/val2017_sample/000000217753.jpg,1,A variety of fresh fruits and vegetables are displayed in green plastic bins.,0.8081202954053879
+coco,218997,coco,data/quality/coco/val2017_sample/000000218997.jpg,1,"The main objects in this image are a child, a baseball bat, a baseball, a net, a child's clothing, a baseball glove, a baseball,",0.5946528539061546
+coco,222863,coco,data/quality/coco/val2017_sample/000000222863.jpg,1,A brown cow with a rope around its neck stands in a field with green plants and trees in the background.,0.8414214849472046
+coco,224807,coco,data/quality/coco/val2017_sample/000000224807.jpg,1,"A round table is covered with a red cloth. There are several people around the table, some seated and some standing. Some people are holding glasses, and there",0.8185150474309921
+coco,233727,coco,data/quality/coco/val2017_sample/000000233727.jpg,1,A city bus with the route number 4846 is driving on a city street.,0.7747659087181091
+coco,235252,coco,data/quality/coco/val2017_sample/000000235252.jpg,1,Three giraffes are standing in a dry savannah.,0.8976052701473236
+coco,236599,coco,data/quality/coco/val2017_sample/000000236599.jpg,1,Aerial kites in the sky.,0.7265647500753403
+coco,241326,coco,data/quality/coco/val2017_sample/000000241326.jpg,1,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it. There is also a black vacuum cleaner",0.9024035930633545
+coco,246454,coco,data/quality/coco/val2017_sample/000000246454.jpg,1,A young girl is petting two dogs on a sidewalk.,0.8775356411933899
+coco,248284,coco,data/quality/coco/val2017_sample/000000248284.jpg,1,"A person is carrying a box on their back with their back to the camera, and another person is holding an umbrella. They are walking on a snowy sidewalk.",0.863116979598999
+coco,256941,coco,data/quality/coco/val2017_sample/000000256941.jpg,1,A blue umbrella with a floral pattern is hanging from a hook on the front of a bicycle.,0.6472811847925186
+coco,277020,coco,data/quality/coco/val2017_sample/000000277020.jpg,1,A wooden table with a glass and a cup of tea.,0.6247291713953018
+coco,282912,coco,data/quality/coco/val2017_sample/000000282912.jpg,1,A giraffe is standing in front of a fence.,0.7823161035776138
+coco,284623,coco,data/quality/coco/val2017_sample/000000284623.jpg,1,A black cat is sitting on a counter in a bathroom.,0.7693862169981003
+coco,285788,coco,data/quality/coco/val2017_sample/000000285788.jpg,1,Three giraffes and a wildebeest are in a zoo.,0.860169380903244
+coco,290768,coco,data/quality/coco/val2017_sample/000000290768.jpg,1,"A kitchen with a checkered floor, a stove with utensils, a coffee maker, a toaster, a toaster oven, a microwave, a stove, a",0.7877184450626373
+coco,291490,coco,data/quality/coco/val2017_sample/000000291490.jpg,1,A cat is lying on a bed with blue and pink pillows.,0.7925230264663696
+coco,296969,coco,data/quality/coco/val2017_sample/000000296969.jpg,1,A group of giraffes in a natural setting.,0.7820099592208862
+coco,302107,coco,data/quality/coco/val2017_sample/000000302107.jpg,1,"A batter in a black and yellow uniform is swinging at a pitch, while a catcher in red gear is crouched behind home plate, ready to catch the",0.7964003086090088
+coco,313783,coco,data/quality/coco/val2017_sample/000000313783.jpg,1,A plate with a grilled pork cutlet and a side of mashed potatoes and carrots.,0.8104072511196136
+coco,323151,coco,data/quality/coco/val2017_sample/000000323151.jpg,1,A pizza with meat and mushrooms on a white plate.,0.7950364798307419
+coco,328030,coco,data/quality/coco/val2017_sample/000000328030.jpg,1,"A teddy bear in a red plaid shirt and striped pants is holding a hockey stick, and there is a Swiss flag on a stick in the background.",0.8228221535682678
+coco,334530,coco,data/quality/coco/val2017_sample/000000334530.jpg,1,A surfer riding a large wave in a blue ocean.,0.735059380531311
+coco,343149,coco,data/quality/coco/val2017_sample/000000343149.jpg,1,A clock is visible on the building.,0.6547748297452927
+coco,349860,coco,data/quality/coco/val2017_sample/000000349860.jpg,1,A man is performing a skateboard trick in the air.,0.7631489634513855
+coco,350122,coco,data/quality/coco/val2017_sample/000000350122.jpg,1,A train is waiting at a station. People are waiting to board.,0.7629209011793137
+coco,355325,coco,data/quality/coco/val2017_sample/000000355325.jpg,1,A pizza with ham and figs on a wooden board.,0.798945426940918
+coco,355817,coco,data/quality/coco/val2017_sample/000000355817.jpg,1,A bus with red and yellow colors is parked on the side of the road.,0.8082516491413116
+coco,356094,coco,data/quality/coco/val2017_sample/000000356094.jpg,1,A young baseball player in a maroon jersey with the number 16 is in the middle of swinging a baseball bat.,0.8752607554197311
+coco,356125,coco,data/quality/coco/val2017_sample/000000356125.jpg,1,An elephant and a person.,0.7599420100450516
+coco,356169,coco,data/quality/coco/val2017_sample/000000356169.jpg,1,"A residential street with houses, a fire hydrant, a road with a yellow center line, and a fence.",0.792238861322403
+coco,359135,coco,data/quality/coco/val2017_sample/000000359135.jpg,1,Two elephants.,0.7751422375440598
+coco,368038,coco,data/quality/coco/val2017_sample/000000368038.jpg,1,A train with multiple cars.,0.782196968793869
+coco,369541,coco,data/quality/coco/val2017_sample/000000369541.jpg,1,A dog in a blue outfit is catching a Frisbee in the grass.,0.9097914397716522
+coco,386134,coco,data/quality/coco/val2017_sample/000000386134.jpg,1,A white plastic container holds a portion of white rice and a portion of a meat dish with a reddish sauce.,0.7961411774158478
+coco,399462,coco,data/quality/coco/val2017_sample/000000399462.jpg,1,"A little girl is holding a colorful kite in her hand, running through a grassy field.",0.8668466657400131
+coco,409268,coco,data/quality/coco/val2017_sample/000000409268.jpg,1,A teddy bear is lying on the sand.,0.9638717770576477
+coco,412240,coco,data/quality/coco/val2017_sample/000000412240.jpg,1,A puppy and a pair of shoes.,0.8375220000743866
+coco,413689,coco,data/quality/coco/val2017_sample/000000413689.jpg,1,Two people are standing at a crosswalk.,0.7761374861001968
+coco,415238,coco,data/quality/coco/val2017_sample/000000415238.jpg,1,A round table with a green cloth and a vase with a sunflower and other flowers.,0.8080453425645828
+coco,415741,coco,data/quality/coco/val2017_sample/000000415741.jpg,1,A wooden bed with a blue bedspread and a green blanket.,0.6219343468546867
+coco,426329,coco,data/quality/coco/val2017_sample/000000426329.jpg,1,A variety of cakes with different toppings and decorations.,0.667378306388855
+coco,448256,coco,data/quality/coco/val2017_sample/000000448256.jpg,1,Three men are fixing a car.,0.7040046900510788
+coco,450303,coco,data/quality/coco/val2017_sample/000000450303.jpg,1,A group of people are sitting at a table in a classroom. They are using laptops.,0.7588040828704834
+coco,458255,coco,data/quality/coco/val2017_sample/000000458255.jpg,1,A girl is reading a book to a black cat on a bed.,0.9474961459636688
+coco,460160,coco,data/quality/coco/val2017_sample/000000460160.jpg,1,A white swan is perched on a rope on a beach.,0.8517973124980927
+coco,463037,coco,data/quality/coco/val2017_sample/000000463037.jpg,1,"A small, silver, propeller-driven aircraft with a registration number on its side is parked on a grassy area.",0.8214452862739563
+coco,463199,coco,data/quality/coco/val2017_sample/000000463199.jpg,1,Three men in a bus.,0.7098358869552612
+coco,466339,coco,data/quality/coco/val2017_sample/000000466339.jpg,1,A black cat is sitting on the carpet next to a wooden door.,0.619615912437439
+coco,468577,coco,data/quality/coco/val2017_sample/000000468577.jpg,1,A baby is lying in a white crib.,0.7776747643947601
+coco,472030,coco,data/quality/coco/val2017_sample/000000472030.jpg,1,A bench with a backpack sits on the forest floor.,0.7316327095031738
+coco,494427,coco,data/quality/coco/val2017_sample/000000494427.jpg,1,An Inspiron laptop computer is open on a wooden table.,0.8093149960041046
+coco,499109,coco,data/quality/coco/val2017_sample/000000499109.jpg,1,"A sandwich with lettuce, tomato, pickles, and chips.",0.7032580673694611
+coco,536343,coco,data/quality/coco/val2017_sample/000000536343.jpg,1,An open-air heating unit.,0.6682048738002777
+coco,539962,coco,data/quality/coco/val2017_sample/000000539962.jpg,1,A swimming pool with a blue frisbee in the foreground.,0.7640507072210312
+coco,545958,coco,data/quality/coco/val2017_sample/000000545958.jpg,1,A blue door with intricate designs and a brown cow.,0.9917490184307098
+coco,549738,coco,data/quality/coco/val2017_sample/000000549738.jpg,1,A kite is flying in the sky.,0.7754881680011749
+coco,551820,coco,data/quality/coco/val2017_sample/000000551820.jpg,1,A man in a light blue shirt and black shorts is hitting a tennis ball with a tennis racket.,0.6594106554985046
+coco,554002,coco,data/quality/coco/val2017_sample/000000554002.jpg,1,A group of people and a dog on a cobblestone street.,0.818377211689949
+coco,555012,coco,data/quality/coco/val2017_sample/000000555012.jpg,1,A bathtub and toilet.,0.7106833904981613
+coco,555050,coco,data/quality/coco/val2017_sample/000000555050.jpg,1,"A silver car is driving on the road, while a cow is standing in front of a shop.",0.8403420448303223
+coco,556498,coco,data/quality/coco/val2017_sample/000000556498.jpg,1,"A black sign with white lettering reading ""DUKE OF GLOUCESTER"" is mounted on a black pole.",0.7734587788581848
+coco,560279,coco,data/quality/coco/val2017_sample/000000560279.jpg,1,A toilet with a showerhead and a roll-up paper towel holder.,0.6761126220226288
+coco,562581,coco,data/quality/coco/val2017_sample/000000562581.jpg,1,A tennis player is hitting a tennis ball back and forth on a court.,0.8486033976078033
+coco,569700,coco,data/quality/coco/val2017_sample/000000569700.jpg,1,A vase with pink flowers and a silver teapot.,0.7244822382926941
+coco,580410,coco,data/quality/coco/val2017_sample/000000580410.jpg,1,"A white couch with a red throw pillow, a wooden side table, a small wooden table, a wooden chair, a small wooden table, a wooden bookshelf",0.7642828673124313
+coco,1490,coco,data/quality/coco/val2017_sample/000000001490.jpg,2,A person in a wetsuit is paddling a surfboard on the water.,0.7536377757787704
+coco,3553,coco,data/quality/coco/val2017_sample/000000003553.jpg,2,A skateboard with wheels.,0.8101707696914673
+coco,22892,coco,data/quality/coco/val2017_sample/000000022892.jpg,2,A dog and a cat are sitting on a wooden table.,0.7219092547893524
+coco,32817,coco,data/quality/coco/val2017_sample/000000032817.jpg,2,A man is cleaning a toilet. There is a toilet paper holder and a trash can.,0.7273359596729279
+coco,33104,coco,data/quality/coco/val2017_sample/000000033104.jpg,2,"A person in a white and gray suit is greeting someone, while others in black and red jackets are observing.",0.6839185208082199
+coco,36494,coco,data/quality/coco/val2017_sample/000000036494.jpg,2,"A large, ornate clock with a large number 12 is prominently displayed in the center of the room.",0.5953000113368034
+coco,39769,coco,data/quality/coco/val2017_sample/000000039769.jpg,2,Two cats are sleeping on a pink couch. There are remote controls on the couch.,0.837896317243576
+coco,50006,coco,data/quality/coco/val2017_sample/000000050006.jpg,2,A harbor with boats and a pier.,0.7536816596984863
+coco,55299,coco,data/quality/coco/val2017_sample/000000055299.jpg,2,A pterodactyl bird is perched on a rock in the foreground.,0.6858305633068085
+coco,65288,coco,data/quality/coco/val2017_sample/000000065288.jpg,2,A scooter and a bird,0.536576509475708
+coco,67534,coco,data/quality/coco/val2017_sample/000000067534.jpg,2,A person wearing a blue checkered shirt and a blue tie with a pixelated design.,0.7383766770362854
+coco,76417,coco,data/quality/coco/val2017_sample/000000076417.jpg,2,A dog is peeking out from the back of a car.,0.7691863924264908
+coco,79565,coco,data/quality/coco/val2017_sample/000000079565.jpg,2,A giraffe and a gazelle.,0.76739601790905
+coco,93154,coco,data/quality/coco/val2017_sample/000000093154.jpg,2,"The main objects in this image include a street, a parking area, a road, a traffic sign, a building, a sidewalk, a yellow pedestrian crosswalk",0.7005459070205688
+coco,98018,coco,data/quality/coco/val2017_sample/000000098018.jpg,2,"A stove, a plate, a metal container, a vacuum cleaner, and a toilet paper roll.",0.739394798874855
+coco,101022,coco,data/quality/coco/val2017_sample/000000101022.jpg,2,"A snow-covered road sign with a triangular warning symbol and a rectangular rectangular sign with the number ""60"" in white on a blue background.",0.9403450787067413
+coco,105014,coco,data/quality/coco/val2017_sample/000000105014.jpg,2,"A wooden tray with a vegetable and fruit salad, including lettuce, tomato, cucumber, and broccoli, placed on a floral-patterned tablecloth.",0.7025662064552307
+coco,107094,coco,data/quality/coco/val2017_sample/000000107094.jpg,2,A man in a winter jacket and a beanie is standing on a snowy slope.,0.7278269529342651
+coco,119641,coco,data/quality/coco/val2017_sample/000000119641.jpg,2,A group of people riding elephants in a river.,0.9311249852180481
+coco,124975,coco,data/quality/coco/val2017_sample/000000124975.jpg,2,A zebra and its calf are standing on a dirt ground.,0.8047754317522049
+coco,125472,coco,data/quality/coco/val2017_sample/000000125472.jpg,2,A young man performing a skateboard trick in mid-air.,0.8271647244691849
+coco,140840,coco,data/quality/coco/val2017_sample/000000140840.jpg,2,A large number of colorful kites are displayed in the field.,0.8605146408081055
+coco,142620,coco,data/quality/coco/val2017_sample/000000142620.jpg,2,A man is sitting on a bench in a park eating and drinking. There is a table with various food items and a cooler.,0.7794611901044846
+coco,162858,coco,data/quality/coco/val2017_sample/000000162858.jpg,2,A green car is stopped at the intersection.,0.7785403728485107
+coco,164883,coco,data/quality/coco/val2017_sample/000000164883.jpg,2,A person is playing a video game on a television.,0.7786551117897034
+coco,166918,coco,data/quality/coco/val2017_sample/000000166918.jpg,2,"A long table is set for a meal with wine glasses, plates, and a water pitcher.",0.7047219574451447
+coco,167128,coco,data/quality/coco/val2017_sample/000000167128.jpg,2,Two elephants with their young.,0.810055136680603
+coco,177015,coco,data/quality/coco/val2017_sample/000000177015.jpg,2,"A man with a beard is sitting on a couch, working on a laptop. He is also sitting on a cat.",0.9493786096572876
+coco,180798,coco,data/quality/coco/val2017_sample/000000180798.jpg,2,A silver Nokia smartphone rests on a blue surgical mesh fabric.,1.0139907151460648
+coco,186282,coco,data/quality/coco/val2017_sample/000000186282.jpg,2,"A desk computer, keyboard, mouse, and aquarium are in this image.",0.7938235998153687
+coco,199551,coco,data/quality/coco/val2017_sample/000000199551.jpg,2,A child is sleeping on a bed with a floral pattern.,0.7897859066724777
+coco,206135,coco,data/quality/coco/val2017_sample/000000206135.jpg,2,A group of cows standing in front of a church.,0.9991710633039474
+coco,208208,coco,data/quality/coco/val2017_sample/000000208208.jpg,2,Aircraft wing,0.7785296440124512
+coco,210230,coco,data/quality/coco/val2017_sample/000000210230.jpg,2,A woman in a black uniform is serving hot dogs to people at a food stand.,0.895879864692688
+coco,217753,coco,data/quality/coco/val2017_sample/000000217753.jpg,2,A variety of fresh fruits and vegetables are displayed in green plastic bins.,0.8081202954053879
+coco,218997,coco,data/quality/coco/val2017_sample/000000218997.jpg,2,A child is sitting on a tarp on a baseball field.,0.6607194989919662
+coco,222863,coco,data/quality/coco/val2017_sample/000000222863.jpg,2,A brown cow with a rope around its neck stands in a field with green plants and trees in the background.,0.8414214849472046
+coco,224807,coco,data/quality/coco/val2017_sample/000000224807.jpg,2,A round table is set with plates of food and drinks. People are having a meal.,0.8157636225223541
+coco,233727,coco,data/quality/coco/val2017_sample/000000233727.jpg,2,A white public bus with green and blue colors is driving on a city street with buildings in the background.,0.7893361151218414
+coco,235252,coco,data/quality/coco/val2017_sample/000000235252.jpg,2,"The main objects in this image are three giraffes standing in a dry, grassy area with a few trees in the background.",0.963180661201477
+coco,236599,coco,data/quality/coco/val2017_sample/000000236599.jpg,2,"Aerial kites in the sky, a wooden fence, a body of water, a beach, a few people, and a red structure in the distance.",0.7854872941970825
+coco,241326,coco,data/quality/coco/val2017_sample/000000241326.jpg,2,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it. There is also a wooden table in",0.9299366921186447
+coco,246454,coco,data/quality/coco/val2017_sample/000000246454.jpg,2,A young girl is petting two dogs on a sidewalk. She is also carrying a shopping bag.,0.8158476650714874
+coco,248284,coco,data/quality/coco/val2017_sample/000000248284.jpg,2,A person is carrying a box on their back.,0.7133729755878448
+coco,256941,coco,data/quality/coco/val2017_sample/000000256941.jpg,2,A blue umbrella with a floral pattern is hanging from a hook on a bicycle.,0.6619483977556229
+coco,277020,coco,data/quality/coco/val2017_sample/000000277020.jpg,2,A person in a suit is talking to a woman wearing a white hat. There is a wooden table with a glass and a cup on it. A man in,0.6959054619073868
+coco,282912,coco,data/quality/coco/val2017_sample/000000282912.jpg,2,A giraffe is standing in a zoo.,0.788942277431488
+coco,284623,coco,data/quality/coco/val2017_sample/000000284623.jpg,2,A black cat is sitting on a counter in a bathroom.,0.7693862169981003
+coco,285788,coco,data/quality/coco/val2017_sample/000000285788.jpg,2,Three giraffes and a wildebeest are in the foreground. They are in a zoo enclosure.,0.9299413114786148
+coco,290768,coco,data/quality/coco/val2017_sample/000000290768.jpg,2,"A kitchen with a checkered floor, a stove with utensils, a coffee maker, and a window.",0.8304546773433685
+coco,291490,coco,data/quality/coco/val2017_sample/000000291490.jpg,2,A cat is lying on a bed with blue and pink pillows.,0.7925230264663696
+coco,296969,coco,data/quality/coco/val2017_sample/000000296969.jpg,2,A group of giraffes standing in a grassy area with some rocks in the foreground.,0.7691995799541473
+coco,302107,coco,data/quality/coco/val2017_sample/000000302107.jpg,2,"A baseball player in a black and yellow uniform is swinging a baseball bat at a home plate, while a catcher in a red uniform is crouched behind home",0.7464481145143509
+coco,313783,coco,data/quality/coco/val2017_sample/000000313783.jpg,2,A plate with a grilled pork cutlet and a side of mashed potatoes and carrots.,0.8104072511196136
+coco,323151,coco,data/quality/coco/val2017_sample/000000323151.jpg,2,"A pizza with various toppings is on a white plate, with a salad in a white bowl and a glass of beer in the background.",0.8476795256137848
+coco,328030,coco,data/quality/coco/val2017_sample/000000328030.jpg,2,"A teddy bear in a red plaid shirt and striped pants is holding a hockey stick, and there is a Swiss flag on a stick in the background.",0.8228221535682678
+coco,334530,coco,data/quality/coco/val2017_sample/000000334530.jpg,2,A surfer riding a large wave in a blue ocean.,0.735059380531311
+coco,343149,coco,data/quality/coco/val2017_sample/000000343149.jpg,2,A clock is visible on the building.,0.6547748297452927
+coco,349860,coco,data/quality/coco/val2017_sample/000000349860.jpg,2,A man is performing a skateboard trick in the air.,0.7631489634513855
+coco,350122,coco,data/quality/coco/val2017_sample/000000350122.jpg,2,A group of people are waiting to board a train at a train station.,0.745738297700882
+coco,355325,coco,data/quality/coco/val2017_sample/000000355325.jpg,2,A pizza with ham and figs on a wooden board.,0.798945426940918
+coco,355817,coco,data/quality/coco/val2017_sample/000000355817.jpg,2,A bus with red and yellow colors is parked on the side of the road.,0.8082516491413116
+coco,356094,coco,data/quality/coco/val2017_sample/000000356094.jpg,2,A young baseball player in a maroon jersey with the number 16 is in the middle of swinging a baseball bat.,0.8752607554197311
+coco,356125,coco,data/quality/coco/val2017_sample/000000356125.jpg,2,An elephant and a person,0.7606729865074158
+coco,356169,coco,data/quality/coco/val2017_sample/000000356169.jpg,2,"A street with houses, a fire hydrant, a road, and a fence.",0.7725483179092407
+coco,359135,coco,data/quality/coco/val2017_sample/000000359135.jpg,2,Two elephants,0.7746519148349762
+coco,368038,coco,data/quality/coco/val2017_sample/000000368038.jpg,2,A train with multiple cars.,0.782196968793869
+coco,369541,coco,data/quality/coco/val2017_sample/000000369541.jpg,2,A dog in a blue outfit is catching a Frisbee in the grass.,0.9097914397716522
+coco,386134,coco,data/quality/coco/val2017_sample/000000386134.jpg,2,A white plastic container filled with white rice and a portion of a dish with meat and vegetables.,0.7249878346920013
+coco,399462,coco,data/quality/coco/val2017_sample/000000399462.jpg,2,"A little girl is holding a colorful kite in her hand, running through a grassy field.",0.8668466657400131
+coco,409268,coco,data/quality/coco/val2017_sample/000000409268.jpg,2,A teddy bear is lying on the sand.,0.9638717770576477
+coco,412240,coco,data/quality/coco/val2017_sample/000000412240.jpg,2,"A puppy is lying on its back on a gray floor, with black shoes on a shelf in the background.",0.8556642383337021
+coco,413689,coco,data/quality/coco/val2017_sample/000000413689.jpg,2,Two people are standing at a crosswalk.,0.7761374861001968
+coco,415238,coco,data/quality/coco/val2017_sample/000000415238.jpg,2,A round table with a green cloth and a vase with a sunflower and other flowers.,0.8080453425645828
+coco,415741,coco,data/quality/coco/val2017_sample/000000415741.jpg,2,A wooden bed with a blue bedspread and a green blanket. A white air conditioner is on the right side. A towel is hanging on a wooden door.,0.7427768409252167
+coco,426329,coco,data/quality/coco/val2017_sample/000000426329.jpg,2,A variety of cakes with different toppings and decorations.,0.667378306388855
+coco,448256,coco,data/quality/coco/val2017_sample/000000448256.jpg,2,Three men are working on a car. One man is fixing the engine.,0.7040226459503174
+coco,450303,coco,data/quality/coco/val2017_sample/000000450303.jpg,2,"A group of people are sitting at tables in a classroom, working on laptops.",0.7769392430782318
+coco,458255,coco,data/quality/coco/val2017_sample/000000458255.jpg,2,A girl is reading a book to a black cat on a bed.,0.9474961459636688
+coco,460160,coco,data/quality/coco/val2017_sample/000000460160.jpg,2,A white swan is perched on a rope on the beach.,0.8573801070451736
+coco,463037,coco,data/quality/coco/val2017_sample/000000463037.jpg,2,A silver biplane with a tail fin and propeller is parked on a grassy area.,0.7697767019271851
+coco,463199,coco,data/quality/coco/val2017_sample/000000463199.jpg,2,"The main objects in this image are a man in a blue shirt, a man in a tropical shirt, and a man wearing a cap.",0.8163876086473465
+coco,466339,coco,data/quality/coco/val2017_sample/000000466339.jpg,2,A black cat is sitting on the carpet next to a wooden door.,0.619615912437439
+coco,468577,coco,data/quality/coco/val2017_sample/000000468577.jpg,2,A baby is lying in a white crib.,0.7776747643947601
+coco,472030,coco,data/quality/coco/val2017_sample/000000472030.jpg,2,A bench with a red bag is on the right side of a forest path.,0.7142537087202072
+coco,494427,coco,data/quality/coco/val2017_sample/000000494427.jpg,2,A Dell Inspiron laptop is open on a table.,0.907038226723671
+coco,499109,coco,data/quality/coco/val2017_sample/000000499109.jpg,2,"A sandwich with lettuce, tomato, pickles, and chips.",0.7032580673694611
+coco,536343,coco,data/quality/coco/val2017_sample/000000536343.jpg,2,A bathtub with a shower enclosure.,0.8223436772823334
+coco,539962,coco,data/quality/coco/val2017_sample/000000539962.jpg,2,"The main objects in this image are a swimming pool, a beach volleyball court, a blue frisbee table, palm trees, and a building with red and",0.7440680265426636
+coco,545958,coco,data/quality/coco/val2017_sample/000000545958.jpg,2,A blue door with intricate designs and a brown cow.,0.9917490184307098
+coco,549738,coco,data/quality/coco/val2017_sample/000000549738.jpg,2,A kite is flying in the sky. There is a church in the background.,0.8436160534620285
+coco,551820,coco,data/quality/coco/val2017_sample/000000551820.jpg,2,A group of people are playing badminton in a gym.,0.7816390693187714
+coco,554002,coco,data/quality/coco/val2017_sample/000000554002.jpg,2,A group of people and a dog on a cobblestone street.,0.818377211689949
+coco,555012,coco,data/quality/coco/val2017_sample/000000555012.jpg,2,A bathtub and toilet.,0.7106833904981613
+coco,555050,coco,data/quality/coco/val2017_sample/000000555050.jpg,2,"A silver car is driving on the road, while a cow is standing in front of a shop.",0.8403420448303223
+coco,556498,coco,data/quality/coco/val2017_sample/000000556498.jpg,2,"A black sign with white lettering reading ""DUKE OF GLOUCESTER"" is mounted on a black pole. A street light with a green frame is",0.8114266395568848
+coco,560279,coco,data/quality/coco/val2017_sample/000000560279.jpg,2,"A toilet with a showerhead, a roll of toilet paper, a tissue box, a toilet paper holder, a roll of paper towels, a toilet brush,",0.6541715562343597
+coco,562581,coco,data/quality/coco/val2017_sample/000000562581.jpg,2,A tennis player is hitting a tennis ball back and forth on a court.,0.8486033976078033
+coco,569700,coco,data/quality/coco/val2017_sample/000000569700.jpg,2,A vase with red flowers.,0.742219090461731
+coco,580410,coco,data/quality/coco/val2017_sample/000000580410.jpg,2,"A white couch, a wooden side table, a wooden chair, a wooden desk, a wooden table, a wooden bookshelf, a wooden chair, a blue",0.6991967558860779
+coco,1490,coco,data/quality/coco/val2017_sample/000000001490.jpg,3,A man in a wetsuit is paddling a surfboard on a large body of water.,0.7501150667667389
+coco,3553,coco,data/quality/coco/val2017_sample/000000003553.jpg,3,A skateboard with a checkered deck is being ridden by a person on a wooden platform.,0.8713991940021515
+coco,22892,coco,data/quality/coco/val2017_sample/000000022892.jpg,3,A dog and a cat are sitting on a wooden table.,0.7219092547893524
+coco,32817,coco,data/quality/coco/val2017_sample/000000032817.jpg,3,A man is cleaning a toilet. There is a toilet paper holder and a trash can.,0.7273359596729279
+coco,33104,coco,data/quality/coco/val2017_sample/000000033104.jpg,3,A person in a white and gray suit with the number 10 is greeting someone in a black jacket and helmet.,0.6332443654537201
+coco,36494,coco,data/quality/coco/val2017_sample/000000036494.jpg,3,"A large, ornate clock with a large number 12 is visible in the center background.",0.5374349653720856
+coco,39769,coco,data/quality/coco/val2017_sample/000000039769.jpg,3,Two cats are sleeping on a pink couch.,0.786745473742485
+coco,50006,coco,data/quality/coco/val2017_sample/000000050006.jpg,3,"The main objects in this image are a body of water, a shoreline with buildings, a street lamp, a dock, and several boats.",0.7977621257305145
+coco,55299,coco,data/quality/coco/val2017_sample/000000055299.jpg,3,A peregrine bird sits on a rocky outcrop in the ocean.,0.618629939854145
+coco,65288,coco,data/quality/coco/val2017_sample/000000065288.jpg,3,A scooter and a bird are perched on the back of a yellow chair.,0.6496785581111908
+coco,67534,coco,data/quality/coco/val2017_sample/000000067534.jpg,3,A person wearing a blue and white checkered shirt and a blue tie with a pixelated design.,0.7171914726495743
+coco,76417,coco,data/quality/coco/val2017_sample/000000076417.jpg,3,A white dog is peeking out from the back of a black car.,0.7713109254837036
+coco,79565,coco,data/quality/coco/val2017_sample/000000079565.jpg,3,A giraffe and a gazelle.,0.76739601790905
+coco,93154,coco,data/quality/coco/val2017_sample/000000093154.jpg,3,"An image shows a street scene with a wet sidewalk, a row of cars parked along the curb, a red building with a sign for ""Hamburgers,""",0.7312704622745514
+coco,98018,coco,data/quality/coco/val2017_sample/000000098018.jpg,3,"The main objects in the image are a stove, a metal container with a lid, a washing machine, a washing line, a refrigerator, a window, a",0.7289472222328186
+coco,101022,coco,data/quality/coco/val2017_sample/000000101022.jpg,3,A snow-covered road sign with a triangular warning symbol and a rectangular rectangular sign with the number 60.,0.9581612050533295
+coco,105014,coco,data/quality/coco/val2017_sample/000000105014.jpg,3,"A wooden tray with a meal including lettuce, tomato, carrot, and broccoli.",0.7761500775814056
+coco,107094,coco,data/quality/coco/val2017_sample/000000107094.jpg,3,A man in a winter jacket and a beanie is standing on a snowy slope.,0.7278269529342651
+coco,119641,coco,data/quality/coco/val2017_sample/000000119641.jpg,3,A group of people riding elephants in a river.,0.9311249852180481
+coco,124975,coco,data/quality/coco/val2017_sample/000000124975.jpg,3,A zebra and its calf standing on a dirt ground.,0.7925955206155777
+coco,125472,coco,data/quality/coco/val2017_sample/000000125472.jpg,3,A person is performing a skateboard trick in mid-air.,0.8109083771705627
+coco,140840,coco,data/quality/coco/val2017_sample/000000140840.jpg,3,A large number of colorful kites are displayed in the field.,0.8605146408081055
+coco,142620,coco,data/quality/coco/val2017_sample/000000142620.jpg,3,A man is sitting on a bench in a park eating and drinking. There is a table with various food items and a cooler.,0.7794611901044846
+coco,162858,coco,data/quality/coco/val2017_sample/000000162858.jpg,3,A green car is stopped at a red light. There are other cars in the lanes in both directions. A large building with a dome is visible in the background,0.7748231291770935
+coco,164883,coco,data/quality/coco/val2017_sample/000000164883.jpg,3,A person is playing a video game on a television.,0.7786551117897034
+coco,166918,coco,data/quality/coco/val2017_sample/000000166918.jpg,3,"A long table is set for a meal with many wine glasses, plates, and cutlery.",0.7142340391874313
+coco,167128,coco,data/quality/coco/val2017_sample/000000167128.jpg,3,Two elephants.,0.746956542134285
+coco,177015,coco,data/quality/coco/val2017_sample/000000177015.jpg,3,"A man with a beard is sitting on a couch, working on a laptop. He is also sitting on a cat.",0.9493786096572876
+coco,180798,coco,data/quality/coco/val2017_sample/000000180798.jpg,3,An old-style silver Nokia smartphone rests on a blue surgical mesh cover.,0.9808062016963959
+coco,186282,coco,data/quality/coco/val2017_sample/000000186282.jpg,3,"A desk computer, keyboard, mouse, and aquarium are in this image.",0.7938235998153687
+coco,199551,coco,data/quality/coco/val2017_sample/000000199551.jpg,3,A child is sleeping on a bed with a floral pattern.,0.7897859066724777
+coco,206135,coco,data/quality/coco/val2017_sample/000000206135.jpg,3,A church with a clock tower. Four cows are standing in front of it.,0.9665169566869736
+coco,208208,coco,data/quality/coco/val2017_sample/000000208208.jpg,3,Aircraft wing,0.7785296440124512
+coco,210230,coco,data/quality/coco/val2017_sample/000000210230.jpg,3,A woman in a black uniform is serving hot dogs to people at a food stand.,0.895879864692688
+coco,217753,coco,data/quality/coco/val2017_sample/000000217753.jpg,3,A variety of fresh fruits and vegetables are displayed in green plastic bins.,0.8081202954053879
+coco,218997,coco,data/quality/coco/val2017_sample/000000218997.jpg,3,A child is sitting on a green tarp on a baseball field.,0.7154940813779831
+coco,222863,coco,data/quality/coco/val2017_sample/000000222863.jpg,3,A black cow with a brown coat is standing in a field with green plants and trees in the background.,0.808626264333725
+coco,224807,coco,data/quality/coco/val2017_sample/000000224807.jpg,3,A round table is covered with a red cloth. People are sitting around it.,0.7718813419342041
+coco,233727,coco,data/quality/coco/val2017_sample/000000233727.jpg,3,A city bus is driving on the road.,0.7546099275350571
+coco,235252,coco,data/quality/coco/val2017_sample/000000235252.jpg,3,Three giraffes in a field.,0.8387535810470581
+coco,236599,coco,data/quality/coco/val2017_sample/000000236599.jpg,3,Aerial kites in the sky.,0.7265647500753403
+coco,241326,coco,data/quality/coco/val2017_sample/000000241326.jpg,3,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it. There is also a black vacuum cleaner",0.9024035930633545
+coco,246454,coco,data/quality/coco/val2017_sample/000000246454.jpg,3,A young girl is petting two dogs on a sidewalk.,0.8775356411933899
+coco,248284,coco,data/quality/coco/val2017_sample/000000248284.jpg,3,Two people walking in the snow.,0.798737108707428
+coco,256941,coco,data/quality/coco/val2017_sample/000000256941.jpg,3,A blue umbrella with a floral pattern is hanging from a hook on a bike.,0.6598596274852753
+coco,277020,coco,data/quality/coco/val2017_sample/000000277020.jpg,3,A wooden table with a glass and a cup of tea.,0.6247291713953018
+coco,282912,coco,data/quality/coco/val2017_sample/000000282912.jpg,3,A giraffe is standing in a zoo.,0.788942277431488
+coco,284623,coco,data/quality/coco/val2017_sample/000000284623.jpg,3,A black cat is sitting on a counter in front of a sink.,0.792890265583992
+coco,285788,coco,data/quality/coco/val2017_sample/000000285788.jpg,3,Three giraffes and a wildebeest are in the image.,0.7965674996376038
+coco,290768,coco,data/quality/coco/val2017_sample/000000290768.jpg,3,"A kitchen with a checkered floor, a stove with utensils, a coffee maker, and a window.",0.8304546773433685
+coco,291490,coco,data/quality/coco/val2017_sample/000000291490.jpg,3,A cat is lying on a bed with blue and pink pillows.,0.7925230264663696
+coco,296969,coco,data/quality/coco/val2017_sample/000000296969.jpg,3,A group of giraffes in a natural setting.,0.7820099592208862
+coco,302107,coco,data/quality/coco/val2017_sample/000000302107.jpg,3,"A baseball player in a black and yellow uniform is in the middle of hitting a baseball, wearing a helmet, white pants, black socks, and black cleats",0.8074463158845901
+coco,313783,coco,data/quality/coco/val2017_sample/000000313783.jpg,3,A plate with a grilled pork cutlet and a side of mashed potatoes and carrots.,0.8104072511196136
+coco,323151,coco,data/quality/coco/val2017_sample/000000323151.jpg,3,A pizza with meat and mushrooms on a white plate.,0.7950364798307419
+coco,328030,coco,data/quality/coco/val2017_sample/000000328030.jpg,3,"A teddy bear in a red plaid shirt and striped pants is holding a hockey stick, and there is a Swiss flag on a flagpole in the background",0.7540522515773773
+coco,334530,coco,data/quality/coco/val2017_sample/000000334530.jpg,3,A surfer riding a large wave in a blue ocean.,0.735059380531311
+coco,343149,coco,data/quality/coco/val2017_sample/000000343149.jpg,3,A clock is visible on the building.,0.6547748297452927
+coco,349860,coco,data/quality/coco/val2017_sample/000000349860.jpg,3,A man is performing a skateboard trick in a park.,0.7290028035640717
+coco,350122,coco,data/quality/coco/val2017_sample/000000350122.jpg,3,A train is waiting at a station. People are waiting to board.,0.7629209011793137
+coco,355325,coco,data/quality/coco/val2017_sample/000000355325.jpg,3,"A pizza with ham and pepperoni, a glass of red wine, a bowl of salad, a bottle of red wine, a glass of water, and a",0.673285648226738
+coco,355817,coco,data/quality/coco/val2017_sample/000000355817.jpg,3,A bus with red and yellow colors is parked on the side of the road.,0.8082516491413116
+coco,356094,coco,data/quality/coco/val2017_sample/000000356094.jpg,3,A young baseball player in a maroon jersey with the number 16 is in the middle of swinging a baseball bat.,0.8752607554197311
+coco,356125,coco,data/quality/coco/val2017_sample/000000356125.jpg,3,An elephant and a person.,0.7599420100450516
+coco,356169,coco,data/quality/coco/val2017_sample/000000356169.jpg,3,"A street with houses, a fire hydrant, a road, a hill, and a fence.",0.8647504448890686
+coco,359135,coco,data/quality/coco/val2017_sample/000000359135.jpg,3,Two elephants,0.7746519148349762
+coco,368038,coco,data/quality/coco/val2017_sample/000000368038.jpg,3,A train with multiple cars.,0.782196968793869
+coco,369541,coco,data/quality/coco/val2017_sample/000000369541.jpg,3,A dog in a blue outfit is catching a Frisbee in the grass.,0.9097914397716522
+coco,386134,coco,data/quality/coco/val2017_sample/000000386134.jpg,3,A white plastic container with a meal of white rice and a meat dish on a bed of mixed greens.,0.8118326216936111
+coco,399462,coco,data/quality/coco/val2017_sample/000000399462.jpg,3,A young girl in a striped shirt and blue jeans is running with a colorful kite in her hand. She is outdoors in a grassy area.,0.9251046180725098
+coco,409268,coco,data/quality/coco/val2017_sample/000000409268.jpg,3,A teddy bear is lying on the sand.,0.9638717770576477
+coco,412240,coco,data/quality/coco/val2017_sample/000000412240.jpg,3,"A puppy is lying on its back on a gray floor, with black shoes on a shelf in the background.",0.8556642383337021
+coco,413689,coco,data/quality/coco/val2017_sample/000000413689.jpg,3,Two people are standing at a crosswalk.,0.7761374861001968
+coco,415238,coco,data/quality/coco/val2017_sample/000000415238.jpg,3,A round table with a green cloth and a vase with a sunflower and other flowers.,0.8080453425645828
+coco,415741,coco,data/quality/coco/val2017_sample/000000415741.jpg,3,"A wooden bed with a blue bedspread, a wooden chair, a dresser, a dresser mirror, a wooden table, a wooden bench, a wooden crib,",0.648767277598381
+coco,426329,coco,data/quality/coco/val2017_sample/000000426329.jpg,3,A variety of cakes with colorful icing and nuts.,0.6778845936059952
+coco,448256,coco,data/quality/coco/val2017_sample/000000448256.jpg,3,Three men are fixing a car with blue engine parts.,0.7396844029426575
+coco,450303,coco,data/quality/coco/val2017_sample/000000450303.jpg,3,A group of people are sitting at a table in a classroom. They are using laptops.,0.7588040828704834
+coco,458255,coco,data/quality/coco/val2017_sample/000000458255.jpg,3,A girl is reading a book to a black cat on a bed.,0.9474961459636688
+coco,460160,coco,data/quality/coco/val2017_sample/000000460160.jpg,3,A white swan is perched on a rope on a beach.,0.8517973124980927
+coco,463037,coco,data/quality/coco/val2017_sample/000000463037.jpg,3,"A small, silver, propeller-driven aircraft with a registration number and the name ""Scottish Airways"" is parked on a grassy area.",0.8307741582393646
+coco,463199,coco,data/quality/coco/val2017_sample/000000463199.jpg,3,"The main objects in this image are a man in a blue shirt, a man in a tropical shirt, and a man wearing a cap.",0.8163876086473465
+coco,466339,coco,data/quality/coco/val2017_sample/000000466339.jpg,3,A black cat is sitting on the carpet next to a wooden door.,0.619615912437439
+coco,468577,coco,data/quality/coco/val2017_sample/000000468577.jpg,3,A baby lying in a crib.,0.8229680359363556
+coco,472030,coco,data/quality/coco/val2017_sample/000000472030.jpg,3,A bench with a backpack sits on the forest floor.,0.7316327095031738
+coco,494427,coco,data/quality/coco/val2017_sample/000000494427.jpg,3,An Inspiron laptop computer.,0.9353482723236084
+coco,499109,coco,data/quality/coco/val2017_sample/000000499109.jpg,3,"A sandwich with lettuce, tomato, pickles, and chips.",0.7032580673694611
+coco,536343,coco,data/quality/coco/val2017_sample/000000536343.jpg,3,A bathtub with a shower enclosure.,0.8223436772823334
+coco,539962,coco,data/quality/coco/val2017_sample/000000539962.jpg,3,"The main objects in this image are a swimming pool, a beach volleyball court, a pool table, a table tennis table, a beach umbrella, a pool chair",0.7394831627607346
+coco,545958,coco,data/quality/coco/val2017_sample/000000545958.jpg,3,A blue door with intricate designs and a brown cow are in the foreground.,0.9817191958427429
+coco,549738,coco,data/quality/coco/val2017_sample/000000549738.jpg,3,A kite is flying in the sky.,0.7754881680011749
+coco,551820,coco,data/quality/coco/val2017_sample/000000551820.jpg,3,A man in a light blue shirt and black shorts is hitting a tennis ball with a tennis racket.,0.6594106554985046
+coco,554002,coco,data/quality/coco/val2017_sample/000000554002.jpg,3,A group of people and a dog on a cobblestone street.,0.818377211689949
+coco,555012,coco,data/quality/coco/val2017_sample/000000555012.jpg,3,A bathtub and toilet.,0.7106833904981613
+coco,555050,coco,data/quality/coco/val2017_sample/000000555050.jpg,3,"A silver car is driving on the road, while a cow is standing in front of a shop.",0.8403420448303223
+coco,556498,coco,data/quality/coco/val2017_sample/000000556498.jpg,3,A street sign for Botetourt is visible.,0.670134574174881
+coco,560279,coco,data/quality/coco/val2017_sample/000000560279.jpg,3,"A toilet with a showerhead, a roll of toilet paper, a tissue box, a toilet paper holder, and a trash can.",0.617697611451149
+coco,562581,coco,data/quality/coco/val2017_sample/000000562581.jpg,3,A tennis player is hitting a tennis ball on a court.,0.8370289206504822
+coco,569700,coco,data/quality/coco/val2017_sample/000000569700.jpg,3,A vase with pink flowers and a silver teapot.,0.7244822382926941
+coco,580410,coco,data/quality/coco/val2017_sample/000000580410.jpg,3,"A white couch with a red throw pillow, a wooden side table, a small wooden table, a wooden chair, a small wooden table, a small wooden table",0.7413399964570999
+coco,1490,coco,data/quality/coco/val2017_sample/000000001490.jpg,4,A person in a wetsuit is paddling a surfboard on the water.,0.7536377757787704
+coco,3553,coco,data/quality/coco/val2017_sample/000000003553.jpg,4,A skateboard with a white and black design is being ridden on a wooden platform.,0.8762922883033752
+coco,22892,coco,data/quality/coco/val2017_sample/000000022892.jpg,4,A dog and a cat are sitting on a wooden table.,0.7219092547893524
+coco,32817,coco,data/quality/coco/val2017_sample/000000032817.jpg,4,A man is cleaning a toilet.,0.6958335638046265
+coco,33104,coco,data/quality/coco/val2017_sample/000000033104.jpg,4,A person in a white and gray suit with the number 10 is greeting someone in a black jacket and helmet.,0.6332443654537201
+coco,36494,coco,data/quality/coco/val2017_sample/000000036494.jpg,4,"A large, ornate clock with a large number 12 is prominently displayed in the center of the room.",0.5953000113368034
+coco,39769,coco,data/quality/coco/val2017_sample/000000039769.jpg,4,Two cats are sleeping on a pink couch. There are remote controls on the couch.,0.837896317243576
+coco,50006,coco,data/quality/coco/val2017_sample/000000050006.jpg,4,"The main objects in this image are a body of water, a shoreline with buildings, a street lamp, a dock, and several boats.",0.7977621257305145
+coco,55299,coco,data/quality/coco/val2017_sample/000000055299.jpg,4,A penguin is sitting on a rocky outcrop in the ocean.,0.6358075141906738
+coco,65288,coco,data/quality/coco/val2017_sample/000000065288.jpg,4,A scooter and a bird are perched on the back of a yellow chair.,0.6496785581111908
+coco,67534,coco,data/quality/coco/val2017_sample/000000067534.jpg,4,A person wearing a blue and white checkered shirt and a blue tie with a pixelated design.,0.7171914726495743
+coco,76417,coco,data/quality/coco/val2017_sample/000000076417.jpg,4,A white dog is peeking out from the rear window of a black car.,0.8033493906259537
+coco,79565,coco,data/quality/coco/val2017_sample/000000079565.jpg,4,A giraffe and a gazelle.,0.76739601790905
+coco,93154,coco,data/quality/coco/val2017_sample/000000093154.jpg,4,"An image of a street scene with a wet sidewalk, a row of cars parked along the curb, a red building with a sign for ""Hamburgers,""",0.7278768718242645
+coco,98018,coco,data/quality/coco/val2017_sample/000000098018.jpg,4,"A stove, a plate, a metal container, a vacuum cleaner, and a washing machine are visible in the image.",0.7925997674465179
+coco,101022,coco,data/quality/coco/val2017_sample/000000101022.jpg,4,A snow-covered road sign with a triangular warning symbol and a rectangular rectangular sign with the number 60.,0.9581612050533295
+coco,105014,coco,data/quality/coco/val2017_sample/000000105014.jpg,4,"A wooden tray with a meal on it, including lettuce, tomato, carrot, and cucumber, placed on a floral-patterned tablecloth.",0.7309429347515106
+coco,107094,coco,data/quality/coco/val2017_sample/000000107094.jpg,4,"A person in a winter jacket and a beanie is standing on a snowy slope, holding ski poles, smiling at the camera.",0.7581306993961334
+coco,119641,coco,data/quality/coco/val2017_sample/000000119641.jpg,4,A group of people riding elephants in a river.,0.9311249852180481
+coco,124975,coco,data/quality/coco/val2017_sample/000000124975.jpg,4,A zebra and its calf,0.8321283757686615
+coco,125472,coco,data/quality/coco/val2017_sample/000000125472.jpg,4,A person is performing a skateboard trick in mid-air.,0.8109083771705627
+coco,140840,coco,data/quality/coco/val2017_sample/000000140840.jpg,4,A large number of colorful kites are displayed in the field.,0.8605146408081055
+coco,142620,coco,data/quality/coco/val2017_sample/000000142620.jpg,4,A man is sitting on a bench in a park eating and drinking. There is a table with various food items and a cooler.,0.7794611901044846
+coco,162858,coco,data/quality/coco/val2017_sample/000000162858.jpg,4,A green car is stopped at the intersection.,0.7785403728485107
+coco,164883,coco,data/quality/coco/val2017_sample/000000164883.jpg,4,A person is playing a video game on a television.,0.7786551117897034
+coco,166918,coco,data/quality/coco/val2017_sample/000000166918.jpg,4,"A long table is set for a meal with many wine glasses, plates, and cutlery.",0.7142340391874313
+coco,167128,coco,data/quality/coco/val2017_sample/000000167128.jpg,4,Two elephants.,0.746956542134285
+coco,177015,coco,data/quality/coco/val2017_sample/000000177015.jpg,4,"A man with a beard is sitting on a couch, working on a laptop. He is also sitting on a cat.",0.9493786096572876
+coco,180798,coco,data/quality/coco/val2017_sample/000000180798.jpg,4,An older model smartphone resting on a blue surgical mesh fabric.,0.9736998379230499
+coco,186282,coco,data/quality/coco/val2017_sample/000000186282.jpg,4,"A desk computer, keyboard, mouse, and aquarium are in this image.",0.7938235998153687
+coco,199551,coco,data/quality/coco/val2017_sample/000000199551.jpg,4,A child is sleeping on a bed with a floral pattern.,0.7897859066724777
+coco,206135,coco,data/quality/coco/val2017_sample/000000206135.jpg,4,A group of cows standing in front of a church.,0.9991710633039474
+coco,208208,coco,data/quality/coco/val2017_sample/000000208208.jpg,4,Aircraft wing,0.7785296440124512
+coco,210230,coco,data/quality/coco/val2017_sample/000000210230.jpg,4,A woman wearing a hat is serving hot dogs at a food stand.,0.8133237063884735
+coco,217753,coco,data/quality/coco/val2017_sample/000000217753.jpg,4,A variety of fresh fruits and vegetables are displayed in green plastic bins.,0.8081202954053879
+coco,218997,coco,data/quality/coco/val2017_sample/000000218997.jpg,4,A child is sitting on a tarp on a baseball field.,0.6607194989919662
+coco,222863,coco,data/quality/coco/val2017_sample/000000222863.jpg,4,A brown cow with a rope around its neck.,0.853220522403717
+coco,224807,coco,data/quality/coco/val2017_sample/000000224807.jpg,4,A round table with people sitting around it.,0.7510252296924591
+coco,233727,coco,data/quality/coco/val2017_sample/000000233727.jpg,4,A city bus is driving on the road.,0.7546099275350571
+coco,235252,coco,data/quality/coco/val2017_sample/000000235252.jpg,4,Three giraffes standing in a dry savannah.,0.9006808698177338
+coco,236599,coco,data/quality/coco/val2017_sample/000000236599.jpg,4,A variety of kites are flying in the sky.,0.7548095285892487
+coco,241326,coco,data/quality/coco/val2017_sample/000000241326.jpg,4,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it.",0.9393481910228729
+coco,246454,coco,data/quality/coco/val2017_sample/000000246454.jpg,4,A young girl is petting two dogs on a sidewalk.,0.8775356411933899
+coco,248284,coco,data/quality/coco/val2017_sample/000000248284.jpg,4,A person is carrying a box on their back.,0.7133729755878448
+coco,256941,coco,data/quality/coco/val2017_sample/000000256941.jpg,4,A blue umbrella with a floral pattern is hanging from a hook on the front of a bicycle.,0.6472811847925186
+coco,277020,coco,data/quality/coco/val2017_sample/000000277020.jpg,4,A woman in a white hat is handing a tray of food to a man in a suit. There is also a wooden table in the background.,0.6759639829397202
+coco,282912,coco,data/quality/coco/val2017_sample/000000282912.jpg,4,A giraffe is standing in front of a fence.,0.7823161035776138
+coco,284623,coco,data/quality/coco/val2017_sample/000000284623.jpg,4,A black cat with green eyes is sitting on a granite countertop in a bathroom.,0.8349346369504929
+coco,285788,coco,data/quality/coco/val2017_sample/000000285788.jpg,4,Three giraffes and a wildebeest are in the image.,0.7965674996376038
+coco,290768,coco,data/quality/coco/val2017_sample/000000290768.jpg,4,"A kitchen with a checkered floor, a stove with utensils, a coffee maker, and a window.",0.8304546773433685
+coco,291490,coco,data/quality/coco/val2017_sample/000000291490.jpg,4,A cat is lying on a bed with blue and pink pillows.,0.7925230264663696
+coco,296969,coco,data/quality/coco/val2017_sample/000000296969.jpg,4,A group of giraffes standing in a natural setting.,0.7887622714042664
+coco,302107,coco,data/quality/coco/val2017_sample/000000302107.jpg,4,"A baseball player in a black and yellow uniform is swinging a baseball bat at a home plate, while a catcher in a red uniform is crouched behind home",0.7464481145143509
+coco,313783,coco,data/quality/coco/val2017_sample/000000313783.jpg,4,A plate with a grilled pork cutlet and a side of mashed potatoes and carrots.,0.8104072511196136
+coco,323151,coco,data/quality/coco/val2017_sample/000000323151.jpg,4,A pizza with meat and mushrooms on a white plate.,0.7950364798307419
+coco,328030,coco,data/quality/coco/val2017_sample/000000328030.jpg,4,"A teddy bear dressed as a knight is holding a hockey stick, and there are other teddy bears in the background.",0.8905886113643646
+coco,334530,coco,data/quality/coco/val2017_sample/000000334530.jpg,4,A person riding a wave on a surfboard.,0.7291185110807419
+coco,343149,coco,data/quality/coco/val2017_sample/000000343149.jpg,4,A clock is visible on the building. There is a green trash can and a person walking.,0.6144702062010765
+coco,349860,coco,data/quality/coco/val2017_sample/000000349860.jpg,4,A man is performing a skateboard trick in a park.,0.7290028035640717
+coco,350122,coco,data/quality/coco/val2017_sample/000000350122.jpg,4,A train is waiting at a station. People are waiting to board.,0.7629209011793137
+coco,355325,coco,data/quality/coco/val2017_sample/000000355325.jpg,4,A pizza with ham and pepperoni on a wooden board.,0.7289616763591766
+coco,355817,coco,data/quality/coco/val2017_sample/000000355817.jpg,4,A bus with red and yellow colors is parked on the side of the road.,0.8082516491413116
+coco,356094,coco,data/quality/coco/val2017_sample/000000356094.jpg,4,A young baseball player in a maroon jersey with the number 16 is in the middle of swinging a baseball bat.,0.8752607554197311
+coco,356125,coco,data/quality/coco/val2017_sample/000000356125.jpg,4,An elephant and a person.,0.7599420100450516
+coco,356169,coco,data/quality/coco/val2017_sample/000000356169.jpg,4,"A street with houses, a fire hydrant, a road, and a few cars.",0.7524283230304718
+coco,359135,coco,data/quality/coco/val2017_sample/000000359135.jpg,4,Two elephants,0.7746519148349762
+coco,368038,coco,data/quality/coco/val2017_sample/000000368038.jpg,4,"A train with multiple cars, including a yellow one with red trim, is on a set of railroad tracks.",0.8235713839530945
+coco,369541,coco,data/quality/coco/val2017_sample/000000369541.jpg,4,A dog in a blue coat is catching a Frisbee in the grass.,0.8929186314344406
+coco,386134,coco,data/quality/coco/val2017_sample/000000386134.jpg,4,A white plastic container holds a portion of white rice and a portion of a meat dish with a reddish sauce.,0.7961411774158478
+coco,399462,coco,data/quality/coco/val2017_sample/000000399462.jpg,4,"A little girl is holding a colorful kite in her hand, running through a grassy field.",0.8668466657400131
+coco,409268,coco,data/quality/coco/val2017_sample/000000409268.jpg,4,A teddy bear is lying on the sand.,0.9638717770576477
+coco,412240,coco,data/quality/coco/val2017_sample/000000412240.jpg,4,"A puppy is lying on its back on a gray floor, with black shoes on a shelf in the background.",0.8556642383337021
+coco,413689,coco,data/quality/coco/val2017_sample/000000413689.jpg,4,Two people are standing at a crosswalk. One person is wearing a blue shirt and the other person is wearing a striped shirt. There is a blue railing and,0.7592067867517471
+coco,415238,coco,data/quality/coco/val2017_sample/000000415238.jpg,4,A round table with a green cloth and a vase with flowers.,0.7530286908149719
+coco,415741,coco,data/quality/coco/val2017_sample/000000415741.jpg,4,"A wooden bed with a blue bedspread, a green blanket, and a green towel hanging on a wooden door.",0.6778095662593842
+coco,426329,coco,data/quality/coco/val2017_sample/000000426329.jpg,4,A variety of cakes with buttons on top.,0.6990920007228851
+coco,448256,coco,data/quality/coco/val2017_sample/000000448256.jpg,4,Three men are fixing a car.,0.7040046900510788
+coco,450303,coco,data/quality/coco/val2017_sample/000000450303.jpg,4,"A group of people is sitting at tables in a classroom, working on laptops. There is a whiteboard in the background, and a clock on the wall.",0.8042263984680176
+coco,458255,coco,data/quality/coco/val2017_sample/000000458255.jpg,4,A girl is reading a book to a black cat on a bed.,0.9474961459636688
+coco,460160,coco,data/quality/coco/val2017_sample/000000460160.jpg,4,A white swan is perched on a rope on a beach.,0.8517973124980927
+coco,463037,coco,data/quality/coco/val2017_sample/000000463037.jpg,4,"A small, silver, propeller-driven aircraft with a registration number is parked on a grassy area.",0.840381383895874
+coco,463199,coco,data/quality/coco/val2017_sample/000000463199.jpg,4,A group of people on a bus.,0.6723833829164505
+coco,466339,coco,data/quality/coco/val2017_sample/000000466339.jpg,4,A black cat is sitting on the carpet next to a wooden door.,0.619615912437439
+coco,468577,coco,data/quality/coco/val2017_sample/000000468577.jpg,4,A baby is lying in a white crib.,0.7776747643947601
+coco,472030,coco,data/quality/coco/val2017_sample/000000472030.jpg,4,A bench with a red bag on it is located in the forest.,0.6910136342048645
+coco,494427,coco,data/quality/coco/val2017_sample/000000494427.jpg,4,A Dell Inspiron laptop.,0.9518201649188995
+coco,499109,coco,data/quality/coco/val2017_sample/000000499109.jpg,4,"A sandwich with lettuce, tomato, pickles, and chips on a plate.",0.7287327945232391
+coco,536343,coco,data/quality/coco/val2017_sample/000000536343.jpg,4,A bathtub with a shower enclosure.,0.8223436772823334
+coco,539962,coco,data/quality/coco/val2017_sample/000000539962.jpg,4,A swimming pool with a blue frisbee in the foreground.,0.7640507072210312
+coco,545958,coco,data/quality/coco/val2017_sample/000000545958.jpg,4,A blue door with a blue door is in front of a white wall with a blue tile roof. A cow is standing in front of the door.,0.9391035884618759
+coco,549738,coco,data/quality/coco/val2017_sample/000000549738.jpg,4,A kite is flying in the sky. There is a church in the background.,0.8436160534620285
+coco,551820,coco,data/quality/coco/val2017_sample/000000551820.jpg,4,A man in a light blue shirt and black shorts is hitting a tennis ball with a tennis racket.,0.6594106554985046
+coco,554002,coco,data/quality/coco/val2017_sample/000000554002.jpg,4,A group of people and a dog on a cobblestone street.,0.818377211689949
+coco,555012,coco,data/quality/coco/val2017_sample/000000555012.jpg,4,A bathtub and toilet in a bathroom,0.7157033681869507
+coco,555050,coco,data/quality/coco/val2017_sample/000000555050.jpg,4,"The main objects in this image are a silver car, a cow, a building with a yellow sign, and a traffic light.",0.8093737810850143
+coco,556498,coco,data/quality/coco/val2017_sample/000000556498.jpg,4,A street sign for Botetourt is visible.,0.670134574174881
+coco,560279,coco,data/quality/coco/val2017_sample/000000560279.jpg,4,A toilet with a showerhead and a roll-up paper towel holder.,0.6761126220226288
+coco,562581,coco,data/quality/coco/val2017_sample/000000562581.jpg,4,A tennis player is hitting a tennis ball back and forth on a court.,0.8486033976078033
+coco,569700,coco,data/quality/coco/val2017_sample/000000569700.jpg,4,A green glass vase holds a bouquet of pink flowers.,0.7136707752943039
+coco,580410,coco,data/quality/coco/val2017_sample/000000580410.jpg,4,"A white couch, a wooden side table, a wooden chair, a wooden desk, a wooden table, a wooden bookshelf, a wooden chair, a blue",0.6991967558860779
+coco,1490,coco,data/quality/coco/val2017_sample/000000001490.jpg,5,A man in a wetsuit is paddling a surfboard on the water.,0.7430481910705566
+coco,3553,coco,data/quality/coco/val2017_sample/000000003553.jpg,5,A skateboard with a checker pattern.,0.8697745203971863
+coco,22892,coco,data/quality/coco/val2017_sample/000000022892.jpg,5,A dog and a cat are sitting on a wooden table.,0.7219092547893524
+coco,32817,coco,data/quality/coco/val2017_sample/000000032817.jpg,5,A man is cleaning a toilet. There is a toilet paper holder and a trash can.,0.7273359596729279
+coco,33104,coco,data/quality/coco/val2017_sample/000000033104.jpg,5,"A group of people in ski attire, including skiers, snowboarders, and snowshoers, are standing in a blue ski fence on a snowy",0.8324874937534332
+coco,36494,coco,data/quality/coco/val2017_sample/000000036494.jpg,5,"A large, ornate clock with a black face is prominently displayed in the center of the room.",0.5901490151882172
+coco,39769,coco,data/quality/coco/val2017_sample/000000039769.jpg,5,Two cats are sleeping on a pink couch. There are remote controls on the couch.,0.837896317243576
+coco,50006,coco,data/quality/coco/val2017_sample/000000050006.jpg,5,"A boat is docked in the water. There is a street light, a building, and a body of water in the background.",0.7309950143098831
+coco,55299,coco,data/quality/coco/val2017_sample/000000055299.jpg,5,A penguin is sitting on a rocky outcrop in the ocean in front of a beach with a marina and mountains in the background.,0.7309766113758087
+coco,65288,coco,data/quality/coco/val2017_sample/000000065288.jpg,5,A scooter and a bird are perched on the back of a yellow chair.,0.6496785581111908
+coco,67534,coco,data/quality/coco/val2017_sample/000000067534.jpg,5,A person wearing a blue checkered shirt and a blue tie with a pixelated design.,0.7383766770362854
+coco,76417,coco,data/quality/coco/val2017_sample/000000076417.jpg,5,A white dog with big ears is peeking out from the back of a black car.,0.7940706610679626
+coco,79565,coco,data/quality/coco/val2017_sample/000000079565.jpg,5,A giraffe and a gazelle are standing in a savannah-like environment.,0.8215992897748947
+coco,93154,coco,data/quality/coco/val2017_sample/000000093154.jpg,5,"A traffic light, a road sign, a parking sign, a building with a red facade, a yellow pedestrian crosswalk, a row of cars, a street",0.6809227168560028
+coco,98018,coco,data/quality/coco/val2017_sample/000000098018.jpg,5,"The main objects in the image are a stove, a metal container, a jug, a washing machine, a refrigerator, a stove top, a stove, a",0.7074327766895294
+coco,101022,coco,data/quality/coco/val2017_sample/000000101022.jpg,5,A snow-covered road sign with a triangular warning symbol and a rectangular rectangular sign with the number 60.,0.9581612050533295
+coco,105014,coco,data/quality/coco/val2017_sample/000000105014.jpg,5,"A wooden tray with a meal on it, including lettuce, tomato, carrot, and broccoli, placed on a floral-patterned tablecloth.",0.7411642372608185
+coco,107094,coco,data/quality/coco/val2017_sample/000000107094.jpg,5,A man in a winter jacket and a beanie is standing on a snowy slope. He is holding ski poles and is smiling at the camera.,0.7536406815052032
+coco,119641,coco,data/quality/coco/val2017_sample/000000119641.jpg,5,A group of people riding elephants in a river.,0.9311249852180481
+coco,124975,coco,data/quality/coco/val2017_sample/000000124975.jpg,5,A zebra and its calf,0.8321283757686615
+coco,125472,coco,data/quality/coco/val2017_sample/000000125472.jpg,5,A person is performing a skateboard trick in mid-air.,0.8109083771705627
+coco,140840,coco,data/quality/coco/val2017_sample/000000140840.jpg,5,"A large number of colorful kites are displayed in the field, with some hanging from strings and others being flown by people.",0.8261749148368835
+coco,142620,coco,data/quality/coco/val2017_sample/000000142620.jpg,5,A man is sitting on a bench in a park eating and drinking. There is a table with various food items and a cooler.,0.7794611901044846
+coco,162858,coco,data/quality/coco/val2017_sample/000000162858.jpg,5,A green car is stopped at the intersection.,0.7785403728485107
+coco,164883,coco,data/quality/coco/val2017_sample/000000164883.jpg,5,A young man is playing a video game on a Sony TV.,0.7961799949407578
+coco,166918,coco,data/quality/coco/val2017_sample/000000166918.jpg,5,"A long table with many wine glasses, plates, and a water fountain.",0.7152059674263
+coco,167128,coco,data/quality/coco/val2017_sample/000000167128.jpg,5,An elephant and its calf in a grassy field.,0.7925870269536972
+coco,177015,coco,data/quality/coco/val2017_sample/000000177015.jpg,5,"A man with a beard is sitting on a couch, working on a laptop. He is also sitting on a cat.",0.9493786096572876
+coco,180798,coco,data/quality/coco/val2017_sample/000000180798.jpg,5,An old-style silver Nokia smartphone rests on a blue surgical mesh cover.,0.9808062016963959
+coco,186282,coco,data/quality/coco/val2017_sample/000000186282.jpg,5,"A desk computer, keyboard, mouse, and aquarium are in this image.",0.7938235998153687
+coco,199551,coco,data/quality/coco/val2017_sample/000000199551.jpg,5,A child is sleeping on a bed with a floral pattern.,0.7897859066724777
+coco,206135,coco,data/quality/coco/val2017_sample/000000206135.jpg,5,A church with a clock tower. Four cows are standing in front of it.,0.9665169566869736
+coco,208208,coco,data/quality/coco/val2017_sample/000000208208.jpg,5,A mountain range with a view of the wing of an airplane,0.8407609164714813
+coco,210230,coco,data/quality/coco/val2017_sample/000000210230.jpg,5,A woman in a black uniform is serving hot dogs to people at a food stand.,0.895879864692688
+coco,217753,coco,data/quality/coco/val2017_sample/000000217753.jpg,5,A variety of fresh fruits and vegetables are displayed in green plastic bins.,0.8081202954053879
+coco,218997,coco,data/quality/coco/val2017_sample/000000218997.jpg,5,"The main objects in this image include a child, a baseball bat, a baseball, a net, a child in a red shirt, a child in a red",0.7328586280345917
+coco,222863,coco,data/quality/coco/val2017_sample/000000222863.jpg,5,A brown cow with a rope around its neck is standing in a field with green plants.,0.8125601708889008
+coco,224807,coco,data/quality/coco/val2017_sample/000000224807.jpg,5,A round table is covered with a red cloth. There are several people sitting around it.,0.7722421735525131
+coco,233727,coco,data/quality/coco/val2017_sample/000000233727.jpg,5,A city bus is driving on the road.,0.7546099275350571
+coco,235252,coco,data/quality/coco/val2017_sample/000000235252.jpg,5,Three giraffes standing in a dry savannah.,0.9006808698177338
+coco,236599,coco,data/quality/coco/val2017_sample/000000236599.jpg,5,Aerial kites in the sky.,0.7265647500753403
+coco,241326,coco,data/quality/coco/val2017_sample/000000241326.jpg,5,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it.",0.9393481910228729
+coco,246454,coco,data/quality/coco/val2017_sample/000000246454.jpg,5,A young girl is petting two dogs on a sidewalk. She is also carrying a shopping bag.,0.8158476650714874
+coco,248284,coco,data/quality/coco/val2017_sample/000000248284.jpg,5,Two people walking in the snow.,0.798737108707428
+coco,256941,coco,data/quality/coco/val2017_sample/000000256941.jpg,5,A blue umbrella with a floral pattern is hanging from a hook on a bicycle.,0.6619483977556229
+coco,277020,coco,data/quality/coco/val2017_sample/000000277020.jpg,5,A wooden table with a glass and a cup of tea.,0.6247291713953018
+coco,282912,coco,data/quality/coco/val2017_sample/000000282912.jpg,5,A giraffe is standing in a zoo.,0.788942277431488
+coco,284623,coco,data/quality/coco/val2017_sample/000000284623.jpg,5,A black cat is sitting on a granite countertop in a bathroom.,0.7960963994264603
+coco,285788,coco,data/quality/coco/val2017_sample/000000285788.jpg,5,The main objects in this image are three giraffes and a wildebeest.,0.7929745316505432
+coco,290768,coco,data/quality/coco/val2017_sample/000000290768.jpg,5,"A kitchen with a checkered floor, a stove with utensils, a coffee maker, and a window.",0.8304546773433685
+coco,291490,coco,data/quality/coco/val2017_sample/000000291490.jpg,5,A cat is lying on a bed with blue and pink pillows.,0.7925230264663696
+coco,296969,coco,data/quality/coco/val2017_sample/000000296969.jpg,5,A group of giraffes standing in a natural setting.,0.7887622714042664
+coco,302107,coco,data/quality/coco/val2017_sample/000000302107.jpg,5,"A baseball player in a black and yellow uniform is in the middle of hitting a baseball, wearing a helmet, white pants, black cleats, and gloves,",0.7884270697832108
+coco,313783,coco,data/quality/coco/val2017_sample/000000313783.jpg,5,A plate with a grilled pork cutlet and a side of mashed potatoes and carrots.,0.8104072511196136
+coco,323151,coco,data/quality/coco/val2017_sample/000000323151.jpg,5,A pizza with various toppings on a white plate.,0.7159734517335892
+coco,328030,coco,data/quality/coco/val2017_sample/000000328030.jpg,5,"A teddy bear in a red plaid shirt and striped pants is holding a hockey stick, appearing to be in a hockey rink.",0.8296628296375275
+coco,334530,coco,data/quality/coco/val2017_sample/000000334530.jpg,5,A person riding a wave on a surfboard.,0.7291185110807419
+coco,343149,coco,data/quality/coco/val2017_sample/000000343149.jpg,5,A clock is visible on the building. There is also a green trash can and a woman walking.,0.6059353798627853
+coco,349860,coco,data/quality/coco/val2017_sample/000000349860.jpg,5,A man is performing a skateboard trick in the air.,0.7631489634513855
+coco,350122,coco,data/quality/coco/val2017_sample/000000350122.jpg,5,A train is waiting at a station.,0.6956367939710617
+coco,355325,coco,data/quality/coco/val2017_sample/000000355325.jpg,5,A pizza with ham and figs on a wooden board.,0.798945426940918
+coco,355817,coco,data/quality/coco/val2017_sample/000000355817.jpg,5,A bus is parked on the side of the road.,0.75236976146698
+coco,356094,coco,data/quality/coco/val2017_sample/000000356094.jpg,5,A young baseball player in a maroon jersey with the number 16 is in the middle of swinging a baseball bat.,0.8752607554197311
+coco,356125,coco,data/quality/coco/val2017_sample/000000356125.jpg,5,An elephant and a person.,0.7599420100450516
+coco,356169,coco,data/quality/coco/val2017_sample/000000356169.jpg,5,"A street with houses, a fire hydrant, a road, and a few cars.",0.7524283230304718
+coco,359135,coco,data/quality/coco/val2017_sample/000000359135.jpg,5,Two elephants with their trunks touching.,0.7677718997001648
+coco,368038,coco,data/quality/coco/val2017_sample/000000368038.jpg,5,"A train with multiple cars, including red and yellow ones, is on a set of railroad tracks.",0.8023111522197723
+coco,369541,coco,data/quality/coco/val2017_sample/000000369541.jpg,5,A dog in a blue coat is catching a Frisbee in the grass.,0.8929186314344406
+coco,386134,coco,data/quality/coco/val2017_sample/000000386134.jpg,5,A white container holds a portion of white rice and a portion of a meat dish with a reddish sauce.,0.8181365579366684
+coco,399462,coco,data/quality/coco/val2017_sample/000000399462.jpg,5,"A little girl is holding a colorful kite in her hand, running through a grassy field.",0.8668466657400131
+coco,409268,coco,data/quality/coco/val2017_sample/000000409268.jpg,5,A teddy bear is lying on the sand.,0.9638717770576477
+coco,412240,coco,data/quality/coco/val2017_sample/000000412240.jpg,5,"A puppy is lying on its back on a gray floor, with black shoes on a shelf in the background.",0.8556642383337021
+coco,413689,coco,data/quality/coco/val2017_sample/000000413689.jpg,5,Two people are standing at a crosswalk. One person is wearing a blue shirt and the other person is wearing a striped shirt. They are holding umbrellas.,0.8510850369930267
+coco,415238,coco,data/quality/coco/val2017_sample/000000415238.jpg,5,A round table with a green tablecloth and a vase with a bouquet of flowers.,0.7627324759960175
+coco,415741,coco,data/quality/coco/val2017_sample/000000415741.jpg,5,A wooden bed with a blue bedspread and a green blanket. A white air conditioning unit is in the background. A towel is hanging on a wooden door.,0.7332216948270798
+coco,426329,coco,data/quality/coco/val2017_sample/000000426329.jpg,5,A variety of cakes with buttons on top.,0.6990920007228851
+coco,448256,coco,data/quality/coco/val2017_sample/000000448256.jpg,5,Three men are fixing a car.,0.7040046900510788
+coco,450303,coco,data/quality/coco/val2017_sample/000000450303.jpg,5,"A group of people is sitting at tables in a classroom, working on laptops. There is a whiteboard in the background, and a clock on the wall.",0.8042263984680176
+coco,458255,coco,data/quality/coco/val2017_sample/000000458255.jpg,5,A girl is reading a book to a black cat on a bed.,0.9474961459636688
+coco,460160,coco,data/quality/coco/val2017_sample/000000460160.jpg,5,A white swan is perched on a rope on a beach.,0.8517973124980927
+coco,463037,coco,data/quality/coco/val2017_sample/000000463037.jpg,5,"A small, silver, propeller-driven aircraft with a tail fin and a registration number is parked on a grassy area.",0.8411214500665665
+coco,463199,coco,data/quality/coco/val2017_sample/000000463199.jpg,5,Three men in a bus.,0.7098358869552612
+coco,466339,coco,data/quality/coco/val2017_sample/000000466339.jpg,5,A black cat is sitting on the carpet next to a wooden door.,0.619615912437439
+coco,468577,coco,data/quality/coco/val2017_sample/000000468577.jpg,5,A baby lying in a white crib.,0.7825243473052979
+coco,472030,coco,data/quality/coco/val2017_sample/000000472030.jpg,5,"The main objects in this image are a forested area with a dirt path, a bench, and a red backpack.",0.748608261346817
+coco,494427,coco,data/quality/coco/val2017_sample/000000494427.jpg,5,A Dell Inspiron laptop is open on a table.,0.907038226723671
+coco,499109,coco,data/quality/coco/val2017_sample/000000499109.jpg,5,"A sandwich with lettuce, tomato, pickles, and chips.",0.7032580673694611
+coco,536343,coco,data/quality/coco/val2017_sample/000000536343.jpg,5,A bathtub with a shower enclosure.,0.8223436772823334
+coco,539962,coco,data/quality/coco/val2017_sample/000000539962.jpg,5,"The main objects in this image are a swimming pool, a beach volleyball court, a pool table, a beach umbrella, a table tennis table, a pool chair",0.7402019202709198
+coco,545958,coco,data/quality/coco/val2017_sample/000000545958.jpg,5,A blue door with intricate designs and a brown cow.,0.9917490184307098
+coco,549738,coco,data/quality/coco/val2017_sample/000000549738.jpg,5,A kite is flying in the sky.,0.7754881680011749
+coco,551820,coco,data/quality/coco/val2017_sample/000000551820.jpg,5,A man in a light blue shirt and black shorts is hitting a tennis ball with a tennis racket.,0.6594106554985046
+coco,554002,coco,data/quality/coco/val2017_sample/000000554002.jpg,5,A group of people and a dog on a cobblestone street.,0.818377211689949
+coco,555012,coco,data/quality/coco/val2017_sample/000000555012.jpg,5,A bathtub and toilet.,0.7106833904981613
+coco,555050,coco,data/quality/coco/val2017_sample/000000555050.jpg,5,"A silver car is driving on the road, while a cow is standing in front of a store.",0.843261256814003
+coco,556498,coco,data/quality/coco/val2017_sample/000000556498.jpg,5,"A black sign with white lettering reading ""DUKE OF GLOUCESTER"" is mounted on a black pole.",0.7734587788581848
+coco,560279,coco,data/quality/coco/val2017_sample/000000560279.jpg,5,"A toilet with a showerhead, a roll of toilet paper, a tissue box, a toilet paper holder, a roll of paper towels, a toilet brush,",0.6541715562343597
+coco,562581,coco,data/quality/coco/val2017_sample/000000562581.jpg,5,A tennis player is hitting a tennis ball back and forth on a court.,0.8486033976078033
+coco,569700,coco,data/quality/coco/val2017_sample/000000569700.jpg,5,A green glass vase holds a bouquet of pink flowers.,0.7136707752943039
+coco,580410,coco,data/quality/coco/val2017_sample/000000580410.jpg,5,"The main objects in this image include a white couch, a wooden side table, a small wooden table, a wooden chair, a bookshelf, a rug,",0.7507692277431488
