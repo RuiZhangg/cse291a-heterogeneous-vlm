@@ -15,6 +15,7 @@ from phase2.p9_quality_closure import (
     audit_sample_images,
     extract_existing_captions,
     matrix_specs,
+    matrix_specs_for_actions,
     read_plan,
     sample_coco_manifest,
     sha256_file,
@@ -113,6 +114,41 @@ class P9QualityTests(unittest.TestCase):
             self.assertTrue(result["valid"], result["errors"]); self.assertEqual(result["valid_configurations"], 6)
             with (root / "captions.csv").open() as handle:
                 self.assertEqual(len(list(csv.DictReader(handle))), 600)
+
+            control_plan = root / "control-plan.tsv"
+            control_specs = matrix_specs_for_actions(manifest, trace_path, (0, 2, 3, 4), "p9-t64-coco")
+            write_plan(control_plan, control_specs)
+            self.assertEqual([spec.npu_tiles for spec in control_specs], [0, 2, 3, 4])
+            self.assertEqual(control_specs[1].config_id, "002-p9-t64-coco-knpu-2")
+            control_root = root / "control"
+            for spec in control_specs:
+                attempt = control_root / "configs" / spec.config_id / "attempt-001"; attempt.mkdir(parents=True)
+                (attempt / "exit_code.txt").write_text("0\n"); write_trace_csv(trace, attempt / "trace.csv")
+                (attempt / "config.json").write_text(json.dumps({
+                    "completed_requests": 100, "tile_records": 500, "npu_tiles": spec.npu_tiles,
+                    "requests": 100, "max_tokens": 64, "tiles_total": 5, "spatial_tiles": 4,
+                    "thumbnail": True, "frame_count": 100, "target_scv": 0.0, "rate": 1.0,
+                    "routing_policy": "fixed", "execution_mode": "parallel", "errors": [],
+                }))
+                request_rows = []
+                tile_rows = []
+                for request_id, sample in enumerate(sorted(manifest_rows, key=lambda row: row["file_name"])):
+                    tile_plan = make_tile_plan(total_tiles=5, npu_tiles=spec.npu_tiles, request_id=request_id)
+                    request_rows.append({
+                        "request_id": request_id, "frame_id": sample["file_name"], "error": "", "fallback_reason": "",
+                        "trace_hash": trace.trace_hash, "tile_assignment": plan_signature(tile_plan),
+                        "output_tokens": 40, "caption": f"long caption k{spec.npu_tiles} image {request_id}",
+                    })
+                    for tile_index, device in enumerate(tile_plan):
+                        tile_rows.append({"request_id": request_id, "tile_index": tile_index, "planned_device": device, "actual_device": device})
+                write_csv(attempt / "results.csv", request_rows); write_csv(attempt / "tiles.csv", tile_rows)
+            control_result = validate_matrix(
+                control_root, control_plan, root / "control-validation.json", root / "control-captions.csv",
+                expected_actions=(0, 2, 3, 4), max_tokens=64,
+            )
+            self.assertTrue(control_result["valid"], control_result["errors"])
+            with (root / "control-captions.csv").open() as handle:
+                self.assertEqual(len(list(csv.DictReader(handle))), 400)
 
 
 if __name__ == "__main__":
