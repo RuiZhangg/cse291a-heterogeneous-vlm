@@ -1,0 +1,22 @@
+{
+  "surface_rows": 54,
+  "summary_cells": 18,
+  "targets": [
+    0.0,
+    1.0,
+    4.0
+  ],
+  "actions": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seed_unit": [
+    101,
+    202,
+    303
+  ]
+}
