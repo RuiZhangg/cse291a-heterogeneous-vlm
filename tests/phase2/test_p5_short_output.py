@@ -5,7 +5,9 @@ from pathlib import Path
 
 from phase2.analyze_p2_offload import MECHANISM, PRIMARY
 from phase2.analyze_p5_short_output import optima, paired_effects
-from phase2.p5_short_output_matrix import REDUCED_ACTIONS, TARGET_SCVS, matrix_specs, write_plan
+from phase2.p5_short_output_matrix import (
+    COMPLETION_ACTIONS, REDUCED_ACTIONS, TARGET_SCVS, matrix_specs, write_plan,
+)
 from phase2.p2_offload_matrix import read_plan
 
 
@@ -38,6 +40,18 @@ class P5ShortOutputTests(unittest.TestCase):
         for k in REDUCED_ACTIONS:
             counts = Counter(spec.position for spec in specs if spec.npu_tiles == k)
             self.assertEqual(set(counts), set(range(4)))
+            self.assertLessEqual(max(counts.values()) - min(counts.values()), 1)
+
+    def test_completion_matrix_adds_both_omitted_actions_uniformly(self):
+        specs = matrix_specs(actions=COMPLETION_ACTIONS)
+        self.assertEqual(len(specs), 18)
+        for block in range(9):
+            group = [spec for spec in specs if spec.block == block]
+            self.assertEqual({spec.npu_tiles for spec in group}, set(COMPLETION_ACTIONS))
+            self.assertEqual(len({spec.trace_hash for spec in group}), 1)
+        for k in COMPLETION_ACTIONS:
+            counts = Counter(spec.position for spec in specs if spec.npu_tiles == k)
+            self.assertEqual(set(counts), {0, 1})
             self.assertLessEqual(max(counts.values()) - min(counts.values()), 1)
 
     def test_paired_analysis_finds_downward_optimum(self):

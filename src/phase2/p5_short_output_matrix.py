@@ -33,14 +33,17 @@ PLAN_FIELDS = (
 TARGET_SCVS = (0.0, 1.0, 4.0)
 FULL_ACTIONS = (0, 1, 2, 3, 4, 5)
 REDUCED_ACTIONS = (0, 2, 4, 5)
+COMPLETION_ACTIONS = (1, 3)
 
 
 def matrix_specs(
     trace_root: str | Path = TRACE_ROOT,
     actions: tuple[int, ...] = FULL_ACTIONS,
 ) -> list[OffloadSpec]:
-    if actions not in (FULL_ACTIONS, REDUCED_ACTIONS):
-        raise ValueError(f"actions must be {FULL_ACTIONS} or {REDUCED_ACTIONS}")
+    if actions not in (FULL_ACTIONS, REDUCED_ACTIONS, COMPLETION_ACTIONS):
+        raise ValueError(
+            f"actions must be {FULL_ACTIONS}, {REDUCED_ACTIONS}, or {COMPLETION_ACTIONS}"
+        )
     root = Path(trace_root)
     manifest = json.loads((root / "manifest.json").read_text())
     records = {
@@ -125,7 +128,7 @@ def validate_matrix(root: str | Path, plan_path: str | Path) -> dict[str, Any]:
     specs = read_plan(plan_path)
     errors: list[str] = []
     actions = tuple(sorted({spec.npu_tiles for spec in specs}))
-    if actions not in (FULL_ACTIONS, REDUCED_ACTIONS):
+    if actions not in (FULL_ACTIONS, REDUCED_ACTIONS, COMPLETION_ACTIONS):
         errors.append(f"unsupported action set: {actions}")
     expected = 9 * len(actions)
     if len(specs) != expected or len({spec.config_id for spec in specs}) != expected:
@@ -171,8 +174,9 @@ def validate_matrix(root: str | Path, plan_path: str | Path) -> dict[str, Any]:
             with (attempt / "results.csv").open(newline="") as handle:
                 rows_by_k[spec.npu_tiles] = list(csv.DictReader(handle))
             summary_by_k[spec.npu_tiles] = result["summary"]
-        reference_frames = [row["frame_id"] for row in rows_by_k[0]]
-        reference_arrivals = [row["planned_arrival_s"] for row in rows_by_k[0]]
+        reference_k = actions[0]
+        reference_frames = [row["frame_id"] for row in rows_by_k[reference_k]]
+        reference_arrivals = [row["planned_arrival_s"] for row in rows_by_k[reference_k]]
         for k in actions:
             if [row["frame_id"] for row in rows_by_k[k]] != reference_frames:
                 errors.append(f"block {block}: frame order differs at k={k}")
@@ -192,8 +196,10 @@ def validate_matrix(root: str | Path, plan_path: str | Path) -> dict[str, Any]:
             ):
                 value = summary_by_k[k][metric]
                 row[metric] = value
-                row[f"minus_k0_{metric}"] = value - summary_by_k[0][metric]
-                row[f"minus_k5_{metric}"] = value - summary_by_k[5][metric]
+                if 0 in summary_by_k:
+                    row[f"minus_k0_{metric}"] = value - summary_by_k[0][metric]
+                if 5 in summary_by_k:
+                    row[f"minus_k5_{metric}"] = value - summary_by_k[5][metric]
             comparisons.append(row)
     return {
         "valid": not errors and len(summaries) == expected and complete_blocks == 9,

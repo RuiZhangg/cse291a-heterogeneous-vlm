@@ -118,12 +118,14 @@ def optimum_summary(rows: list[dict[str, object]]) -> list[dict[str, object]]:
     return output
 
 
-def semantic_checks(run_root: Path, p5: list[dict[str, object]]) -> list[dict[str, object]]:
+def semantic_checks(p5: list[dict[str, object]]) -> list[dict[str, object]]:
     output: list[dict[str, object]] = []
     for target in TARGETS:
         for seed in (101, 202, 303):
             group = {
-                int(row["npu_tiles"]): read_csv(run_root / str(row["attempt_path"]) / "results.csv")
+                int(row["npu_tiles"]): read_csv(
+                    Path(str(row["source_root"])) / str(row["attempt_path"]) / "results.csv"
+                )
                 for row in p5 if row["target_scv"] == target and row["seed"] == seed
             }
             for k in sorted(group):
@@ -191,14 +193,40 @@ def plot_optimum_shift(rows: list[dict[str, object]], output: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("run_root", type=Path)
+    parser.add_argument("--completion-root", type=Path)
     parser.add_argument("--p2-runs", type=Path, required=True)
     parser.add_argument("--table-dir", type=Path, required=True)
     parser.add_argument("--figure-dir", type=Path, required=True)
+    parser.add_argument("--figure-prefix", default="p5")
     args = parser.parse_args()
     validation = json.loads((args.run_root / "matrix_validation.json").read_text())
     if not validation.get("valid") or validation.get("errors") or validation.get("valid_blocks") != 9 or validation.get("valid_configurations") not in (36, 54):
         raise SystemExit(f"unexpected P5 validation state: {validation}")
     p5 = run_rows(read_csv(args.run_root / "summary.csv"))
+    for row in p5:
+        row["source_root"] = str(args.run_root)
+    if args.completion_root is not None:
+        completion_validation = json.loads(
+            (args.completion_root / "matrix_validation.json").read_text()
+        )
+        expected_completion = {
+            "actions": [1, 3], "errors": [], "valid": True,
+            "valid_blocks": 9, "valid_configurations": 18,
+        }
+        if completion_validation != expected_completion:
+            raise SystemExit(
+                f"unexpected P5 completion validation state: {completion_validation}"
+            )
+        completion = run_rows(read_csv(args.completion_root / "summary.csv"))
+        for row in completion:
+            row["source_root"] = str(args.completion_root)
+        p5.extend(completion)
+        keys = {
+            (float(row["target_scv"]), int(row["seed"]), int(row["npu_tiles"]))
+            for row in p5
+        }
+        if len(p5) != 54 or len(keys) != 54:
+            raise SystemExit("combined P5 surface is not 54 unique trace/action rows")
     p2 = select_p2(read_csv(args.p2_runs))
     effects = paired_effects(p5, p2)
     best = optima(p5, p2)
@@ -206,9 +234,9 @@ def main() -> None:
     write_csv(args.table_dir / "paired_demand_effects.csv", effects)
     write_csv(args.table_dir / "optimum_shift_by_trace.csv", best)
     write_csv(args.table_dir / "optimum_shift_summary.csv", optimum_summary(best))
-    write_csv(args.table_dir / "semantic_checks.csv", semantic_checks(args.run_root, p5))
-    plot_surfaces(p5, p2, args.figure_dir / "p5_demand_response")
-    plot_optimum_shift(best, args.figure_dir / "p5_optimum_shift")
+    write_csv(args.table_dir / "semantic_checks.csv", semantic_checks(p5))
+    plot_surfaces(p5, p2, args.figure_dir / f"{args.figure_prefix}_demand_response")
+    plot_optimum_shift(best, args.figure_dir / f"{args.figure_prefix}_optimum_shift")
     print(json.dumps({"p5_runs": len(p5), "paired_runs": len(effects), "traces": len(best)}, sort_keys=True))
 
 

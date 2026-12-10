@@ -27,7 +27,12 @@ TRACE="$ROOT/trace.csv"
 env PYTHONPATH=src python -m phase2.p6_trace_set prefix \
     --trace "$SOURCE" --requests 12 --out "$TRACE"
 
-for k in 0 1 2 3 4 5; do
+P5_SMOKE_ACTIONS="${P5_SMOKE_ACTIONS:-0 1 2 3 4 5}"
+if [[ "$P5_SMOKE_ACTIONS" != "0 1 2 3 4 5" && "$P5_SMOKE_ACTIONS" != "1 3" ]]; then
+    echo "P5_SMOKE_ACTIONS must be '0 1 2 3 4 5' or '1 3'" >&2
+    exit 2
+fi
+for k in $P5_SMOKE_ACTIONS; do
     RUN="$ROOT/k-$k"
     mkdir -p "$RUN"
     process_status=0

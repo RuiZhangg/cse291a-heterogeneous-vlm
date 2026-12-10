@@ -21,6 +21,21 @@ if [[ -n "$(git status --porcelain --untracked-files=no)" ]]; then
     exit 2
 fi
 
+P5_ACTIONS="${P5_ACTIONS:-0,1,2,3,4,5}"
+if [[ "$P5_ACTIONS" != "0,1,2,3,4,5" && "$P5_ACTIONS" != "0,2,4,5" && "$P5_ACTIONS" != "1,3" ]]; then
+    echo "P5_ACTIONS must be 0,1,2,3,4,5, 0,2,4,5, or 1,3" >&2
+    exit 2
+fi
+if [[ "$P5_ACTIONS" == "1,3" ]]; then
+    DEFAULT_TAG="p5-short-output-completion"
+    DEFAULT_LATEST="runs/phase2_p5_completion_latest.txt"
+else
+    DEFAULT_TAG="p5-short-output"
+    DEFAULT_LATEST="runs/phase2_p5_latest.txt"
+fi
+P5_RUN_TAG="${P5_RUN_TAG:-$DEFAULT_TAG}"
+P5_LATEST_FILE="${P5_LATEST_FILE:-$DEFAULT_LATEST}"
+
 if [[ -n "${P5_RUN_ROOT:-}" ]]; then
     ROOT="$P5_RUN_ROOT"
     if [[ "$ROOT" != /data/project-03/runs/phase2/* ]]; then
@@ -28,17 +43,12 @@ if [[ -n "${P5_RUN_ROOT:-}" ]]; then
         exit 2
     fi
 else
-    ROOT="$PROJECT_ROOT/runs/phase2/$(date +%Y%m%d-%H%M%S)-p5-short-output"
+    ROOT="$PROJECT_ROOT/runs/phase2/$(date +%Y%m%d-%H%M%S)-$P5_RUN_TAG"
 fi
 mkdir -p "$ROOT/source_snapshot" "$ROOT/configs" "$ROOT/resume_checks"
-echo "$ROOT" > runs/phase2_p5_latest.txt
+echo "$ROOT" > "$P5_LATEST_FILE"
 
 PLAN="$ROOT/matrix_plan.tsv"
-P5_ACTIONS="${P5_ACTIONS:-0,1,2,3,4,5}"
-if [[ "$P5_ACTIONS" != "0,1,2,3,4,5" && "$P5_ACTIONS" != "0,2,4,5" ]]; then
-    echo "P5_ACTIONS must be 0,1,2,3,4,5 or 0,2,4,5" >&2
-    exit 2
-fi
 if [[ ! -f "$PLAN" ]]; then
     env PYTHONPATH=src python -m phase2.p5_short_output_matrix plan \
         --trace-root "$PROJECT_ROOT/configs/phase2/p1_traces" \
