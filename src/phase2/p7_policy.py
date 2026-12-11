@@ -10,7 +10,7 @@ from typing import Any, Mapping, Sequence
 
 
 ACTIONS = (0, 2, 4, 5)
-POLICY_NAMES = ("fixed", "arrival", "queue")
+POLICY_NAMES = ("fixed", "arrival", "queue", "rate", "guard")
 
 
 @dataclass(frozen=True)
@@ -33,6 +33,7 @@ class RoutingDecision:
     arrival_bin_10s: str
     arrival_lookup_k: int
     candidate_scores_s: tuple[tuple[int, float], ...]
+    guard_reason: str = ""
 
     @property
     def score_signature(self) -> str:
@@ -48,8 +49,9 @@ def config_hash(config: Mapping[str, Any]) -> str:
 
 def load_policy_config(path: str | Path) -> dict[str, Any]:
     config = json.loads(Path(path).read_text())
-    if config.get("format_version") != "phase2-p7-policy-v1":
-        raise ValueError("unsupported P7 policy config format")
+    version = config.get("format_version")
+    if version not in ("phase2-p7-policy-v1", "phase2-p11-policy-v1"):
+        raise ValueError("unsupported policy config format")
     if tuple(config.get("actions", ())) != ACTIONS:
         raise ValueError(f"policy actions must be {ACTIONS}")
     required = (
@@ -58,6 +60,8 @@ def load_policy_config(path: str | Path) -> dict[str, Any]:
         "switch_penalty_s",
     )
     missing = [key for key in required if key not in config]
+    if version == "phase2-p11-policy-v1":
+        missing.extend(key for key in ("rate_lookup", "guard_thresholds") if key not in config)
     if missing:
         raise ValueError(f"policy config missing {missing}")
     recorded_hash = config.get("policy_config_hash")
@@ -93,6 +97,47 @@ def arrival_lookup(config: Mapping[str, Any], count_2s: int, count_10s: int) -> 
     if selected not in ACTIONS:
         raise ValueError(f"arrival lookup selected invalid k={selected}")
     return selected, bin_2s, bin_10s
+
+
+def rate_lookup(config: Mapping[str, Any], count_2s: int, count_10s: int) -> tuple[int, str, str]:
+    bin_2s = count_bin(count_2s, window_s=2)
+    bin_10s = count_bin(count_10s, window_s=10)
+    key = f"{bin_2s}|{bin_10s}"
+    try:
+        selected = int(config["rate_lookup"][key])
+    except KeyError as error:
+        raise ValueError(f"rate lookup missing cell {key}") from error
+    if selected not in (2, 4, 5):
+        raise ValueError(f"rate lookup selected invalid k={selected}")
+    return selected, bin_2s, bin_10s
+
+
+def guarded_action(config: Mapping[str, Any], observation: RoutingObservation, base_k: int) -> tuple[int, str]:
+    thresholds = config["guard_thresholds"]
+    decoder_any = int(thresholds["decoder_any"])
+    gpu_request_tiles = int(thresholds["gpu_request_tiles"])
+    decoder_high = int(thresholds["decoder_high"])
+    decoder_hold = int(thresholds["decoder_hold"])
+    npu_ceiling = int(thresholds["npu_ceiling_tiles"])
+    if observation.previous_k == 5 and (
+        observation.decoder_requests_outstanding >= decoder_hold
+        and observation.npu_tiles_outstanding <= npu_ceiling
+    ):
+        return 5, "hold-k5-hysteresis"
+    if base_k == 2 and (
+        observation.decoder_requests_outstanding >= decoder_any
+        or observation.gpu_tiles_outstanding >= gpu_request_tiles
+    ):
+        return 4, "protect-gpu-from-k2"
+    if base_k == 4 and (
+        observation.decoder_requests_outstanding >= decoder_high
+        and observation.gpu_tiles_outstanding >= gpu_request_tiles
+        and observation.npu_tiles_outstanding <= npu_ceiling
+    ):
+        return 5, "high-decoder-gpu-pressure"
+    if observation.previous_k == 5 and base_k == 2:
+        return 4, "bounded-k5-stepdown"
+    return base_k, "rate-base"
 
 
 def queue_scores(config: Mapping[str, Any], observation: RoutingObservation, arrival_k: int) -> tuple[tuple[int, float], ...]:
@@ -132,15 +177,23 @@ def choose_routing(policy: str, config: Mapping[str, Any], observation: RoutingO
     count_2s = previous_arrival_count(observation.previous_arrivals_s, observation.planned_arrival_s, 2.0)
     count_10s = previous_arrival_count(observation.previous_arrivals_s, observation.planned_arrival_s, 10.0)
     lookup_k, bin_2s, bin_10s = arrival_lookup(config, count_2s, count_10s)
+    guard_reason = ""
     if policy == "fixed":
         selected = fixed_k
         scores: tuple[tuple[int, float], ...] = ()
     elif policy == "arrival":
         selected = lookup_k
         scores = ()
-    else:
+    elif policy == "queue":
         scores = queue_scores(config, observation, lookup_k)
         selected = min(scores, key=lambda item: (item[1], ACTIONS.index(item[0])))[0]
+    else:
+        lookup_k, bin_2s, bin_10s = rate_lookup(config, count_2s, count_10s)
+        scores = ()
+        if policy == "rate":
+            selected = lookup_k
+        else:
+            selected, guard_reason = guarded_action(config, observation, lookup_k)
     return RoutingDecision(
         selected_k=selected,
         previous_arrivals_2s=count_2s,
@@ -149,4 +202,5 @@ def choose_routing(policy: str, config: Mapping[str, Any], observation: RoutingO
         arrival_bin_10s=bin_10s,
         arrival_lookup_k=lookup_k,
         candidate_scores_s=scores,
+        guard_reason=guard_reason,
     )

@@ -595,6 +595,9 @@ def main() -> None:
                     "policy_candidate_scores_s": (
                         state.decision.score_signature if state.decision else ""
                     ),
+                    "policy_guard_reason": (
+                        state.decision.guard_reason if state.decision else ""
+                    ),
                     "routing_overhead_ms": (
                         state.routing_end_s - state.routing_start_s
                     ) * 1000,
@@ -860,7 +863,8 @@ def main() -> None:
         "policy_gpu_tiles_outstanding", "policy_npu_tiles_outstanding",
         "policy_decoder_requests_outstanding", "previous_arrivals_2s",
         "previous_arrivals_10s", "arrival_bin_2s", "arrival_bin_10s",
-        "arrival_lookup_k", "policy_candidate_scores_s", "routing_overhead_ms",
+        "arrival_lookup_k", "policy_candidate_scores_s", "policy_guard_reason",
+        "routing_overhead_ms",
         "vision_start_s", "vision_end_s", "join_ready_s", "vision_wait_ms", "vision_total_ms",
         "vision_makespan_ms", "join_wait_ms", "gpu_tile_wait_sum_ms",
         "gpu_tile_wait_max_ms", "gpu_tile_service_sum_ms",

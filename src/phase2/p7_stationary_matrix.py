@@ -143,6 +143,8 @@ def validate_single(run_dir: str | Path, spec: P7Spec, policy_path: str | Path =
                 errors.append(f"request {request_id} lookup mismatch")
             if row["policy_candidate_scores_s"] != decision.score_signature:
                 errors.append(f"request {request_id} score signature mismatch")
+            if spec.routing_policy in ("rate", "guard") and row.get("policy_guard_reason", "") != decision.guard_reason:
+                errors.append(f"request {request_id} guard reason mismatch")
             if float(row["policy_overhead_ms"]) < 0: errors.append(f"request {request_id} negative policy overhead")
             expected_plan = make_tile_plan(total_tiles=5, npu_tiles=selected, request_id=request_id)
             if row["tile_assignment"] != plan_signature(expected_plan) or int(row["tiles_npu"]) != selected:
