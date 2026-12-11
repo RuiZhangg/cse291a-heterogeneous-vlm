@@ -1,0 +1,67 @@
+{
+  "errors": [],
+  "summaries": [
+    {
+      "captions_unique": 100,
+      "config_id": "001-p9-coco-knpu-0",
+      "npu_tiles": 0,
+      "requests": 100,
+      "tiles": 500,
+      "tokens_max": 32,
+      "tokens_min": 2,
+      "trace_hash": "a678fd2de3aeb9524c9a3fe5148b4d5b20545fc4f0ee3069568a7e3444dcdc3f"
+    },
+    {
+      "captions_unique": 100,
+      "config_id": "002-p9-coco-knpu-5",
+      "npu_tiles": 5,
+      "requests": 100,
+      "tiles": 500,
+      "tokens_max": 32,
+      "tokens_min": 5,
+      "trace_hash": "a678fd2de3aeb9524c9a3fe5148b4d5b20545fc4f0ee3069568a7e3444dcdc3f"
+    },
+    {
+      "captions_unique": 100,
+      "config_id": "003-p9-coco-knpu-2",
+      "npu_tiles": 2,
+      "requests": 100,
+      "tiles": 500,
+      "tokens_max": 32,
+      "tokens_min": 2,
+      "trace_hash": "a678fd2de3aeb9524c9a3fe5148b4d5b20545fc4f0ee3069568a7e3444dcdc3f"
+    },
+    {
+      "captions_unique": 100,
+      "config_id": "004-p9-coco-knpu-4",
+      "npu_tiles": 4,
+      "requests": 100,
+      "tiles": 500,
+      "tokens_max": 32,
+      "tokens_min": 2,
+      "trace_hash": "a678fd2de3aeb9524c9a3fe5148b4d5b20545fc4f0ee3069568a7e3444dcdc3f"
+    },
+    {
+      "captions_unique": 99,
+      "config_id": "005-p9-coco-knpu-1",
+      "npu_tiles": 1,
+      "requests": 100,
+      "tiles": 500,
+      "tokens_max": 32,
+      "tokens_min": 3,
+      "trace_hash": "a678fd2de3aeb9524c9a3fe5148b4d5b20545fc4f0ee3069568a7e3444dcdc3f"
+    },
+    {
+      "captions_unique": 100,
+      "config_id": "006-p9-coco-knpu-3",
+      "npu_tiles": 3,
+      "requests": 100,
+      "tiles": 500,
+      "tokens_max": 32,
+      "tokens_min": 2,
+      "trace_hash": "a678fd2de3aeb9524c9a3fe5148b4d5b20545fc4f0ee3069568a7e3444dcdc3f"
+    }
+  ],
+  "valid": true,
+  "valid_configurations": 6
+}

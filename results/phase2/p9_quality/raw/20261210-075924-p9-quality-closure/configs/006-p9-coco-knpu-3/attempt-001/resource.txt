@@ -1,0 +1,23 @@
+	Command being timed: "env PYTHONPATH=src python -u -m phase2.pipeline_spectrum --spatial-tiles 4 --thumbnail --npu-tiles 3 --rate 1.0 --target-scv 0 --requests 100 --seed 2919001 --warmups 2 --max-tokens 32 --frames-dir /data/project-03/data/quality/coco/val2017_sample --trace-in /data/project-03/configs/phase2/p9_quality/periodic_100.csv --trace-out /data/project-03/runs/phase2/20261210-075924-p9-quality-closure/configs/006-p9-coco-knpu-3/attempt-001/trace.csv --trace-diagnostics-out /data/project-03/runs/phase2/20261210-075924-p9-quality-closure/configs/006-p9-coco-knpu-3/attempt-001/trace_diagnostics.json --config-out /data/project-03/runs/phase2/20261210-075924-p9-quality-closure/configs/006-p9-coco-knpu-3/attempt-001/config.json --out /data/project-03/runs/phase2/20261210-075924-p9-quality-closure/configs/006-p9-coco-knpu-3/attempt-001/results.csv --tiles-out /data/project-03/runs/phase2/20261210-075924-p9-quality-closure/configs/006-p9-coco-knpu-3/attempt-001/tiles.csv"
+	User time (seconds): 51.14
+	System time (seconds): 16.46
+	Percent of CPU this job got: 62%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:49.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3483396
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 167
+	Minor (reclaiming a frame) page faults: 757098
+	Voluntary context switches: 43330
+	Involuntary context switches: 4491
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 384
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

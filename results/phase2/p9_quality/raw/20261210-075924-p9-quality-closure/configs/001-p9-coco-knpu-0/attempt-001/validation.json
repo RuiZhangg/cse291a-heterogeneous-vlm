@@ -1,0 +1,14 @@
+{
+  "errors": [],
+  "summary": {
+    "captions_unique": 100,
+    "config_id": "001-p9-coco-knpu-0",
+    "npu_tiles": 0,
+    "requests": 100,
+    "tiles": 500,
+    "tokens_max": 32,
+    "tokens_min": 2,
+    "trace_hash": "a678fd2de3aeb9524c9a3fe5148b4d5b20545fc4f0ee3069568a7e3444dcdc3f"
+  },
+  "valid": true
+}

@@ -1,0 +1,10 @@
+Loaded frames: 100 tiles per frame: 5
+Trace: a678fd2de3aeb9524c9a3fe5148b4d5b20545fc4f0ee3069568a7e3444dcdc3f target_scv 0.0 realized_scv 0.0 duration_s 99.0
+vision_embeddings_model GPU compile_s 1.26 execution_devices ['GPU.0']
+vision_embeddings_model NPU compile_s 0.11 execution_devices NPU
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.055 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 100 of 100
+Tile records: 500 expected 500
+e2e_ms p50 875.53 p95 989.73
