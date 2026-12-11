@@ -1,0 +1,25 @@
+selection_stratum,left_k,right_k,left_only_best,right_only_best,both_in_best_set,neither_in_best_set
+all,0,2,5,13,5,7
+random,0,2,2,2,4,2
+largest CIDEr decrease,0,2,1,6,0,3
+CIDEr-CLIP disagreement,0,2,2,5,1,2
+all,0,3,5,7,5,13
+random,0,3,3,2,3,2
+largest CIDEr decrease,0,3,1,3,0,6
+CIDEr-CLIP disagreement,0,3,1,2,2,5
+all,0,4,9,6,1,14
+random,0,4,5,2,1,2
+largest CIDEr decrease,0,4,1,1,0,8
+CIDEr-CLIP disagreement,0,4,3,3,0,4
+all,2,3,11,5,7,7
+random,2,3,2,1,4,3
+largest CIDEr decrease,2,3,5,2,1,2
+CIDEr-CLIP disagreement,2,3,4,2,2,2
+all,2,4,16,5,2,7
+random,2,4,5,2,1,2
+largest CIDEr decrease,2,4,6,1,0,3
+CIDEr-CLIP disagreement,2,4,5,2,1,2
+all,3,4,8,3,4,15
+random,3,4,3,1,2,4
+largest CIDEr decrease,3,4,2,0,1,7
+CIDEr-CLIP disagreement,3,4,3,2,1,4

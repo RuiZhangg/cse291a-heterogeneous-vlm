@@ -1,0 +1,47 @@
+{
+  "workbook_sha256": "bd6015e0ba79dbbb067ba45049718b3d1c90286787ea4ad680ace1d57cf8f892",
+  "blinding_key_sha256": "6c7cd7a7b6d394e12e3b1074f87f9e6be34e841242ddf56ec90ad9e5d99134e4",
+  "selection_manifest_sha256": "e6ca1945c799a13e3ca632f34586e9703e311cfd78ab4e2ffda6a012838b9408",
+  "caption_rows_complete": 120,
+  "case_rows_complete": 30,
+  "cases_all_four_captions_acceptable": 23,
+  "case_summary_all_acceptable_cells_filled": 0,
+  "case_summary_confidence_cells_filled": 1,
+  "best_choice_confident_cases": 30,
+  "best_choice_confidence_source": "user-confirmed",
+  "annotation_design": "one blinded annotator; 10 random and 20 enriched diagnostic cases",
+  "automatic_metric_alignment": {
+    "CIDEr_all": {
+      "human_best_cases_evaluable": 29,
+      "metric_top_intersects_human_best": 8
+    },
+    "CIDEr_random": {
+      "human_best_cases_evaluable": 10,
+      "metric_top_intersects_human_best": 5
+    },
+    "CIDEr_largest CIDEr decrease": {
+      "human_best_cases_evaluable": 9,
+      "metric_top_intersects_human_best": 1
+    },
+    "CIDEr_CIDEr-CLIP disagreement": {
+      "human_best_cases_evaluable": 10,
+      "metric_top_intersects_human_best": 2
+    },
+    "CLIPScore_all": {
+      "human_best_cases_evaluable": 29,
+      "metric_top_intersects_human_best": 20
+    },
+    "CLIPScore_random": {
+      "human_best_cases_evaluable": 10,
+      "metric_top_intersects_human_best": 9
+    },
+    "CLIPScore_largest CIDEr decrease": {
+      "human_best_cases_evaluable": 9,
+      "metric_top_intersects_human_best": 4
+    },
+    "CLIPScore_CIDEr-CLIP disagreement": {
+      "human_best_cases_evaluable": 10,
+      "metric_top_intersects_human_best": 7
+    }
+  }
+}

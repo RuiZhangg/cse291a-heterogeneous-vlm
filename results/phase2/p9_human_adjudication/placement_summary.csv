@@ -1,0 +1,17 @@
+selection_stratum,npu_tiles,captions,factual_mean,coverage_mean,fluency_mean,accept,borderline,reject,accept_rate,hallucination_minor,hallucination_major,hallucination_unsure,incomplete_yes,best_inclusion,best_fractional_credit,concern_inclusion,concern_fractional_credit
+all,0,30,4.8,4.8,4.8333,27,3,0,0.9,0,0,1,0,10,6.25,2,1.25
+all,2,30,4.5667,4.8667,4.9,26,2,2,0.8667,1,0,1,1,18,12.75,6,3.4167
+all,3,30,4.6667,4.8333,4.8333,24,3,3,0.8,1,1,1,2,12,5.75,6,3.4167
+all,4,30,4.6333,4.8667,4.9333,26,4,0,0.8667,2,0,1,0,7,4.25,3,0.9167
+random,0,10,5.0,4.9,4.8,10,0,0,1.0,0,0,0,0,6,3.4167,0,0
+random,2,10,4.8,5.0,4.8,9,1,0,0.9,0,0,0,0,6,2.9167,2,1.3333
+random,3,10,4.7,4.7,5.0,8,1,1,0.8,0,0,0,0,5,1.9167,2,1.3333
+random,4,10,4.6,5.0,5.0,9,1,0,0.9,1,0,0,0,3,1.75,1,0.3333
+largest CIDEr decrease,0,10,4.6,4.9,5.0,9,1,0,0.9,0,0,1,0,1,1.0,1,0.25
+largest CIDEr decrease,2,10,4.3,4.7,5.0,8,1,1,0.8,0,0,1,0,6,5.5,3,1.5833
+largest CIDEr decrease,3,10,4.5,4.9,4.8,7,2,1,0.7,1,0,1,1,3,2.0,3,1.5833
+largest CIDEr decrease,4,10,4.6,5.0,5.0,8,2,0,0.8,0,0,1,0,1,0.5,2,0.5833
+CIDEr-CLIP disagreement,0,10,4.8,4.6,4.7,8,2,0,0.8,0,0,0,0,3,1.8333,1,1.0
+CIDEr-CLIP disagreement,2,10,4.6,4.9,4.9,9,0,1,0.9,1,0,0,1,6,4.3333,1,0.5
+CIDEr-CLIP disagreement,3,10,4.8,4.9,4.7,9,0,1,0.9,0,1,0,1,4,1.8333,1,0.5
+CIDEr-CLIP disagreement,4,10,4.7,4.6,4.8,9,1,0,0.9,1,0,0,0,3,2.0,0,0

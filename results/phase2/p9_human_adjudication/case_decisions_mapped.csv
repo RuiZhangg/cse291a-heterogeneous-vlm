@@ -1,0 +1,31 @@
+case_id,image_id,selection_stratum,best_blind_labels,best_npu_tiles,best_set_size,most_concerning_blind_labels,most_concerning_npu_tiles,concern_set_size,all_captions_acceptable_derived,acceptability_k0,acceptability_k2,acceptability_k3,acceptability_k4
+H001,399462,largest CIDEr decrease,C,3,1,None,None,0,True,Accept,Accept,Accept,Accept
+H002,415741,CIDEr-CLIP disagreement,B,0,1,"A,D","2,3",2,False,Borderline,Reject,Reject,Borderline
+H003,369541,random,"A,B,C","0,2,3",3,None,None,0,True,Accept,Accept,Accept,Accept
+H004,32817,CIDEr-CLIP disagreement,"A,D","2,3",2,None,None,0,True,Accept,Accept,Accept,Accept
+H005,67534,random,"A,C","0,2",2,None,None,0,True,Accept,Accept,Accept,Accept
+H006,343149,random,"A,B,D","0,2,3",3,None,None,0,True,Accept,Accept,Accept,Accept
+H007,562581,CIDEr-CLIP disagreement,"C,D","0,3",2,None,None,0,True,Accept,Accept,Accept,Accept
+H008,277020,random,B,2,1,C,3,1,False,Accept,Accept,Reject,Accept
+H009,241326,random,"A,D","2,3",2,None,None,0,True,Accept,Accept,Accept,Accept
+H010,409268,random,"A,B,C,D","0,2,3,4",4,None,None,0,True,Accept,Accept,Accept,Accept
+H011,236599,CIDEr-CLIP disagreement,C,2,1,None,None,0,True,Accept,Accept,Accept,Accept
+H012,79565,random,C,0,1,"A,B,D","2,3,4",3,False,Accept,Borderline,Borderline,Borderline
+H013,551820,largest CIDEr decrease,"A,B","3,4",2,C,2,1,True,Accept,Accept,Accept,Accept
+H014,463199,largest CIDEr decrease,"C,D","2,3",2,None,None,0,True,Accept,Accept,Accept,Accept
+H015,556498,CIDEr-CLIP disagreement,A,2,1,None,None,0,True,Accept,Accept,Accept,Accept
+H016,235252,largest CIDEr decrease,B,2,1,None,None,0,True,Accept,Accept,Accept,Accept
+H017,323151,largest CIDEr decrease,A,2,1,None,None,0,True,Accept,Accept,Accept,Accept
+H018,246454,largest CIDEr decrease,D,2,1,None,None,0,True,Accept,Accept,Accept,Accept
+H019,65288,largest CIDEr decrease,None,None,0,"A,B,C,D","0,2,3,4",4,False,Borderline,Reject,Borderline,Borderline
+H020,210230,CIDEr-CLIP disagreement,"B,C,D","0,2,3",3,None,None,0,True,Accept,Accept,Accept,Accept
+H021,93154,random,"B,D","3,4",2,C,2,1,True,Accept,Accept,Accept,Accept
+H022,233727,CIDEr-CLIP disagreement,D,2,1,None,None,0,True,Accept,Accept,Accept,Accept
+H023,50006,CIDEr-CLIP disagreement,"B,D","3,4",2,None,None,0,True,Accept,Accept,Accept,Accept
+H024,549738,CIDEr-CLIP disagreement,"A,B","2,4",2,None,None,0,True,Accept,Accept,Accept,Accept
+H025,545958,CIDEr-CLIP disagreement,B,4,1,A,0,1,False,Borderline,Accept,Accept,Accept
+H026,412240,largest CIDEr decrease,D,0,1,"A,B,C","2,3,4",3,False,Accept,Borderline,Borderline,Borderline
+H027,539962,largest CIDEr decrease,A,2,1,C,3,1,False,Accept,Accept,Reject,Accept
+H028,296969,largest CIDEr decrease,D,2,1,None,None,0,True,Accept,Accept,Accept,Accept
+H029,555012,random,C,4,1,None,None,0,True,Accept,Accept,Accept,Accept
+H030,413689,random,D,0,1,None,None,0,True,Accept,Accept,Accept,Accept

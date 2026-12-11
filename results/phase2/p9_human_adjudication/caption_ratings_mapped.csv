@@ -1,0 +1,121 @@
+case_id,image_id,selection_stratum,blind_label,npu_tiles,caption,factual,coverage,fluency,hallucination,incomplete,acceptability,automatic_cider,automatic_clipscore,best_selected,best_fractional_credit,concern_selected,concern_fractional_credit
+H001,399462,largest CIDEr decrease,A,4,"A little girl is holding a colorful kite in her hand, running through a grassy field.",5,5,5,None,No,Accept,1.5411279537934774,0.8668466657400131,False,0,False,0
+H001,399462,largest CIDEr decrease,B,2,"A little girl is holding a colorful kite in her hand, running through a grassy field.",5,5,5,None,No,Accept,1.5411279537934774,0.8668466657400131,False,0,False,0
+H001,399462,largest CIDEr decrease,C,3,A young girl in a striped shirt and blue jeans is running with a colorful kite in her hand. She is outdoors in a grassy area.,5,5,5,None,No,Accept,0.07225082140167599,0.9251046180725098,True,1.0,False,0
+H001,399462,largest CIDEr decrease,D,0,"A little girl is holding a colorful kite in her hand, running through a grassy field.",5,5,5,None,No,Accept,1.5411279537934774,0.8668466657400131,False,0,False,0
+H002,415741,CIDEr-CLIP disagreement,A,2,A wooden bed with a blue bedspread and a green blanket. A white air conditioner is on the right side. A towel is hanging on a wooden door. A wooden chair is in the corner. A wooden dresser is on the left side. A wooden table is in front of the bed. A wooden cabinet is on,3,5,5,Minor,Yes,Reject,2.2016364233350023e-13,0.7360836863517761,False,0,True,0.5
+H002,415741,CIDEr-CLIP disagreement,B,0,A wooden bed with a blue bedspread and a green blanket.,3,3,5,None,No,Borderline,0.16162814056486677,0.6219343468546867,True,1.0,False,0
+H002,415741,CIDEr-CLIP disagreement,C,4,"A wooden bed with a blue bedspread, a green blanket, and a green towel hanging on a wooden door.",3,3,5,Minor,No,Borderline,0.06027110458266992,0.6778095662593842,False,0,False,0
+H002,415741,CIDEr-CLIP disagreement,D,3,"A wooden bed with a blue bedspread, a wooden chair, a dresser, a dresser mirror, a wooden table, a wooden bench, a wooden crib, a wooden crib bed, a wooden wardrobe, a wooden wardrobe door, a wooden cabinet, a wooden cabinet door, a wooden door, a wooden door frame,",3,5,3,Major,Yes,Reject,7.486996787792203e-10,0.6610488891601562,False,0,True,0.5
+H003,369541,random,A,0,A dog in a blue outfit is catching a Frisbee in the grass.,5,5,5,None,No,Accept,1.479129421085846,0.9097914397716522,True,0.3333333333333333,False,0
+H003,369541,random,B,3,A dog in a blue outfit is catching a Frisbee in the grass.,5,5,5,None,No,Accept,1.479129421085846,0.9097914397716522,True,0.3333333333333333,False,0
+H003,369541,random,C,2,A dog in a blue outfit is catching a Frisbee in the grass.,5,5,5,None,No,Accept,1.479129421085846,0.9097914397716522,True,0.3333333333333333,False,0
+H003,369541,random,D,4,A dog in a blue coat is catching a Frisbee in the grass.,5,5,5,None,No,Accept,1.479129421085846,0.8929186314344406,False,0,False,0
+H004,32817,CIDEr-CLIP disagreement,A,3,A man is cleaning a toilet. There is a toilet paper holder and a trash can.,5,5,5,None,No,Accept,0.3044730450805251,0.7273359596729279,True,0.5,False,0
+H004,32817,CIDEr-CLIP disagreement,B,4,A man is cleaning a toilet.,5,4,5,None,No,Accept,0.5842211809332065,0.6958335638046265,False,0,False,0
+H004,32817,CIDEr-CLIP disagreement,C,0,A man is cleaning a toilet.,5,4,5,None,No,Accept,0.5842211809332065,0.6958335638046265,False,0,False,0
+H004,32817,CIDEr-CLIP disagreement,D,2,A man is cleaning a toilet. There is a toilet paper holder and a trash can.,5,5,5,None,No,Accept,0.3044730450805251,0.7273359596729279,True,0.5,False,0
+H005,67534,random,A,0,A person wearing a blue checkered shirt and a blue tie with a pixelated design.,5,5,5,None,No,Accept,0.8375654050338677,0.7383766770362854,True,0.5,False,0
+H005,67534,random,B,3,A person wearing a blue and white checkered shirt and a blue tie with a pixelated design.,4,5,5,None,No,Accept,0.5901808501015192,0.7171914726495743,False,0,False,0
+H005,67534,random,C,2,A person wearing a blue checkered shirt and a blue tie with a pixelated design.,5,5,5,None,No,Accept,0.8375654050338677,0.7383766770362854,True,0.5,False,0
+H005,67534,random,D,4,A person wearing a blue and white checkered shirt and a blue tie with a pixelated design.,4,5,5,None,No,Accept,0.5901808501015192,0.7171914726495743,False,0,False,0
+H006,343149,random,A,3,A clock is visible on the building.,5,5,5,None,No,Accept,0.5055000237525934,0.6547748297452927,True,0.3333333333333333,False,0
+H006,343149,random,B,0,A clock is visible on the building.,5,5,5,None,No,Accept,0.5055000237525934,0.6547748297452927,True,0.3333333333333333,False,0
+H006,343149,random,C,4,A clock is visible on the building. There is a green trash can and a person walking.,4,5,5,Minor,No,Accept,0.52666666730044,0.6144702062010765,False,0,False,0
+H006,343149,random,D,2,A clock is visible on the building.,5,5,5,None,No,Accept,0.5055000237525934,0.6547748297452927,True,0.3333333333333333,False,0
+H007,562581,CIDEr-CLIP disagreement,A,2,A tennis player is hitting a tennis ball back and forth on a court.,4,5,5,None,No,Accept,1.6998645478658418,0.8486033976078033,False,0,False,0
+H007,562581,CIDEr-CLIP disagreement,B,4,A tennis player is hitting a tennis ball back and forth on a court.,4,5,5,None,No,Accept,1.6998645478658418,0.8486033976078033,False,0,False,0
+H007,562581,CIDEr-CLIP disagreement,C,0,A tennis player is hitting a tennis ball on a court.,5,5,5,None,No,Accept,2.5818241410926794,0.8370289206504822,True,0.5,False,0
+H007,562581,CIDEr-CLIP disagreement,D,3,A tennis player is hitting a tennis ball on a court.,5,5,5,None,No,Accept,2.5818241410926794,0.8370289206504822,True,0.5,False,0
+H008,277020,random,A,4,A woman in a white hat is handing a tray of food to a man in a suit. There is also a wooden table in the background.,5,5,5,None,No,Accept,0.005153257431958824,0.6759639829397202,False,0,False,0
+H008,277020,random,B,2,A person in a suit is talking to a woman wearing a white hat. There is a wooden table with a glass and a cup on it. A man in a suit is sitting at the table. There is a wooden sign on the wall.,5,5,5,None,No,Accept,4.3052212140951605e-08,0.7442010194063187,True,1.0,False,0
+H008,277020,random,C,3,A wooden table with a glass and a cup of tea.,5,2,5,None,No,Reject,0.02364871833352898,0.6247291713953018,False,0,True,1.0
+H008,277020,random,D,0,A woman in a white hat is handing a tray of food to a man in a suit.,5,4,5,None,No,Accept,0.09073192251796997,0.6640394032001495,False,0,False,0
+H009,241326,random,A,3,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it. There is also a black vacuum cleaner in the background.",5,5,5,None,No,Accept,0.02001324694038294,0.8994045108556747,True,0.5,False,0
+H009,241326,random,B,0,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it.",5,5,5,None,No,Accept,0.5997794405504601,0.9393481910228729,False,0,False,0
+H009,241326,random,C,4,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it.",5,5,5,None,No,Accept,0.5997794405504601,0.9393481910228729,False,0,False,0
+H009,241326,random,D,2,"A gray cat is sitting on a plaid couch, and a black dog is lying down on the carpet next to it. There is also a wooden table in the background.",5,5,5,None,No,Accept,0.03311194672057236,0.9120789915323257,True,0.5,False,0
+H010,409268,random,A,4,A teddy bear is lying on the sand.,5,5,5,None,No,Accept,2.0487646051631736,0.9638717770576477,True,0.25,False,0
+H010,409268,random,B,2,A teddy bear is lying on the sand.,5,5,5,None,No,Accept,2.0487646051631736,0.9638717770576477,True,0.25,False,0
+H010,409268,random,C,3,A teddy bear is lying on the sand.,5,5,5,None,No,Accept,2.0487646051631736,0.9638717770576477,True,0.25,False,0
+H010,409268,random,D,0,A teddy bear is lying on the sand.,5,5,5,None,No,Accept,2.0487646051631736,0.9638717770576477,True,0.25,False,0
+H011,236599,CIDEr-CLIP disagreement,A,0,Aerial kites in the sky.,5,5,4,None,No,Accept,0.5290840371932772,0.7265647500753403,False,0,False,0
+H011,236599,CIDEr-CLIP disagreement,B,3,Aerial kites in the sky.,5,5,4,None,No,Accept,0.5290840371932772,0.7265647500753403,False,0,False,0
+H011,236599,CIDEr-CLIP disagreement,C,2,"Aerial kites in the sky, a wooden fence, a body of water, a beach, a few people, and a red structure in the distance.",5,5,4,None,No,Accept,0.041259391845729895,0.7854872941970825,True,1.0,False,0
+H011,236599,CIDEr-CLIP disagreement,D,4,A variety of kites are flying in the sky.,5,5,5,None,No,Accept,0.7556870475179542,0.7548095285892487,False,0,False,0
+H012,79565,random,A,2,A giraffe and a gazelle.,3,5,5,None,No,Borderline,0.1888076290698259,0.76739601790905,False,0,True,0.3333333333333333
+H012,79565,random,B,4,A giraffe and a gazelle.,3,5,5,None,No,Borderline,0.1888076290698259,0.76739601790905,False,0,True,0.3333333333333333
+H012,79565,random,C,0,Two giraffes standing in a field.,5,5,5,None,No,Accept,0.504603176845794,0.8229955285787582,True,1.0,False,0
+H012,79565,random,D,3,A giraffe and a gazelle.,3,5,5,None,No,Borderline,0.1888076290698259,0.76739601790905,False,0,True,0.3333333333333333
+H013,551820,largest CIDEr decrease,A,3,A man in a light blue shirt and black shorts is hitting a tennis ball with a tennis racket.,5,5,5,None,No,Accept,0.1255538689177933,0.6594106554985046,True,0.5,False,0
+H013,551820,largest CIDEr decrease,B,4,A man in a light blue shirt and black shorts is hitting a tennis ball with a tennis racket.,5,5,5,None,No,Accept,0.1255538689177933,0.6594106554985046,True,0.5,False,0
+H013,551820,largest CIDEr decrease,C,2,A group of people are playing badminton in a gym.,3,4,5,None,No,Accept,0.5632704991291984,0.7816390693187714,False,0,True,1.0
+H013,551820,largest CIDEr decrease,D,0,A group of people playing tennis in an indoor gym.,5,4,5,None,No,Accept,1.4751026618653733,0.7017020136117935,False,0,False,0
+H014,463199,largest CIDEr decrease,A,4,A group of people on a bus.,5,5,5,None,No,Accept,1.4388410560527305,0.6723833829164505,False,0,False,0
+H014,463199,largest CIDEr decrease,B,0,Three men in a bus.,4,5,5,None,No,Accept,0.9621474513778505,0.7098358869552612,False,0,False,0
+H014,463199,largest CIDEr decrease,C,3,"The main objects in this image are a man in a blue shirt, a man in a tropical shirt, and a man wearing a cap.",5,5,5,None,No,Accept,0.0001384880697806004,0.8163876086473465,True,0.5,False,0
+H014,463199,largest CIDEr decrease,D,2,"The main objects in this image are a man in a blue shirt, a man in a tropical shirt, and a man wearing a cap.",5,5,5,None,No,Accept,0.0001384880697806004,0.8163876086473465,True,0.5,False,0
+H015,556498,CIDEr-CLIP disagreement,A,2,"A black sign with white lettering reading ""DUKE OF GLOUCESTER"" is mounted on a black pole. A street light with a green frame is also visible.",4,4,5,None,No,Accept,0.04507119872358977,0.8386626094579697,True,1.0,False,0
+H015,556498,CIDEr-CLIP disagreement,B,3,A street sign for Botetourt is visible.,5,4,5,None,No,Accept,0.35091503046034916,0.670134574174881,False,0,False,0
+H015,556498,CIDEr-CLIP disagreement,C,0,A street sign for Botetourt is visible.,5,4,5,None,No,Accept,0.35091503046034916,0.670134574174881,False,0,False,0
+H015,556498,CIDEr-CLIP disagreement,D,4,A street sign for Botetourt is visible.,5,4,5,None,No,Accept,0.35091503046034916,0.670134574174881,False,0,False,0
+H016,235252,largest CIDEr decrease,A,0,Three giraffes standing in a field.,5,5,5,None,No,Accept,0.8638990189676501,0.8456927537918091,False,0,False,0
+H016,235252,largest CIDEr decrease,B,2,"The main objects in this image are three giraffes standing in a dry, grassy area with a few trees in the background.",5,5,5,None,No,Accept,0.08573291490905229,0.963180661201477,True,1.0,False,0
+H016,235252,largest CIDEr decrease,C,4,Three giraffes standing in a dry savannah.,5,5,5,None,No,Accept,0.6253952429565992,0.9006808698177338,False,0,False,0
+H016,235252,largest CIDEr decrease,D,3,Three giraffes in a field.,5,4,5,None,No,Accept,0.4719512550342876,0.8387535810470581,False,0,False,0
+H017,323151,largest CIDEr decrease,A,2,"A pizza with various toppings is on a white plate, with a salad in a white bowl and a glass of beer in the background.",5,5,5,None,No,Accept,0.207472250985878,0.8476795256137848,True,1.0,False,0
+H017,323151,largest CIDEr decrease,B,3,A pizza with meat and mushrooms on a white plate.,5,5,5,None,No,Accept,1.3042069204391902,0.7950364798307419,False,0,False,0
+H017,323151,largest CIDEr decrease,C,0,A pizza with meat and mushrooms on a white plate.,5,5,5,None,No,Accept,1.3042069204391902,0.7950364798307419,False,0,False,0
+H017,323151,largest CIDEr decrease,D,4,A pizza with meat and mushrooms on a white plate.,5,5,5,None,No,Accept,1.3042069204391902,0.7950364798307419,False,0,False,0
+H018,246454,largest CIDEr decrease,A,3,A young girl is petting two dogs on a sidewalk.,5,5,5,None,No,Accept,2.07268630376746,0.8775356411933899,False,0,False,0
+H018,246454,largest CIDEr decrease,B,0,A young girl is petting two dogs on a sidewalk.,5,5,5,None,No,Accept,2.07268630376746,0.8775356411933899,False,0,False,0
+H018,246454,largest CIDEr decrease,C,4,A young girl is petting two dogs on a sidewalk.,5,5,5,None,No,Accept,2.07268630376746,0.8775356411933899,False,0,False,0
+H018,246454,largest CIDEr decrease,D,2,A young girl is petting two dogs on a sidewalk. She is also carrying a shopping bag.,5,5,5,None,No,Accept,0.9087512596071814,0.8158476650714874,True,1.0,False,0
+H019,65288,largest CIDEr decrease,A,0,A scooter and a bird are perched on the back of a yellow chair.,3,5,5,Unsure,No,Borderline,1.6535933150812965,0.6496785581111908,False,0,True,0.25
+H019,65288,largest CIDEr decrease,B,4,A scooter and a bird are perched on the back of a yellow chair.,3,5,5,Unsure,No,Borderline,1.6535933150812965,0.6496785581111908,False,0,True,0.25
+H019,65288,largest CIDEr decrease,C,2,A scooter and a bird,3,3,5,Unsure,No,Reject,0.32149631028779296,0.536576509475708,False,0,True,0.25
+H019,65288,largest CIDEr decrease,D,3,A scooter and a bird are perched on the back of a yellow chair.,3,5,5,Unsure,No,Borderline,1.6535933150812965,0.6496785581111908,False,0,True,0.25
+H020,210230,CIDEr-CLIP disagreement,A,4,A woman wearing a hat is serving hot dogs at a food stand.,5,5,5,None,No,Accept,0.7252076896775868,0.8133237063884735,False,0,False,0
+H020,210230,CIDEr-CLIP disagreement,B,2,A woman in a black uniform is serving hot dogs to people at a food stand.,5,5,5,None,No,Accept,0.46639464298238054,0.895879864692688,True,0.3333333333333333,False,0
+H020,210230,CIDEr-CLIP disagreement,C,3,A woman in a black uniform is serving hot dogs to people at a food stand.,5,5,5,None,No,Accept,0.46639464298238054,0.895879864692688,True,0.3333333333333333,False,0
+H020,210230,CIDEr-CLIP disagreement,D,0,A woman in a black uniform is serving hot dogs at a food stand.,5,5,5,None,No,Accept,0.6561402120446072,0.880868136882782,True,0.3333333333333333,False,0
+H021,93154,random,A,0,"A street with a sidewalk, a sidewalk with a yellow pedestrian crosswalk, a parking lot, a red building with a sign, a road with a traffic light, and cars parked along the side of the road.",5,5,3,None,No,Accept,0.002456949875940439,0.7226938009262085,False,0,False,0
+H021,93154,random,B,4,"An image of a street scene with a wet sidewalk, a row of cars parked along the curb, a red building with a sign for ""Hamburgers,"" a ""Drive-In Restaurant"" sign, a ""Deluxe"" sign, a traffic light, and a yellow pedestrian crossing sign.",5,5,5,None,No,Accept,1.3943041095799078e-05,0.7415580749511719,True,0.5,False,0
+H021,93154,random,C,2,"The main objects in this image include a street, a parking area, a road, a traffic sign, a building, a sidewalk, a yellow pedestrian crosswalk, a row of cars, a red building with a sign, a traffic light, and a row of trees.",5,5,3,None,No,Accept,1.3035001994204882e-05,0.7296441495418549,False,0,True,1.0
+H021,93154,random,D,3,"An image shows a street scene with a wet sidewalk, a row of cars parked along the curb, a red building with a sign for ""Hamburgers,"" a ""Drive-In Restaurant"" sign, a ""Deluxe"" sign, a traffic light, and a yellow pedestrian crossing sign.",5,5,5,None,No,Accept,1.362257823766083e-05,0.7417519390583038,True,0.5,False,0
+H022,233727,CIDEr-CLIP disagreement,A,3,A city bus is driving on the road.,5,5,5,None,No,Accept,0.7962636078514069,0.7546099275350571,False,0,False,0
+H022,233727,CIDEr-CLIP disagreement,B,0,A city bus is driving on the road.,5,5,5,None,No,Accept,0.7962636078514069,0.7546099275350571,False,0,False,0
+H022,233727,CIDEr-CLIP disagreement,C,4,A city bus is driving on the road.,5,5,5,None,No,Accept,0.7962636078514069,0.7546099275350571,False,0,False,0
+H022,233727,CIDEr-CLIP disagreement,D,2,A white public bus with green and blue colors is driving on a city street with buildings in the background.,5,5,5,None,No,Accept,0.157768180273128,0.7893361151218414,True,1.0,False,0
+H023,50006,CIDEr-CLIP disagreement,A,2,A harbor with boats and a pier.,5,5,5,None,No,Accept,0.6018215180734077,0.7536816596984863,False,0,False,0
+H023,50006,CIDEr-CLIP disagreement,B,3,"The main objects in this image are a body of water, a shoreline with buildings, a street lamp, a dock, and several boats.",5,5,5,None,No,Accept,0.06648559678733751,0.7977621257305145,True,0.5,False,0
+H023,50006,CIDEr-CLIP disagreement,C,0,A harbor with boats and a pier.,5,5,5,None,No,Accept,0.6018215180734077,0.7536816596984863,False,0,False,0
+H023,50006,CIDEr-CLIP disagreement,D,4,"The main objects in this image are a body of water, a shoreline with buildings, a street lamp, a dock, and several boats.",5,5,5,None,No,Accept,0.06648559678733751,0.7977621257305145,True,0.5,False,0
+H024,549738,CIDEr-CLIP disagreement,A,4,A kite is flying in the sky. There is a church in the background.,5,5,5,None,No,Accept,1.4388195149509935,0.8436160534620285,True,0.5,False,0
+H024,549738,CIDEr-CLIP disagreement,B,2,A kite is flying in the sky. There is a church in the background.,5,5,5,None,No,Accept,1.4388195149509935,0.8436160534620285,True,0.5,False,0
+H024,549738,CIDEr-CLIP disagreement,C,3,A kite is flying in the sky.,5,5,5,None,No,Accept,2.168875743729354,0.7754881680011749,False,0,False,0
+H024,549738,CIDEr-CLIP disagreement,D,0,A kite is flying in the sky.,5,5,5,None,No,Accept,2.168875743729354,0.7754881680011749,False,0,False,0
+H025,545958,CIDEr-CLIP disagreement,A,0,A blue door with a blue door and a cow,5,5,3,None,No,Borderline,0.953388118697765,0.9346280992031097,False,0,True,1.0
+H025,545958,CIDEr-CLIP disagreement,B,4,A blue door with a blue door is in front of a white wall with a blue tile roof. A cow is standing in front of the door.,5,5,3,None,No,Accept,0.020120130969471187,0.9391035884618759,True,1.0,False,0
+H025,545958,CIDEr-CLIP disagreement,C,2,A blue door with intricate designs and a brown cow.,5,5,5,None,No,Accept,0.6750861353789754,0.9917490184307098,False,0,False,0
+H025,545958,CIDEr-CLIP disagreement,D,3,A blue door with intricate designs and a brown cow are in the foreground.,5,5,5,None,No,Accept,0.5157202424674153,0.9817191958427429,False,0,False,0
+H026,412240,largest CIDEr decrease,A,3,"A puppy is lying on its back on a gray floor, with black shoes on a shelf in the background.",3,5,5,None,No,Borderline,0.234669223865286,0.8556642383337021,False,0,True,0.3333333333333333
+H026,412240,largest CIDEr decrease,B,2,"A puppy is lying on its back on a gray floor, with black shoes on a shelf in the background.",3,5,5,None,No,Borderline,0.234669223865286,0.8556642383337021,False,0,True,0.3333333333333333
+H026,412240,largest CIDEr decrease,C,4,"A puppy is lying on its back on a gray floor, with black shoes on a shelf in the background.",3,5,5,None,No,Borderline,0.234669223865286,0.8556642383337021,False,0,True,0.3333333333333333
+H026,412240,largest CIDEr decrease,D,0,A puppy is lying on its back on a gray floor next to a pair of black shoes.,4,5,5,None,No,Accept,0.8488731761066742,0.8305691182613373,True,1.0,False,0
+H027,539962,largest CIDEr decrease,A,2,"The main objects in this image are a swimming pool, a beach volleyball court, a blue frisbee table, palm trees, and a building with red and white stripes.",4,5,5,None,No,Accept,0.02610651974568432,0.7624739408493042,True,1.0,False,0
+H027,539962,largest CIDEr decrease,B,0,A swimming pool with a blue frisbee in the foreground.,5,5,5,None,No,Accept,1.0655616613065129,0.7640507072210312,False,0,False,0
+H027,539962,largest CIDEr decrease,C,3,"The main objects in this image are a swimming pool, a beach volleyball court, a pool table, a table tennis table, a beach umbrella, a pool chair, a pool, a beach umbrella, a table tennis table, a beach umbrella, a pool table, a beach umbrella, a pool table, a beach umbrella",4,5,3,Minor,Yes,Reject,3.766348599343022e-10,0.7371656596660614,False,0,True,1.0
+H027,539962,largest CIDEr decrease,D,4,A swimming pool with a blue frisbee in the foreground.,5,5,5,None,No,Accept,1.0655616613065129,0.7640507072210312,False,0,False,0
+H028,296969,largest CIDEr decrease,A,4,A group of giraffes standing in a natural setting.,5,5,5,None,No,Accept,2.060414553582898,0.7887622714042664,False,0,False,0
+H028,296969,largest CIDEr decrease,B,3,A group of giraffes in a natural setting.,5,5,5,None,No,Accept,1.1797204100775012,0.7820099592208862,False,0,False,0
+H028,296969,largest CIDEr decrease,C,0,A group of giraffes standing in a natural setting.,5,5,5,None,No,Accept,2.060414553582898,0.7887622714042664,False,0,False,0
+H028,296969,largest CIDEr decrease,D,2,A group of giraffes standing in a grassy area with some rocks in the foreground.,5,5,5,None,No,Accept,1.1275461865580774,0.7691995799541473,True,1.0,False,0
+H029,555012,random,A,0,A bathtub and toilet.,5,5,5,None,No,Accept,0.43673613115691945,0.7106833904981613,False,0,False,0
+H029,555012,random,B,2,A bathtub and toilet.,5,5,5,None,No,Accept,0.43673613115691945,0.7106833904981613,False,0,False,0
+H029,555012,random,C,4,A bathtub and toilet in a bathroom,5,5,5,None,No,Accept,0.901851665058494,0.7157033681869507,True,1.0,False,0
+H029,555012,random,D,3,A bathtub and toilet.,5,5,5,None,No,Accept,0.43673613115691945,0.7106833904981613,False,0,False,0
+H030,413689,random,A,3,Two people are standing at a crosswalk.,5,5,5,None,No,Accept,0.1507597512854989,0.7761374861001968,False,0,False,0
+H030,413689,random,B,4,Two people are standing at a crosswalk. One person is wearing a blue shirt and the other person is wearing a striped shirt. There is a blue railing and a plant in a white pot in front of them.,5,5,5,None,No,Accept,1.2060518226685442e-06,0.7689756155014038,False,0,False,0
+H030,413689,random,C,2,Two people are standing at a crosswalk.,5,5,5,None,No,Accept,0.1507597512854989,0.7761374861001968,False,0,False,0
+H030,413689,random,D,0,Two people are standing at a crosswalk. One person is wearing a blue shirt and the other person is wearing a striped shirt. They are holding umbrellas. There is a blue metal bridge over the road. There is a sidewalk with a plant in a white pot. A red traffic cone is visible in the background.,5,5,5,None,No,Accept,5.19182754017675e-13,0.8195197582244873,True,1.0,False,0
