@@ -1,0 +1,680 @@
+wrote 96 configurations
+001-rate-0p7-scv-1-seed-1313-rho-020-fixed-2 process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.065 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 832.21 p95 1702.81
+002-rate-0p7-scv-1-seed-1313-rho-020-fixed-4 process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.048 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 909.83 p95 1586.34
+003-rate-0p7-scv-1-seed-1313-rho-020-fixed-5 process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.076 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 982.89 p95 1778.4
+004-rate-0p7-scv-1-seed-1313-rho-020-arrival process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.082 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 917.26 p95 1514.84
+005-rate-0p7-scv-1-seed-1313-rho-020-rate process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.082 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 831.5 p95 1481.54
+006-rate-0p7-scv-1-seed-1313-rho-020-guard process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.043 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 828.98 p95 1483.79
+007-rate-1p3-scv-4-seed-1313-rho-085-fixed-4 process=0 validation=0 elapsed=107s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.074 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5764.02 p95 10132.05
+008-rate-1p3-scv-4-seed-1313-rho-085-fixed-5 process=0 validation=0 elapsed=109s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.087 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5626.11 p95 10246.42
+009-rate-1p3-scv-4-seed-1313-rho-085-arrival process=0 validation=0 elapsed=108s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.063 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5376.95 p95 10163.09
+010-rate-1p3-scv-4-seed-1313-rho-085-rate process=0 validation=0 elapsed=107s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.066 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5930.85 p95 10129.43
+011-rate-1p3-scv-4-seed-1313-rho-085-guard process=0 validation=0 elapsed=107s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.057 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5839.29 p95 10165.43
+012-rate-1p3-scv-4-seed-1313-rho-085-fixed-2 process=0 validation=0 elapsed=111s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.073 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 9126.22 p95 14310.96
+013-rate-1p3-scv-1-seed-1313-rho-020-fixed-5 process=0 validation=0 elapsed=101s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.077 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1339.81 p95 2315.98
+014-rate-1p3-scv-1-seed-1313-rho-020-arrival process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.085 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1160.62 p95 2048.88
+015-rate-1p3-scv-1-seed-1313-rho-020-rate process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.052 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1161.03 p95 2235.25
+016-rate-1p3-scv-1-seed-1313-rho-020-guard process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.06 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1160.07 p95 2230.01
+017-rate-1p3-scv-1-seed-1313-rho-020-fixed-2 process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.052 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1482.3 p95 2835.86
+018-rate-1p3-scv-1-seed-1313-rho-020-fixed-4 process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.074 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1173.11 p95 2233.29
+019-rate-0p7-scv-1-seed-1313-rho-085-arrival process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.082 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 901.07 p95 3320.7
+020-rate-0p7-scv-1-seed-1313-rho-085-rate process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.059 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 825.9 p95 3213.81
+021-rate-0p7-scv-1-seed-1313-rho-085-guard process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.08 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 827.96 p95 3452.94
+022-rate-0p7-scv-1-seed-1313-rho-085-fixed-2 process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.066 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 707.04 p95 4749.08
+023-rate-0p7-scv-1-seed-1313-rho-085-fixed-4 process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.081 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 888.47 p95 3506.88
+024-rate-0p7-scv-1-seed-1313-rho-085-fixed-5 process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.069 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 977.99 p95 3451.95
+025-rate-1p3-scv-1-seed-1313-rho-085-rate process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.02 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1866.07 p95 6833.67
+026-rate-1p3-scv-1-seed-1313-rho-085-guard process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.102 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1875.63 p95 6840.86
+027-rate-1p3-scv-1-seed-1313-rho-085-fixed-2 process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.078 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 4756.27 p95 12935.86
+028-rate-1p3-scv-1-seed-1313-rho-085-fixed-4 process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.097 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1869.03 p95 6840.65
+029-rate-1p3-scv-1-seed-1313-rho-085-fixed-5 process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.085 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1917.08 p95 7664.31
+030-rate-1p3-scv-1-seed-1313-rho-085-arrival process=0 validation=0 elapsed=101s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.069 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1584.37 p95 6523.88
+031-rate-0p7-scv-4-seed-1313-rho-020-guard process=0 validation=0 elapsed=180s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.069 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1670.2 p95 3516.09
+032-rate-0p7-scv-4-seed-1313-rho-020-fixed-2 process=0 validation=0 elapsed=180s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.089 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2326.82 p95 4558.25
+033-rate-0p7-scv-4-seed-1313-rho-020-fixed-4 process=0 validation=0 elapsed=180s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.069 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1649.59 p95 3474.07
+034-rate-0p7-scv-4-seed-1313-rho-020-fixed-5 process=0 validation=0 elapsed=180s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.077 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1765.51 p95 3734.62
+035-rate-0p7-scv-4-seed-1313-rho-020-arrival process=0 validation=0 elapsed=180s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.07 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1569.77 p95 3609.54
+036-rate-0p7-scv-4-seed-1313-rho-020-rate process=0 validation=0 elapsed=180s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.073 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1669.51 p95 3510.98
+037-rate-1p3-scv-4-seed-1313-rho-020-fixed-2 process=0 validation=0 elapsed=107s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.082 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5002.48 p95 8389.79
+038-rate-1p3-scv-4-seed-1313-rho-020-fixed-4 process=0 validation=0 elapsed=105s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.08 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2678.03 p95 4954.17
+039-rate-1p3-scv-4-seed-1313-rho-020-fixed-5 process=0 validation=0 elapsed=105s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.07 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3101.9 p95 5273.7
+040-rate-1p3-scv-4-seed-1313-rho-020-arrival process=0 validation=0 elapsed=104s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.083 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2553.18 p95 4963.6
+041-rate-1p3-scv-4-seed-1313-rho-020-rate process=0 validation=0 elapsed=105s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.067 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2740.14 p95 4960.1
+042-rate-1p3-scv-4-seed-1313-rho-020-guard process=0 validation=0 elapsed=104s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.07 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2731.46 p95 4952.96
+043-rate-0p7-scv-4-seed-1313-rho-085-fixed-4 process=0 validation=0 elapsed=183s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.068 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3809.79 p95 9359.51
+044-rate-0p7-scv-4-seed-1313-rho-085-fixed-5 process=0 validation=0 elapsed=185s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.068 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3860.05 p95 9558.45
+045-rate-0p7-scv-4-seed-1313-rho-085-arrival process=0 validation=0 elapsed=183s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.082 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3642.57 p95 9378.85
+046-rate-0p7-scv-4-seed-1313-rho-085-rate process=0 validation=0 elapsed=184s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.035 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3892.46 p95 9402.47
+047-rate-0p7-scv-4-seed-1313-rho-085-guard process=0 validation=0 elapsed=183s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.077 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3865.76 p95 9316.18
+048-rate-0p7-scv-4-seed-1313-rho-085-fixed-2 process=0 validation=0 elapsed=185s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.078 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 6255.88 p95 11672.36
+049-rate-0p7-scv-1-seed-1414-rho-020-fixed-5 process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.074 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 996.11 p95 1880.55
+050-rate-0p7-scv-1-seed-1414-rho-020-arrival process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.078 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 936.59 p95 1699.91
+051-rate-0p7-scv-1-seed-1414-rho-020-rate process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.076 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 860.86 p95 1587.47
+052-rate-0p7-scv-1-seed-1414-rho-020-guard process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.054 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 851.86 p95 1593.24
+053-rate-0p7-scv-1-seed-1414-rho-020-fixed-2 process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.076 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 835.61 p95 1936.63
+054-rate-0p7-scv-1-seed-1414-rho-020-fixed-4 process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.08 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 939.34 p95 1696.11
+055-rate-1p3-scv-1-seed-1414-rho-020-arrival process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.058 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1169.2 p95 2680.25
+056-rate-1p3-scv-1-seed-1414-rho-020-rate process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.076 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1205.49 p95 3010.82
+057-rate-1p3-scv-1-seed-1414-rho-020-guard process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.077 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1204.97 p95 2999.35
+058-rate-1p3-scv-1-seed-1414-rho-020-fixed-2 process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.08 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1753.83 p95 3938.85
+059-rate-1p3-scv-1-seed-1414-rho-020-fixed-4 process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.041 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1205.08 p95 3002.91
+060-rate-1p3-scv-1-seed-1414-rho-020-fixed-5 process=0 validation=0 elapsed=101s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.055 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1303.71 p95 2949.39
+061-rate-0p7-scv-1-seed-1414-rho-085-rate process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.062 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 898.47 p95 3389.28
+062-rate-0p7-scv-1-seed-1414-rho-085-guard process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.051 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 899.71 p95 3386.32
+063-rate-0p7-scv-1-seed-1414-rho-085-fixed-2 process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.084 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 913.28 p95 5102.36
+064-rate-0p7-scv-1-seed-1414-rho-085-fixed-4 process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.057 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 942.51 p95 3589.17
+065-rate-0p7-scv-1-seed-1414-rho-085-fixed-5 process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.063 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 992.21 p95 3525.5
+066-rate-0p7-scv-1-seed-1414-rho-085-arrival process=0 validation=0 elapsed=178s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.065 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 918.52 p95 3434.28
+067-rate-1p3-scv-1-seed-1414-rho-085-guard process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.029 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3269.72 p95 6130.07
+068-rate-1p3-scv-1-seed-1414-rho-085-fixed-2 process=0 validation=0 elapsed=106s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.075 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 6323.31 p95 12792.1
+069-rate-1p3-scv-1-seed-1414-rho-085-fixed-4 process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.081 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3275.8 p95 6143.6
+070-rate-1p3-scv-1-seed-1414-rho-085-fixed-5 process=0 validation=0 elapsed=103s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.08 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3578.46 p95 6839.0
+071-rate-1p3-scv-1-seed-1414-rho-085-arrival process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.055 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3078.92 p95 5996.1
+072-rate-1p3-scv-1-seed-1414-rho-085-rate process=0 validation=0 elapsed=100s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.061 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 3273.3 p95 6147.1
+073-rate-0p7-scv-4-seed-1414-rho-020-fixed-2 process=0 validation=0 elapsed=181s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.075 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2645.65 p95 8809.1
+074-rate-0p7-scv-4-seed-1414-rho-020-fixed-4 process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.05 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1749.5 p95 6463.98
+075-rate-0p7-scv-4-seed-1414-rho-020-fixed-5 process=0 validation=0 elapsed=180s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.059 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1919.15 p95 6233.52
+076-rate-0p7-scv-4-seed-1414-rho-020-arrival process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.055 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1630.66 p95 5913.5
+077-rate-0p7-scv-4-seed-1414-rho-020-rate process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.089 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1708.83 p95 6352.12
+078-rate-0p7-scv-4-seed-1414-rho-020-guard process=0 validation=0 elapsed=179s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.046 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 1630.74 p95 6369.82
+079-rate-1p3-scv-4-seed-1414-rho-020-fixed-4 process=0 validation=0 elapsed=105s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.055 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2450.04 p95 7946.42
+080-rate-1p3-scv-4-seed-1414-rho-020-fixed-5 process=0 validation=0 elapsed=105s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.065 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2544.49 p95 8722.51
+081-rate-1p3-scv-4-seed-1414-rho-020-arrival process=0 validation=0 elapsed=105s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.093 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2209.97 p95 8166.47
+082-rate-1p3-scv-4-seed-1414-rho-020-rate process=0 validation=0 elapsed=104s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.067 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2448.66 p95 8211.18
+083-rate-1p3-scv-4-seed-1414-rho-020-guard process=0 validation=0 elapsed=105s
+text_embeddings_model GPU compile_s 0.057 execution_devices ['GPU.0']
+language_model GPU compile_s 1.069 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2446.44 p95 7981.79
+084-rate-1p3-scv-4-seed-1414-rho-020-fixed-2 process=0 validation=0 elapsed=106s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.065 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 4047.82 p95 11198.16
+085-rate-0p7-scv-4-seed-1414-rho-085-fixed-5 process=0 validation=0 elapsed=184s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.076 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2753.4 p95 13706.24
+086-rate-0p7-scv-4-seed-1414-rho-085-arrival process=0 validation=0 elapsed=185s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.101 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2523.23 p95 13564.73
+087-rate-0p7-scv-4-seed-1414-rho-085-rate process=0 validation=0 elapsed=184s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.076 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2793.17 p95 14037.76
+088-rate-0p7-scv-4-seed-1414-rho-085-guard process=0 validation=0 elapsed=184s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.073 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2757.39 p95 14054.45
+089-rate-0p7-scv-4-seed-1414-rho-085-fixed-2 process=0 validation=0 elapsed=185s
+text_embeddings_model GPU compile_s 0.059 execution_devices ['GPU.0']
+language_model GPU compile_s 1.074 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 4399.6 p95 17816.49
+090-rate-0p7-scv-4-seed-1414-rho-085-fixed-4 process=0 validation=0 elapsed=184s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.061 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 2757.38 p95 13746.4
+091-rate-1p3-scv-4-seed-1414-rho-085-arrival process=0 validation=0 elapsed=108s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.068 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5384.01 p95 14344.5
+092-rate-1p3-scv-4-seed-1414-rho-085-rate process=0 validation=0 elapsed=107s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.068 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 6279.01 p95 15149.73
+093-rate-1p3-scv-4-seed-1414-rho-085-guard process=0 validation=0 elapsed=107s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.058 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 6075.35 p95 14942.03
+094-rate-1p3-scv-4-seed-1414-rho-085-fixed-2 process=0 validation=0 elapsed=108s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.038 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 10331.35 p95 20378.07
+095-rate-1p3-scv-4-seed-1414-rho-085-fixed-4 process=0 validation=0 elapsed=107s
+text_embeddings_model GPU compile_s 0.056 execution_devices ['GPU.0']
+language_model GPU compile_s 1.058 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5914.08 p95 14619.3
+096-rate-1p3-scv-4-seed-1414-rho-085-fixed-5 process=0 validation=0 elapsed=108s
+text_embeddings_model GPU compile_s 0.058 execution_devices ['GPU.0']
+language_model GPU compile_s 1.077 execution_devices ['GPU.0']
+Warmups: 2
+Completed: 120 of 120
+Tile records: 600 expected 600
+e2e_ms p50 5888.33 p95 14576.81
+{
+  "errors": [],
+  "valid": true,
+  "valid_blocks": 16,
+  "valid_configurations": 96
+}
+Results: /data/project-03/runs/phase2/20261210-164058-p11-rate-policy
