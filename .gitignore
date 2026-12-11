@@ -4,6 +4,7 @@
 /cache/
 /.venv/
 /venv/
+/tmp/
 
 # Original datasets, videos and extracted frames
 /data/
